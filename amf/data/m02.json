@@ -1,0 +1,3337 @@
+{
+  "id": "m02",
+  "index": 1,
+  "number": 2,
+  "name": "Déontologie et conformité",
+  "weights": {
+    "catA": 6,
+    "catC": 0
+  },
+  "sumatra": "Blanchiment",
+  "maps": [
+    {
+      "t": "Bonne conduite et conformité",
+      "r": [
+        "Bonne conduite et conformité",
+        [
+          [
+            "Règles de bonne conduite (CMF, RG AMF, MIF)",
+            [
+              [
+                "Agir de manière honnête, loyale et professionnelle",
+                []
+              ],
+              [
+                "Servir au mieux l'intérêt du client",
+                []
+              ],
+              [
+                "Favoriser l'intégrité du marché",
+                []
+              ],
+              [
+                "Informations claires, exactes et non trompeuses",
+                []
+              ],
+              [
+                "Déontologie, ensemble des devoirs d'une profession",
+                []
+              ],
+              [
+                "Codes de bonne conduite rédigés par les associations professionnelles",
+                [
+                  [
+                    "L'AMF vérifie leur compatibilité avec le RG AMF",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Fonction conformité",
+            [
+              [
+                "Obligatoire dans tous les cas",
+                []
+              ],
+              [
+                "Couvre tous les secteurs d'activité",
+                []
+              ],
+              [
+                "Autonome, rattachée à la direction",
+                []
+              ],
+              [
+                "Moyens humains et matériels suffisants",
+                []
+              ],
+              [
+                "Indépendante des activités qu'elle contrôle",
+                []
+              ],
+              [
+                "Contrôle et évalue les procédures",
+                []
+              ],
+              [
+                "Détecte les risques de manquement aux obligations professionnelles",
+                []
+              ]
+            ]
+          ],
+          [
+            "Deux niveaux de contrôle (SGP)",
+            [
+              [
+                "Contrôle permanent, qui inclut la conformité",
+                []
+              ],
+              [
+                "Contrôle périodique",
+                []
+              ]
+            ]
+          ],
+          [
+            "Responsables",
+            [
+              [
+                "RCCI",
+                [
+                  [
+                    "Dans les sociétés de gestion de portefeuille",
+                    []
+                  ],
+                  [
+                    "Conformité, contrôle permanent et contrôle périodique",
+                    []
+                  ],
+                  [
+                    "Carte professionnelle AMF",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "RCSI",
+                [
+                  [
+                    "Chez les autres PSI",
+                    []
+                  ],
+                  [
+                    "Carte AMF délivrée après un examen",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Autre fonction avec carte professionnelle",
+                [
+                  [
+                    "Analyste financier",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Alerte éthique",
+            [
+              [
+                "Signaler un manquement au code de déontologie",
+                []
+              ],
+              [
+                "Lanceur d'alerte de bonne foi protégé",
+                [
+                  [
+                    "Pas de licenciement ni de discrimination",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Faits connus personnellement ou simplement rapportés",
+                []
+              ]
+            ]
+          ],
+          [
+            "DORA",
+            [
+              [
+                "Résilience opérationnelle numérique",
+                []
+              ],
+              [
+                "Risques TIC et cybersécurité",
+                []
+              ],
+              [
+                "5 piliers",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Conflits d'intérêts et informations",
+      "r": [
+        "Conflits d'intérêts et informations",
+        [
+          [
+            "Politique de gestion",
+            [
+              [
+                "Écrite et définie par le PSI lui-même",
+                []
+              ],
+              [
+                "Mesures raisonnables et appropriées",
+                []
+              ],
+              [
+                "Proportionnée à la taille de l'entité",
+                []
+              ],
+              [
+                "CIF, révision au moins une fois par an",
+                []
+              ],
+              [
+                "PSAN également PSI, couvre les deux activités",
+                []
+              ]
+            ]
+          ],
+          [
+            "Exemple de conflit",
+            [
+              [
+                "Pousser les produits qui rapportent le plus de commissions",
+                []
+              ]
+            ]
+          ],
+          [
+            "Si les mesures sont insuffisantes",
+            [
+              [
+                "Informer les clients concernés",
+                []
+              ]
+            ]
+          ],
+          [
+            "Outils",
+            [
+              [
+                "Surveillance séparée des personnes concernées",
+                []
+              ],
+              [
+                "Séparer le compte propre du compte de tiers",
+                []
+              ]
+            ]
+          ],
+          [
+            "Murailles de Chine / barrières à l'information",
+            [
+              [
+                "Séparer les activités sources de conflits",
+                []
+              ],
+              [
+                "Empêcher la circulation indue d'informations privilégiées",
+                []
+              ],
+              [
+                "Identifier les zones sensibles",
+                []
+              ],
+              [
+                "Franchissement de la barrière, aide autorisée d'une entité à l'autre",
+                []
+              ]
+            ]
+          ],
+          [
+            "Listes",
+            [
+              [
+                "Liste de surveillance",
+                [
+                  [
+                    "Émetteurs sur lesquels le PSI a une information privilégiée",
+                    []
+                  ],
+                  [
+                    "Conservée 5 ans",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Liste d'interdiction",
+                [
+                  [
+                    "Émetteurs pour lesquels l'activité est restreinte",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Transactions personnelles",
+            [
+              [
+                "Visent les « personnes concernées »",
+                [
+                  [
+                    "Exposées à des conflits ou à des informations privilégiées",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Exemple, le gérant qui souscrit au fonds qu'il gère",
+                []
+              ],
+              [
+                "Déclaration sans délai à l'employeur",
+                []
+              ],
+              [
+                "Interdites si incompatibles avec les obligations du PSI",
+                []
+              ]
+            ]
+          ],
+          [
+            "Recommandations sur les réseaux sociaux",
+            [
+              [
+                "Présentées de manière objective et transparente",
+                []
+              ],
+              [
+                "Identité révélée (ESMA)",
+                []
+              ]
+            ]
+          ],
+          [
+            "Rétrocessions",
+            [
+              [
+                "Reversées au client en gestion sous mandat et en conseil indépendant",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Réclamations et médiation",
+      "r": [
+        "Réclamations et médiation",
+        [
+          [
+            "Qu'est-ce qu'une réclamation",
+            [
+              [
+                "Toute expression de mécontentement, même par téléphone",
+                []
+              ],
+              [
+                "Une simple demande d'information n'en est pas une",
+                []
+              ],
+              [
+                "Un mécontentement exprimé à l'oral doit être formalisé sur un support durable",
+                []
+              ]
+            ]
+          ],
+          [
+            "Procédure du PSI",
+            [
+              [
+                "Obligatoire pour tous les clients, quelle que soit leur catégorie",
+                []
+              ],
+              [
+                "Efficace et transparente",
+                []
+              ],
+              [
+                "Toujours gratuite",
+                []
+              ],
+              [
+                "Enregistrement des réclamations et des mesures prises",
+                []
+              ],
+              [
+                "Identifier les dysfonctionnements et les corriger",
+                []
+              ],
+              [
+                "Service séparé des équipes mises en cause",
+                []
+              ],
+              [
+                "Informations claires sur le dispositif",
+                []
+              ],
+              [
+                "Commercialisation à l'étranger, procédure adaptée aux clients sur place",
+                []
+              ],
+              [
+                "S'applique aussi aux PSAN et aux intermédiaires en biens divers (DOC-2012-07)",
+                []
+              ]
+            ]
+          ],
+          [
+            "Délais",
+            [
+              [
+                "Accusé de réception sous 10 jours ouvrables",
+                []
+              ],
+              [
+                "Réponse sous 2 mois maximum",
+                []
+              ],
+              [
+                "Délais comptés depuis l'envoi par le client",
+                []
+              ],
+              [
+                "La réponse indique le médiateur compétent",
+                []
+              ]
+            ]
+          ],
+          [
+            "Médiateur interne",
+            [
+              [
+                "Gratuit",
+                []
+              ],
+              [
+                "Avis rendu en droit et en équité",
+                []
+              ]
+            ]
+          ],
+          [
+            "Médiateur de l'AMF",
+            [
+              [
+                "Nommé par le président de l'AMF après avis du Collège",
+                []
+              ],
+              [
+                "Gratuit",
+                []
+              ],
+              [
+                "Saisi par tout épargnant, personne physique ou morale",
+                [
+                  [
+                    "Professionnel ou non, quel que soit le montant",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Après une démarche écrite restée insatisfaisante",
+                [
+                  [
+                    "Ou sans réponse au bout de 2 mois",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Compétent en matière financière",
+                [
+                  [
+                    "Gestion de portefeuille, épargne salariale",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Hors champ, crédits bancaires (médiateur bancaire)",
+                []
+              ],
+              [
+                "Avis libre d'acceptation par les parties",
+                []
+              ],
+              [
+                "Exclue si une action en justice est engagée",
+                []
+              ]
+            ]
+          ],
+          [
+            "Affichage obligatoire",
+            [
+              [
+                "Coordonnées et site internet du médiateur",
+                []
+              ],
+              [
+                "PSFP en défaut, amende de 15 000 €",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "1-0-0-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Règles de bonne conduite (CMF, RG AMF, MIF)",
+      "question": "Quels sont les points essentiels à retenir sur « Règles de bonne conduite (CMF, RG AMF, MIF) » (Bonne conduite et conformité) ?",
+      "expectation": "6 points clés à retrouver",
+      "clues": [
+        "Agir de [ … ]",
+        "Servir au [ … ]",
+        "Favoriser l'intégrité [ … ]",
+        "Informations claires, [ … ]",
+        "Déontologie, ensemble [ … ]",
+        "Codes de bonne [ … ]"
+      ],
+      "context": "Bonne conduite et conformité",
+      "bullets": [
+        {
+          "text": "Agir de manière honnête, loyale et professionnelle",
+          "depth": 0
+        },
+        {
+          "text": "Servir au mieux l'intérêt du client",
+          "depth": 0
+        },
+        {
+          "text": "Favoriser l'intégrité du marché",
+          "depth": 0
+        },
+        {
+          "text": "Informations claires, exactes et non trompeuses",
+          "depth": 0
+        },
+        {
+          "text": "Déontologie, ensemble des devoirs d'une profession",
+          "depth": 0
+        },
+        {
+          "text": "Codes de bonne conduite rédigés par les associations professionnelles",
+          "depth": 0
+        },
+        {
+          "text": "L'AMF vérifie leur compatibilité avec le RG AMF",
+          "depth": 1
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-0-5",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Codes de bonne conduite rédigés par les associations professionnelles",
+      "question": "Dans « Règles de bonne conduite (CMF, RG AMF, MIF) », que faut-il retenir sur « Codes de bonne conduite rédigés par les associations professionnelles » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "L'AMF vérifie [ … ]"
+      ],
+      "context": "Bonne conduite et conformité › Règles de bonne conduite (CMF, RG AMF, MIF)",
+      "bullets": [
+        {
+          "text": "L'AMF vérifie leur compatibilité avec le RG AMF",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Fonction conformité",
+      "question": "Quels sont les points essentiels à retenir sur « Fonction conformité » (Bonne conduite et conformité) ?",
+      "expectation": "7 points clés à retrouver",
+      "clues": [
+        "Obligatoire dans [ … ]",
+        "Couvre tous [ … ]",
+        "Autonome, rattachée [ … ]",
+        "Moyens humains [ … ]",
+        "Indépendante des [ … ]",
+        "Contrôle et [ … ]"
+      ],
+      "context": "Bonne conduite et conformité",
+      "bullets": [
+        {
+          "text": "Obligatoire dans tous les cas",
+          "depth": 0
+        },
+        {
+          "text": "Couvre tous les secteurs d'activité",
+          "depth": 0
+        },
+        {
+          "text": "Autonome, rattachée à la direction",
+          "depth": 0
+        },
+        {
+          "text": "Moyens humains et matériels suffisants",
+          "depth": 0
+        },
+        {
+          "text": "Indépendante des activités qu'elle contrôle",
+          "depth": 0
+        },
+        {
+          "text": "Contrôle et évalue les procédures",
+          "depth": 0
+        },
+        {
+          "text": "Détecte les risques de manquement aux obligations professionnelles",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-2",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Deux niveaux de contrôle (SGP)",
+      "question": "Quels sont les points essentiels à retenir sur « Deux niveaux de contrôle (SGP) » (Bonne conduite et conformité) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Contrôle permanent, [ … ]",
+        "C… p…"
+      ],
+      "context": "Bonne conduite et conformité",
+      "bullets": [
+        {
+          "text": "Contrôle permanent, qui inclut la conformité",
+          "depth": 0
+        },
+        {
+          "text": "Contrôle périodique",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-3-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-3-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "RCCI",
+      "question": "Dans « Responsables », que faut-il retenir sur « RCCI » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Dans les [ … ]",
+        "Conformité, contrôle [ … ]",
+        "C… p… A…"
+      ],
+      "context": "Bonne conduite et conformité › Responsables",
+      "bullets": [
+        {
+          "text": "Dans les sociétés de gestion de portefeuille",
+          "depth": 0
+        },
+        {
+          "text": "Conformité, contrôle permanent et contrôle périodique",
+          "depth": 0
+        },
+        {
+          "text": "Carte professionnelle AMF",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-3-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-3-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "RCSI",
+      "question": "Dans « Responsables », que faut-il retenir sur « RCSI » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Chez les [ … ]",
+        "Carte AMF [ … ]"
+      ],
+      "context": "Bonne conduite et conformité › Responsables",
+      "bullets": [
+        {
+          "text": "Chez les autres PSI",
+          "depth": 0
+        },
+        {
+          "text": "Carte AMF délivrée après un examen",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-3-2",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-3-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Autre fonction avec carte professionnelle",
+      "question": "Dans « Responsables », que faut-il retenir sur « Autre fonction avec carte professionnelle » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "A… f…"
+      ],
+      "context": "Bonne conduite et conformité › Responsables",
+      "bullets": [
+        {
+          "text": "Analyste financier",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-4",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Alerte éthique",
+      "question": "Quels sont les points essentiels à retenir sur « Alerte éthique » (Bonne conduite et conformité) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Signaler un [ … ]",
+        "Lanceur d'alerte [ … ]",
+        "Faits connus [ … ]"
+      ],
+      "context": "Bonne conduite et conformité",
+      "bullets": [
+        {
+          "text": "Signaler un manquement au code de déontologie",
+          "depth": 0
+        },
+        {
+          "text": "Lanceur d'alerte de bonne foi protégé",
+          "depth": 0
+        },
+        {
+          "text": "Pas de licenciement ni de discrimination",
+          "depth": 1
+        },
+        {
+          "text": "Faits connus personnellement ou simplement rapportés",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-4-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-4-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Lanceur d'alerte de bonne foi protégé",
+      "question": "Dans « Alerte éthique », que faut-il retenir sur « Lanceur d'alerte de bonne foi protégé » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Pas de [ … ]"
+      ],
+      "context": "Bonne conduite et conformité › Alerte éthique",
+      "bullets": [
+        {
+          "text": "Pas de licenciement ni de discrimination",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-0-0-5",
+      "kind": "synth",
+      "m": 1,
+      "i": 0,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Bonne conduite et conformité",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "DORA",
+      "question": "Quels sont les points essentiels à retenir sur « DORA » (Bonne conduite et conformité) ?",
+      "expectation": "3 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "R… o… n…",
+        "Risques TIC [ … ]",
+        "5 p…"
+      ],
+      "context": "Bonne conduite et conformité",
+      "bullets": [
+        {
+          "text": "Résilience opérationnelle numérique",
+          "depth": 0
+        },
+        {
+          "text": "Risques TIC et cybersécurité",
+          "depth": 0
+        },
+        {
+          "text": "5 piliers",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Politique de gestion",
+      "question": "Quels sont les points essentiels à retenir sur « Politique de gestion » (Conflits d'intérêts et informations) ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "Écrite et [ … ]",
+        "Mesures raisonnables [ … ]",
+        "Proportionnée à [ … ]",
+        "CIF, révision [ … ]",
+        "PSAN également [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Écrite et définie par le PSI lui-même",
+          "depth": 0
+        },
+        {
+          "text": "Mesures raisonnables et appropriées",
+          "depth": 0
+        },
+        {
+          "text": "Proportionnée à la taille de l'entité",
+          "depth": 0
+        },
+        {
+          "text": "CIF, révision au moins une fois par an",
+          "depth": 0
+        },
+        {
+          "text": "PSAN également PSI, couvre les deux activités",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Exemple de conflit",
+      "question": "Quels sont les points essentiels à retenir sur « Exemple de conflit » (Conflits d'intérêts et informations) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Pousser les produits [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Pousser les produits qui rapportent le plus de commissions",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-2",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Si les mesures sont insuffisantes",
+      "question": "Qu'impose la réglementation AMF dans le cas : « Si les mesures sont insuffisantes » (Conflits d'intérêts et informations) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Informer les [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Informer les clients concernés",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-3",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Outils",
+      "question": "Quels outils permettent de gérer « Conflits d'intérêts et informations » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Surveillance séparée [ … ]",
+        "Séparer le [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Surveillance séparée des personnes concernées",
+          "depth": 0
+        },
+        {
+          "text": "Séparer le compte propre du compte de tiers",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-4",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Murailles de Chine / barrières à l'information",
+      "question": "Quels sont les points essentiels à retenir sur « Murailles de Chine / barrières à l'information » (Conflits d'intérêts et informations) ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Séparer les [ … ]",
+        "Empêcher la [ … ]",
+        "Identifier les [ … ]",
+        "Franchissement de la [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Séparer les activités sources de conflits",
+          "depth": 0
+        },
+        {
+          "text": "Empêcher la circulation indue d'informations privilégiées",
+          "depth": 0
+        },
+        {
+          "text": "Identifier les zones sensibles",
+          "depth": 0
+        },
+        {
+          "text": "Franchissement de la barrière, aide autorisée d'une entité à l'autre",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-5",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Listes",
+      "question": "Quels sont les points essentiels à retenir sur « Listes » (Conflits d'intérêts et informations) ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "L… de s…",
+        "L… d…"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Liste de surveillance",
+          "depth": 0
+        },
+        {
+          "text": "Émetteurs sur lesquels le PSI a une information privilégiée",
+          "depth": 1
+        },
+        {
+          "text": "Conservée 5 ans",
+          "depth": 1
+        },
+        {
+          "text": "Liste d'interdiction",
+          "depth": 0
+        },
+        {
+          "text": "Émetteurs pour lesquels l'activité est restreinte",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-5-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-5-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Liste de surveillance",
+      "question": "Dans « Listes », que faut-il retenir sur « Liste de surveillance » ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Émetteurs sur lesquels [ … ]",
+        "Conservée [ ___ ]"
+      ],
+      "context": "Conflits d'intérêts et informations › Listes",
+      "bullets": [
+        {
+          "text": "Émetteurs sur lesquels le PSI a une information privilégiée",
+          "depth": 0
+        },
+        {
+          "text": "Conservée 5 ans",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-5-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-5-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Liste d'interdiction",
+      "question": "Dans « Listes », que faut-il retenir sur « Liste d'interdiction » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Émetteurs pour [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations › Listes",
+      "bullets": [
+        {
+          "text": "Émetteurs pour lesquels l'activité est restreinte",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-6",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-6",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Transactions personnelles",
+      "question": "Quels sont les points essentiels à retenir sur « Transactions personnelles » (Conflits d'intérêts et informations) ?",
+      "expectation": "4 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Visent les [ … ]",
+        "Exemple, le gérant [ … ]",
+        "Déclaration sans [ … ]",
+        "Interdites si [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Visent les « personnes concernées »",
+          "depth": 0
+        },
+        {
+          "text": "Exposées à des conflits ou à des informations privilégiées",
+          "depth": 1
+        },
+        {
+          "text": "Exemple, le gérant qui souscrit au fonds qu'il gère",
+          "depth": 0
+        },
+        {
+          "text": "Déclaration sans délai à l'employeur",
+          "depth": 0
+        },
+        {
+          "text": "Interdites si incompatibles avec les obligations du PSI",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-6-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-6-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Visent les « personnes concernées »",
+      "question": "Dans « Transactions personnelles », que faut-il retenir sur « Visent les « personnes concernées » » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Exposées à des [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations › Transactions personnelles",
+      "bullets": [
+        {
+          "text": "Exposées à des conflits ou à des informations privilégiées",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-7",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-7",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Recommandations sur les réseaux sociaux",
+      "question": "Quels sont les points essentiels à retenir sur « Recommandations sur les réseaux sociaux » (Conflits d'intérêts et informations) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Présentées de [ … ]",
+        "I… r… (…"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Présentées de manière objective et transparente",
+          "depth": 0
+        },
+        {
+          "text": "Identité révélée (ESMA)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-1-0-8",
+      "kind": "synth",
+      "m": 1,
+      "i": 1,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Conflits d'intérêts et informations",
+      "nodeId": "0-8",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Rétrocessions",
+      "question": "Quels sont les points essentiels à retenir sur « Rétrocessions » (Conflits d'intérêts et informations) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Reversées au client [ … ]"
+      ],
+      "context": "Conflits d'intérêts et informations",
+      "bullets": [
+        {
+          "text": "Reversées au client en gestion sous mandat et en conseil indépendant",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-0",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Qu'est-ce qu'une réclamation",
+      "question": "Quels sont les points essentiels à retenir sur « Qu'est-ce qu'une réclamation » (Réclamations et médiation) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Toute expression [ … ]",
+        "Une simple [ … ]",
+        "Un mécontentement exprimé [ … ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Toute expression de mécontentement, même par téléphone",
+          "depth": 0
+        },
+        {
+          "text": "Une simple demande d'information n'en est pas une",
+          "depth": 0
+        },
+        {
+          "text": "Un mécontentement exprimé à l'oral doit être formalisé sur un support durable",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-1",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Procédure du PSI",
+      "question": "Quels sont les points essentiels à retenir sur « Procédure du PSI » (Réclamations et médiation) ?",
+      "expectation": "9 points clés à retrouver",
+      "clues": [
+        "Obligatoire pour tous [ … ]",
+        "E… et t…",
+        "T… g…",
+        "Enregistrement des [ … ]",
+        "Identifier les [ … ]",
+        "Service séparé [ … ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Obligatoire pour tous les clients, quelle que soit leur catégorie",
+          "depth": 0
+        },
+        {
+          "text": "Efficace et transparente",
+          "depth": 0
+        },
+        {
+          "text": "Toujours gratuite",
+          "depth": 0
+        },
+        {
+          "text": "Enregistrement des réclamations et des mesures prises",
+          "depth": 0
+        },
+        {
+          "text": "Identifier les dysfonctionnements et les corriger",
+          "depth": 0
+        },
+        {
+          "text": "Service séparé des équipes mises en cause",
+          "depth": 0
+        },
+        {
+          "text": "Informations claires sur le dispositif",
+          "depth": 0
+        },
+        {
+          "text": "Commercialisation à l'étranger, procédure adaptée aux clients sur place",
+          "depth": 0
+        },
+        {
+          "text": "S'applique aussi aux PSAN et aux intermédiaires en biens divers (DOC-2012-07)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-2",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Délais",
+      "question": "Quels délais réglementaires s'appliquent à « Réclamations et médiation » ?",
+      "expectation": "4 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Accusé de réception sous [ ___ ]",
+        "Réponse sous [ ___ ] maximum",
+        "Délais comptés [ … ]",
+        "La réponse [ … ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Accusé de réception sous 10 jours ouvrables",
+          "depth": 0
+        },
+        {
+          "text": "Réponse sous 2 mois maximum",
+          "depth": 0
+        },
+        {
+          "text": "Délais comptés depuis l'envoi par le client",
+          "depth": 0
+        },
+        {
+          "text": "La réponse indique le médiateur compétent",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-3",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Médiateur interne",
+      "question": "Quels sont les points essentiels à retenir sur « Médiateur interne » (Réclamations et médiation) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "G…",
+        "Avis rendu [ … ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Gratuit",
+          "depth": 0
+        },
+        {
+          "text": "Avis rendu en droit et en équité",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-4",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Médiateur de l'AMF",
+      "question": "Quels sont les points essentiels à retenir sur « Médiateur de l'AMF » (Réclamations et médiation) ?",
+      "expectation": "8 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Nommé par le [ … ]",
+        "G…",
+        "Saisi par [ … ]",
+        "Après une [ … ]",
+        "Compétent en [ … ]",
+        "Hors champ, [ … ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Nommé par le président de l'AMF après avis du Collège",
+          "depth": 0
+        },
+        {
+          "text": "Gratuit",
+          "depth": 0
+        },
+        {
+          "text": "Saisi par tout épargnant, personne physique ou morale",
+          "depth": 0
+        },
+        {
+          "text": "Professionnel ou non, quel que soit le montant",
+          "depth": 1
+        },
+        {
+          "text": "Après une démarche écrite restée insatisfaisante",
+          "depth": 0
+        },
+        {
+          "text": "Ou sans réponse au bout de 2 mois",
+          "depth": 1
+        },
+        {
+          "text": "Compétent en matière financière",
+          "depth": 0
+        },
+        {
+          "text": "Gestion de portefeuille, épargne salariale",
+          "depth": 1
+        },
+        {
+          "text": "Hors champ, crédits bancaires (médiateur bancaire)",
+          "depth": 0
+        },
+        {
+          "text": "Avis libre d'acceptation par les parties",
+          "depth": 0
+        },
+        {
+          "text": "Exclue si une action en justice est engagée",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-4-2",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-4-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Saisi par tout épargnant, personne physique ou morale",
+      "question": "Dans « Médiateur de l'AMF », que faut-il retenir sur « Saisi par tout épargnant, personne physique ou morale » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Professionnel ou [ … ]"
+      ],
+      "context": "Réclamations et médiation › Médiateur de l'AMF",
+      "bullets": [
+        {
+          "text": "Professionnel ou non, quel que soit le montant",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-4-3",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-4-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Après une démarche écrite restée insatisfaisante",
+      "question": "Dans « Médiateur de l'AMF », que faut-il retenir sur « Après une démarche écrite restée insatisfaisante » ?",
+      "expectation": "1 point clé à retrouver · délai ou durée précise",
+      "clues": [
+        "Ou sans réponse au bout de [ ___ ]"
+      ],
+      "context": "Réclamations et médiation › Médiateur de l'AMF",
+      "bullets": [
+        {
+          "text": "Ou sans réponse au bout de 2 mois",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-4-4",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-4-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Compétent en matière financière",
+      "question": "Dans « Médiateur de l'AMF », que faut-il retenir sur « Compétent en matière financière » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Gestion de [ … ]"
+      ],
+      "context": "Réclamations et médiation › Médiateur de l'AMF",
+      "bullets": [
+        {
+          "text": "Gestion de portefeuille, épargne salariale",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "1-2-0-5",
+      "kind": "synth",
+      "m": 1,
+      "i": 2,
+      "modName": "Déontologie et conformité",
+      "mapTitle": "Réclamations et médiation",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Affichage obligatoire",
+      "question": "Quels sont les points essentiels à retenir sur « Affichage obligatoire » (Réclamations et médiation) ?",
+      "expectation": "2 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Coordonnées et [ … ]",
+        "PSFP en défaut, amende de [ ___ ]"
+      ],
+      "context": "Réclamations et médiation",
+      "bullets": [
+        {
+          "text": "Coordonnées et site internet du médiateur",
+          "depth": 0
+        },
+        {
+          "text": "PSFP en défaut, amende de 15 000 €",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m02-q1",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Concernant la fonction de conformité au sein d'un PSI, laquelle de ces affirmations est exacte ?",
+      "o": [
+        "Elle n'est obligatoire que pour les établissements de plus de 50 salariés",
+        "Elle est obligatoire dans tous les cas, autonome, indépendante des activités contrôlées et rattachée à la direction",
+        "Elle est exercée directement par le responsable commercial",
+        "Elle ne couvre que la gestion pour compte propre"
+      ],
+      "a": 1,
+      "e": "La fonction conformité est obligatoire dans tous les cas, couvre tous les secteurs d'activité, dispose de moyens humains et matériels suffisants, et reste autonome et indépendante des activités qu'elle contrôle."
+    },
+    {
+      "id": "amf-m02-q2",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la différence entre un RCCI et un RCSI ?",
+      "o": [
+        "Le RCCI exerce dans les sociétés de gestion de portefeuille (SGP) et le RCSI chez les autres PSI",
+        "Le RCSI exerce uniquement dans les banques centrales",
+        "Le RCCI n'a pas besoin de carte professionnelle AMF",
+        "Le RCSI est nommé directement par l'ACPR"
+      ],
+      "a": 0,
+      "e": "Le RCCI (Responsable de la conformité et du contrôle interne) exerce dans les SGP (conformité, contrôle permanent et périodique), tandis que le RCSI (Responsable de la conformité pour les services d'investissement) exerce chez les autres PSI. Tous deux détiennent une carte professionnelle AMF."
+    },
+    {
+      "id": "amf-m02-q3",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Outre le RCCI et le RCSI, quelle autre fonction financière nécessite une carte professionnelle délivrée dans le cadre réglementé par l'AMF ?",
+      "o": [
+        "Le conseiller bancaire de proximité",
+        "L'analyste financier",
+        "Le courtier en crédit immobilier",
+        "Le commissaire aux comptes"
+      ],
+      "a": 1,
+      "e": "Les cartes professionnelles concernent notamment le RCCI, le RCSI et l'analyste financier."
+    },
+    {
+      "id": "amf-m02-q4",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En matière d'alerte éthique, quelle protection s'applique à un salarié lanceur d'alerte qui signale de bonne foi un manquement au code de déontologie ?",
+      "o": [
+        "Il n'est protégé que s'il a constaté les faits personnellement",
+        "Il est protégé contre le licenciement et toute discrimination, que les faits lui soient connus personnellement ou simplement rapportés",
+        "Il doit obtenir l'autorisation préalable de son supérieur hiérarchique",
+        "Il encourt une sanction pour violation du secret professionnel"
+      ],
+      "a": 1,
+      "e": "Le lanceur d'alerte de bonne foi est protégé contre le licenciement et toute discrimination, pour des faits connus personnellement ou simplement rapportés."
+    },
+    {
+      "id": "amf-m02-q5",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Sur quoi porte le règlement européen DORA et sur combien de piliers repose-t-il ?",
+      "o": [
+        "Sur la transparence ESG, fondé sur 3 piliers",
+        "Sur la résilience opérationnelle numérique (risques TIC et cybersécurité), structuré autour de 5 piliers",
+        "Sur les fonds propres bancaires, structuré autour de 4 piliers",
+        "Sur la lutte contre le blanchiment, fondé sur 2 piliers"
+      ],
+      "a": 1,
+      "e": "Le règlement DORA porte sur la résilience opérationnelle numérique (gestion des risques TIC et cybersécurité) et repose sur 5 piliers ; l'ACPR accompagne sa mise en œuvre."
+    },
+    {
+      "id": "amf-m02-q6",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Chez un PSI, quelle fonction nécessite une carte professionnelle ?",
+      "o": [
+        "Analyste financier",
+        "Contrôleur des risques",
+        "Opérateur de back-office (post-marché)"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q7",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les fonctions suivantes exercées au sein d'une société de gestion de portefeuille, laquelle nécessite une carte professionnelle délivrée par l'AMF ?",
+      "o": [
+        "Le Responsable de la Conformité et du Contrôle Interne (RCCI)",
+        "Le responsable du middle-office",
+        "Le gérant d'OPC"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q8",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Y a-t-il une différence entre le responsable de la conformité et du contrôle interne (RCCI) et le responsable de la conformité pour les services d'investissement (RCSI) ?",
+      "o": [
+        "Oui, le RCSI est responsable de la conformité au sein des sociétés de gestion de portefeuille alors que le RCCI est responsable de la conformité au sein des autres prestataires de services d'investissement",
+        "Oui, le RCCI est responsable de la conformité au sein des sociétés de gestion de portefeuille alors que le RCSI est responsable de la conformité au sein des autres prestataires de services d'investissement",
+        "Non, RCCI et RCSI ont la même signification"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q9",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de règles de bonne conduite, le règlement général de l'AMF précise que les prestataires de services d'investissement doivent :",
+      "o": [
+        "Préserver l'intégrité du marché et les intérêts de leurs clients",
+        "Restreindre les services qu'ils fournissent pour éviter tout conflit d'intérêts",
+        "S'interdire d'exercer des activités de marché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q10",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle règle s'applique aux personnes travaillant dans la fonction conformité ?",
+      "o": [
+        "Elles doivent être impliquées dans l'exécution des services et activités qu'elles contrôlent",
+        "Elles ne sont pas impliquées dans l'exécution des services et activités qu'elles contrôlent",
+        "Elles peuvent être impliquées dans l'exécution de certains services et activités qu'elles contrôlent, sous réserve d'un accord écrit de l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q11",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Selon quelle modalité l'AMF délivre-t-elle, en principe, la carte professionnelle de responsable de la conformité pour les services d'investissement au titulaire de ces cartes ?",
+      "o": [
+        "Par l'organisation d'un examen professionnel",
+        "Par un tirage au sort",
+        "Par une sélection sur dossier"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q12",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans une société de gestion, la fonction de conformité est confiée à :",
+      "o": [
+        "Un responsable de la conformité pour les services d'investissement (RCSI)",
+        "Un responsable de la conformité et du contrôle interne (RCCI)",
+        "Un responsable de la conformité et de la sécurité financière (RCSF)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q13",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les missions du responsable de la conformité d'un prestataire de services d'investissement (PSI) ?",
+      "o": [
+        "Contrôler l'emploi du temps des salariés du PSI",
+        "Prendre en charge les conflits entre les professionnels et leurs clients",
+        "Contrôler le respect par le PSI de ses obligations professionnelles"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q14",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est l'un des principes fondamentaux des règles de bonne conduite en matière de services d'investissement ?",
+      "o": [
+        "Fournir à ses clients des informations précises et exactes sur les performances futures des investissements proposés",
+        "Proposer à ses clients en priorité les investissements susceptibles d'engendrer les gains les plus élevés",
+        "Fournir à ses clients des informations claires, exactes et non trompeuses"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q15",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Pour une société de gestion, quels sont les deux niveaux des dispositifs de contrôle interne et de conformité ?",
+      "o": [
+        "L'audit interne et le contrôle interne",
+        "Le contrôle de gestion et le contrôle des risques",
+        "Le contrôle permanent, intégrant le dispositif de conformité, et le contrôle périodique"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q16",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Afin de favoriser l'intégrité du marché et de servir au mieux les intérêts des clients, les Prestataires de Services d'Investissement (PSI) doivent agir de manière :",
+      "o": [
+        "Honnête, loyale et professionnelle",
+        "Honnête, louable et professionnelle",
+        "Honnête, loyale et protectrice"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q17",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le code monétaire et financier impose aux PSI d'agir d'une manière qui :",
+      "o": [
+        "Permet d'offrir aux clients le meilleur rapport qualité-prix des services proposés, sans avoir à préserver l'intégrité du marché",
+        "Sert au mieux l'intérêt du client et respecte l'intégrité des marchés",
+        "Favorise la circulation d'informations privilégiées"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q18",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le responsable de la conformité d'un prestataire de services d'investissement est en charge :",
+      "o": [
+        "De la collecte des ordres en provenance des clients",
+        "Du traitement administratif des opérations",
+        "Du contrôle de l'efficacité des mesures permettant d'éviter tout manquement aux obligations professionnelles"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q19",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le Responsable de la conformité et du contrôle interne est-il titulaire d'une carte professionnelle ?",
+      "o": [
+        "Oui, il est titulaire d'une carte professionnelle délivrée par le PSI",
+        "Oui, il est titulaire d'une carte professionnelle délivrée par l'AMF",
+        "Oui, il est titulaire d'une carte professionnelle délivrée par l'association professionnelle à laquelle adhère le PSI"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q20",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les obligations générales du prestataire de services d'investissement (PSI) en matière de conformité ?",
+      "o": [
+        "Etablir des procédures de détection des risques de manquements à leurs obligations professionnelles par ses dirigeants, salariés et par les personnes travaillant pour son compte",
+        "Assurer une formation conformité de 75 heures minimum chaque année à ses collaborateurs",
+        "Animer des réunions d'information hebdomadaires et assurer une politique de communication interne dédiées à la conformité"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q21",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La personne désignée comme RCCI, responsable de la conformité et du contrôle interne :",
+      "o": [
+        "Peut être choisie librement et sans restriction",
+        "Doit avoir obtenu une habilitation délivrée par la Préfecture",
+        "Doit avoir obtenu une carte professionnelle délivrée par l'AMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q22",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le champ d'intervention de la conformité pour un PSI ?",
+      "o": [
+        "Tous les secteurs d'activité du PSI",
+        "Les opérations des salles de marché",
+        "La supervision de certaines opérations comptables"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q23",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les propositions suivantes, quelles sont celles qui relèvent des règles de bonne conduite que doit avoir un prestataire de services d'investissement (PSI) ?",
+      "o": [
+        "En tant que professionnel, le PSI a des obligations vis-à-vis de ses clients. La réglementation ne lui impose pas le respect de règles de bonne conduite vis-à-vis du marché",
+        "Le PSI doit, d'une part, agir de manière honnête, loyale et professionnelle pour servir au mieux l'intérêt des clients, et, d'autre part, favoriser l'intégrité du marché",
+        "Le PSI doit essentiellement veiller à l'intégrité du marché. La primauté de l'intérêt du client est laissée à la discrétion de chaque PSI"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q24",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Comment s'appelle le responsable de la conformité au sein d'une société de gestion de portefeuille ?",
+      "o": [
+        "Le RCCI : Responsable du contenu collectif des investissements",
+        "Le RCCI : Responsable de la coordination des contrôleurs internes",
+        "Le RCCI : Responsable de la conformité et du contrôle interne"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q25",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le responsable de la conformité et du contrôle interne (RCCI) est le responsable de la conformité au sein :",
+      "o": [
+        "Des prestataires de services d'investissement (PSI) autres que les sociétés de gestion de portefeuille",
+        "Des sociétés de gestion de portefeuille",
+        "Des établissements de crédit"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q26",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la conséquence pour un collaborateur qui signale un dysfonctionnement en utilisant, de bonne foi, la procédure d'alerte éthique existant au sein de sa société ?",
+      "o": [
+        "Il est protégé et ne fera pas l'objet de mesures discriminatoires, notamment en matière de licenciement, de rémunération ou de formation",
+        "Il peut faire l'objet de sanctions disciplinaires si les faits dénoncés s'avèrent par la suite inexacts",
+        "Il n'encourt pas de sanctions disciplinaires en révélant les faits répréhensibles dont il est l'auteur"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q27",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les trois propositions, laquelle est une transaction personnelle au sens de l'AMF ?",
+      "o": [
+        "Une transaction effectuée par une personne concernée pour son propre compte portant sur un OPC dont il est le gérant financier",
+        "Une transaction effectuée par le PSI pour son compte propre",
+        "Une transaction effectuée par un PSI dans le cadre d'un mandat de gestion confié par une personne concernée"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q28",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un collaborateur signale un manquement au code de déontologie, il exerce :",
+      "o": [
+        "Sa faculté d'alerte éthique",
+        "Sa faculté d'alerte d'urgence",
+        "Sa faculté d'alerte hiérarchique"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q29",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les personnes qui participent à la fonction de conformité au sein d'une société de gestion de portefeuille d'OPCVM :",
+      "o": [
+        "Ne doivent pas être impliquées dans l'exécution des services et activités qu'elles contrôlent",
+        "Peuvent être impliquées dans l'exécution des services et activités qu'elles contrôlent",
+        "Doivent être impliquées dans l'exécution des services et activités qu'elles contrôlent"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q30",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'appelle-t-on la zone Euro ?",
+      "o": [
+        "L'ensemble des pays de l'Union Européenne ayant adopté l'Euro",
+        "L'ensemble des pays du monde entier qui font des transactions en Euros",
+        "L'ensemble des pays européens"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q31",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les règles de bonne conduite imposées par la directive MIF aux prestataires de services d'investissement figure l'obligation :",
+      "o": [
+        "De nommer un responsable de conformité pour chaque service d'investissement",
+        "De délivrer des informations claires, exactes et non trompeuses aux clients",
+        "De s'abstenir de commercialiser des produits risqués aux clients"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q32",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les responsables de la conformité doivent disposer d'une carte professionnelle délivrée par :",
+      "o": [
+        "La Banque de France",
+        "L'Autorité des Marchés Financiers (AMF)",
+        "L'Autorité de Contrôle Prudentiel et de Résolution (ACPR)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q33",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le rôle principal de la fonction de conformité pour un prestataire de services d'investissement (PSI) ?",
+      "o": [
+        "La validation du Règlement général de l'AMF",
+        "Le contrôle et l'évaluation des procédures",
+        "Le contrôle et la sanction des manquements"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q34",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Comment définir la déontologie pour un prestataire de services d'investissement (PSI) ?",
+      "o": [
+        "La déontologie se définit comme l'ensemble des devoirs et des règles qu'impose à des professionnels l'exercice de leur métier",
+        "Elle se définit comme l'ensemble des normes prudentielles à respecter vis-à-vis des clients \"de détail\"",
+        "Elle représente l'ensemble des valeurs de chaque salarié de ce PSI"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q35",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le Règlement Général de l'AMF précise que le Prestataire de Services d'Investissement (PSI) doit agir d'une manière honnête, loyale et professionnelle. Pour quels objectifs ?",
+      "o": [
+        "Servir au mieux l'intérêt du client et respecter l'intégrité des marchés",
+        "Servir au mieux ses intérêts propres sans nuire ni aux intérêts du client ni à l'intégrité du marché",
+        "Servir l'intérêt du client quitte à ne pas le dénoncer même s 'il réalise un abus de marché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q36",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quelle mesure, la mise en place d'une fonction conformité au sein des Prestataires de Services d'Investissement (PSI) est-elle obligatoire ?",
+      "o": [
+        "Elle est optionnelle si le PSI réalise des prestations exclusivement pour des clients professionnels",
+        "Elle est obligatoire dans tous les cas",
+        "Elles est obligatoirement externalisée à un autre PSI ne faisant pas partie du même groupe pour éviter tous conflits d'intérêts"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q37",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Au sein d'un Prestataire de Services d'Investissement (PSI), quelles sont les règles de gouvernance de la fonction conformité ?",
+      "o": [
+        "Cette fonction est indépendante de tout contrôle et ne rapporte qu'aux autorités de surveillance (AMF et ACPR) qui contrôlent et valident qu'elle dispose chaque année d'une équipe et d'un budget adéquat",
+        "Cette fonction est directement rattachée aux services opérationnels pour favoriser les interactions et bénéficier des moyens matériels de ces services",
+        "Cette fonction est autonome, rattachée directement à la Direction et doit disposer des moyens matériels et humains suffisants"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q38",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les principales règles de bonne conduite que doit respecter un prestataire de services d'investissement ?",
+      "o": [
+        "Il doit s'assurer que les services d'investissement qu'il rend permettent à son client d'atteindre l'objectif de gain fixé préalablement",
+        "Il doit agir d'une manière honnête, loyale et professionnelle, qui serve au mieux l'intérêt des clients et favorise l'intégrité des marchés",
+        "Il doit s'assurer que les services d'investissement qu'il rend dégagent une rentabilité suffisante"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q39",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le RCCI est en charge de :",
+      "o": [
+        "La fonction de conformité, du contrôle permanent et du contrôle périodique",
+        "La gestion des risques",
+        "La fonction de conformité uniquement"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q40",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les codes de bonne conduite destinés à s'appliquer aux prestations de services d'investissement sont élaborés par :",
+      "o": [
+        "L'AMF",
+        "L'AMF, conjointement avec l'ACPR",
+        "Une association professionnelle, l'AMF s'assurant de la compatibilité de ses dispositions avec celles du RGAMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q41",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre d'un sujet interne à l’entreprise, le lanceur d’alerte peut signaler des faits :",
+      "o": [
+        "Dont il a eu personnellement connaissance mais aussi qui lui ont été simplement rapportés",
+        "Dont il a eu connaissance en surfant sur les réseaux sociaux",
+        "Uniquement dont il a eu personnellement connaissance"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q42",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de traitement des réclamations, laquelle de ces trois propositions est une bonne pratique mise en avant par les autorités de tutelle ?",
+      "o": [
+        "Un traitement différencié en fonction du portefeuille client",
+        "Une confirmation orale de la bonne prise en compte de la réclamation pour préserver la relation commerciale",
+        "Une information claire et transparente sur les dispositifs de traitement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q43",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Combien de grands piliers structurent le règlement DORA (Digital Operational Resilience Act) pour les entités financières ?",
+      "o": [
+        "Quatre",
+        "Cinq",
+        "Trois"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q44",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est l'objet du règlement DORA (Digital Operational Resilience Act) ?",
+      "o": [
+        "Etablir des règles en matière de cyber-sécurité et de gestion des risques informatiques",
+        "Remplacer le règlement sur la protection des données",
+        "Harmoniser la solvabilité et la liquidité des banques"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q45",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle thématique est au cœur du règlement européen DORA dans le secteur financier ?",
+      "o": [
+        "La gestion des risques liés aux technologies de l’information et de la communication (TIC)",
+        "La lutte contre la fraude fiscale des entreprises",
+        "La lutte contre le blanchiment"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q46",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Que doit faire un PSI si les mesures mises en place dans sa politique de gestion des conflits d'intérêts ne suffisent pas à écarter le risque de porter atteinte aux intérêts d'un client ?",
+      "o": [
+        "Poursuivre l'opération sans rien dire si le rendement est positif",
+        "Informer clairement les clients concernés de la nature ou de la source du conflit",
+        "Transférer automatiquement le client chez un autre PSI",
+        "Déclarer l'opération à TRACFIN"
+      ],
+      "a": 1,
+      "e": "Lorsque les mesures organisationnelles et administratives sont insuffisantes pour garantir que le risque de conflit d'intérêts est écarté, le PSI doit informer clairement les clients concernés."
+    },
+    {
+      "id": "amf-m02-q47",
+      "i": 1,
+      "cat": "A",
+      "num": true,
+      "q": "Combien de temps un PSI doit-il conserver sa « liste de surveillance » recensant les émetteurs sur lesquels il détient une information privilégiée ?",
+      "o": [
+        "1 an",
+        "3 ans",
+        "5 ans",
+        "10 ans"
+      ],
+      "a": 2,
+      "e": "La liste de surveillance tenue par le PSI (émetteurs sur lesquels il détient une information privilégiée) doit être conservée pendant 5 ans."
+    },
+    {
+      "id": "amf-m02-q48",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quels cas les rétrocessions (commissions reçues de tiers) doivent-elles être intégralement reversées au client ?",
+      "o": [
+        "En gestion sous mandat et en conseil en investissement indépendant",
+        "Uniquement pour les ordres exécutés sur un marché réglementé",
+        "Uniquement lorsque le client est une contrepartie éligible",
+        "Jamais, elles sont toujours conservées par le PSI"
+      ],
+      "a": 0,
+      "e": "En gestion sous mandat (gestion de portefeuille pour compte de tiers) et en conseil en investissement indépendant, aucune rétrocession ne peut être conservée : elles doivent être reversées au client."
+    },
+    {
+      "id": "amf-m02-q49",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "À quoi servent principalement les « murailles de Chine » (barrières à l'information) au sein d'un établissement financier ?",
+      "o": [
+        "À limiter le montant des ordres exécutés pour un même client",
+        "À séparer les activités sources de conflits d'intérêts et empêcher la circulation indue d'informations privilégiées",
+        "À bloquer les virements internationaux vers les pays tiers",
+        "À séparer les clients professionnels des clients non professionnels"
+      ],
+      "a": 1,
+      "e": "Les barrières à l'information (murailles de Chine) identifient les zones sensibles, séparent les activités sources de conflits et empêchent la circulation indue d'informations privilégiées (tout franchissement étant strictement encadré)."
+    },
+    {
+      "id": "amf-m02-q50",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quel code édicte les règles de conflit d'intérêts chez les prestataires de services d'investissement (PSI) ?",
+      "o": [
+        "Le Code Pénal",
+        "Le Code Monétaire et Financier",
+        "Le Code Civil"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q51",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Que signifient les expressions \"murailles de Chine\" ou \"barrières à l'information\" ?",
+      "o": [
+        "Le refus de communiquer aux clients des informations les concernant",
+        "L'identification des secteurs, services, départements ou toutes autres entités, susceptibles de détenir des informations privilégiées",
+        "La mise en place de procédures permettant d'éviter la fuite de capitaux de l'entreprise vers l'étranger"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q52",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le but des procédures connues sous le nom de \"murailles de Chine\" ?",
+      "o": [
+        "Prendre toutes les mesures raisonnables pour empêcher les conflits d'intérêts de porter atteinte aux intérêts propres du PSI",
+        "Renforcer le contrôle des clients ressortissants des pays émergents",
+        "Prendre toutes les mesures raisonnables pour empêcher les conflits d'intérêts de porter atteinte aux intérêts des clients du PSI"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q53",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas le PSI doit-il maintenir des dispositions opérationnelles pour interdire aux \"personnes concernées\" de réaliser des transactions personnelles ?",
+      "o": [
+        "Incompatibilités avec les obligations professionnelles du PSI",
+        "Utilisation abusive d'informations publiques",
+        "Transactions n'entrant pas dans le cadre des abus de marché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q54",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les mesures prises par un prestataire de services d'investissement pour séparer les activités susceptibles d'engendrer des conflits d'intérêts sont appelées :",
+      "o": [
+        "Mur de l'Atlantique",
+        "Murailles de Chine",
+        "Paravent de Chine"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q55",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "A quoi sert une liste de surveillance?",
+      "o": [
+        "A indiquer au public les valeurs suivies par l'établissement",
+        "A recenser les émetteurs et les instruments financiers sur lesquels le PSI dispose d'une information privilégiée",
+        "A recenser les personnes qui ont commis un manquement à la règlementation abus de marché"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q56",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les procédures dites \"muraille de Chine\" doivent permettre :",
+      "o": [
+        "D'assurer la liquidité des marchés financiers",
+        "De prévenir la circulation indue d'informations privilégiées",
+        "De promouvoir la circulation de l'information financière au niveau international"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q57",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les mesures prises par un prestataire de services d'investissement en matière de transactions personnelles ont vocation à s'appliquer :",
+      "o": [
+        "Exclusivement aux personnes concernées ayant accès à des informations privilégiées ou confidentielles",
+        "Exclusivement aux personnes concernées intervenant dans des activités susceptibles de donner lieu à conflit d'intérêts",
+        "Aux personnes concernées intervenant dans des activités susceptibles de donner lieu à conflit d'intérêt ou ayant accès à des informations privilégiées ou confidentielles"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q58",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "À quoi correspond l'acte de \"franchissement de la barrière à l'information\" chez un prestataire de services d'investissement ?",
+      "o": [
+        "Il s'agit de l'autorisation exceptionnelle donnée à une personne d'utiliser une information privilégiée pour une transaction personnelle",
+        "Il s'agit de l'autorisation donnée à une personne concernée au sein d'une entité d'apporter son concours à une autre entité dans le cas où l'une des entités détient des informations privilégiées",
+        "Il s'agit de l'autorisation donnée à un collaborateur de la salle des marchés d'effectuer des opérations sur des marchés non réglementés"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q59",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la réglementation européenne des transactions personnelles, quelle contrainte réglementaire s'applique à une personne dite \"concernée\" ?",
+      "o": [
+        "Conserver ses titres trois jours minimum avant de les vendre",
+        "Détenir un compte dans la banque où il travaille",
+        "Informer sans délai son employeur de toute transaction personnelle réalisée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q60",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La notion de \"barrières à l'information\" :",
+      "o": [
+        "Désigne un ensemble de procédures dont l'objet est de prévenir la circulation indue d'informations privilégiées",
+        "Désigne les règles de protection de l'information sur les marchés réglementés",
+        "Désigne les nouveaux moyens informatiques mis en place pour lutter contre le piratage informatique"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q61",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "L'existence de barrières à l'information :",
+      "o": [
+        "Oblige un PSI à n'exercer qu'une seule prestation de service d'investissement",
+        "Interdit à un PSI d'avoir des clients émetteurs et investisseurs",
+        "Impose à un PSI d'identifier et de contrôler spécifiquement les secteurs de son activité où peuvent circuler des informations privilégiées"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q62",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les mesures que les prestataires de services d'investissement doivent prendre pour empêcher les conflits d'intérêts de porter atteinte aux intérêts des clients doivent être :",
+      "o": [
+        "Raisonnables et appropriées",
+        "Radicales et appropriées",
+        "Radicales"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q63",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La politique de gestion des conflits d'intérêts appliquée par un PSI est déterminée :",
+      "o": [
+        "Par Euronext",
+        "Par le PSI lui-même",
+        "Par des associations de consommateurs"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q64",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque les mesures prises pour éviter les conflits d'intérêts sont insuffisantes, qui le prestataire doit-il informer ?",
+      "o": [
+        "Les clients concernés",
+        "Les intermédiaires de marché",
+        "L'ACPR"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q65",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La médiation est un mode de :",
+      "o": [
+        "Règlement des conflits devant les tribunaux administratifs",
+        "Règlement judiciaire des conflits",
+        "Règlement amiable des conflits"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q66",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'appelle-t-on \"liste d'interdiction\" ?",
+      "o": [
+        "Une liste répertoriant les émetteurs ou les instruments financiers susceptibles d'avoir un lien avec le blanchiment de capitaux",
+        "Une liste répertoriant les émetteurs ou les instruments financiers pour lesquels le PSI doit restreindre son activité",
+        "Une liste répertoriant les émetteurs ou les instruments financiers dont la négociation n'est pas autorisée à la clientèle particulière"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q67",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Un établissement financier qui exerce différentes activités, par exemple pour compte propre et pour compte de clients :",
+      "o": [
+        "N'a aucune obligation règlementaire en la matière",
+        "Peut privilégier son compte propre",
+        "Doit instaurer des mesures permettant d'empêcher les conflits d'intérêts avec ses clients"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q68",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles opérations réalisées par un gérant de fonds d'investissement sur les marchés financiers sont considérées comme des \"transactions personnelles\" susceptibles de restrictions voire d'interdiction ?",
+      "o": [
+        "Les souscriptions pour son propre compte de parts ou actions du fonds d 'investissement qu'il gère",
+        "Aucune transaction ne peut être qualifiée de \"personnelle\" du fait de son statut de gérant professionnel",
+        "Toutes les opérations effectuées à titre professionnel au titre du fonds d 'investissement qu'il gère"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q69",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le Prestataire de Services d'Investissement (PSI) prend toute mesure raisonnable lui permettant de détecter les situations de conflits d'intérêts entre le PSI et ses clients. Quelle situation parmi les suivantes est une situation de conflit d'intérêts ?",
+      "o": [
+        "Un PSI applique des niveaux de frais à ses clients beaucoup plus élevés que la moyenne du marché",
+        "Dans le cadre d'un mandat de gestion, le PSI applique une stratégie d'investissement que son client n'a pas validé",
+        "Dans le cadre d'un conseil en investissement, un PSI incite ses conseillers à proposer à leurs clients des produits lui procurant des commissions élevées plutôt que des produits les plus adaptés à leurs situations"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q70",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Selon l'ESMA, les personnes formulant des recommandations d’investissement auprès d’un large public, notamment sur les réseaux sociaux doivent les présenter :",
+      "o": [
+        "De la façon dont ils le souhaitent en déclinant ou non leur identité",
+        "De manière simple et illustrée, même de façon anonyme",
+        "De manière objective et transparente et divulguer leur identité"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q71",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque les dispositions organisationnelles prises par une société de gestion de portefeuille pour prévenir les conflits d'intérêts ne suffisent pas à garantir que le risque de porter atteinte aux intérêts des clients sera évité, cette société doit d'abord informer de ces risques :",
+      "o": [
+        "Le dépositaire de ce fonds",
+        "Ses clients",
+        "Le commissaire aux comptes"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q72",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un conflit d'intérêts est identifié, le PSI a le droit :",
+      "o": [
+        "D'interroger les proches des personnes impliquées dans des activités donnant lieu à conflits",
+        "De mettre en place une surveillance séparée des personnes impliquées dans des activités donnant lieu à conflits",
+        "D'accéder aux échanges privés entre personnes impliquées dans des activités donnant lieu à conflits"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q73",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque le prestataire de services sur actifs numériques (PSAN) est un prestataire de services d'investissement, la politique de gestion des conflits d'intérêts porte :",
+      "o": [
+        "Uniquement sur les services sur actifs numériques",
+        "A la fois sur les services sur actifs numériques et sur les services d'investissement",
+        "Uniquement sur les services d'investissement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q74",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de gestion des conflits d'intérêts, un conseiller en investissements financiers établit une politique :",
+      "o": [
+        "Qui doit demeurer opérationnelle et appropriée au regard de sa taille et de son organisation",
+        "Qui est indépendante de la complexité de son activité",
+        "Qui est indépendante de la taille de son entité"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q75",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le conseiller en investissements financiers doit réviser sa politique en matière de gestion des conflits d'intérêts :",
+      "o": [
+        "Tous les 3 ans",
+        "Au moins une fois par an",
+        "Obligatoirement tous les 6 mois"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q76",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Une société de gestion de portefeuille :",
+      "o": [
+        "Peut disposer d'une politique de gestion des conflits d'intérêts écrite",
+        "Est exonérée de l'obligation d'élaborer une politique de gestion des conflits d'intérêts",
+        "Doit disposer d'une politique de gestion des conflits d'intérêts écrite"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q77",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de conformité, la \"muraille de Chine\" signifie :",
+      "o": [
+        "L'indépendance du responsable de la fonction Conformité du PSI vis-à-vis des services du front-office",
+        "La non-ingérence dans les affaires des clients du PSI",
+        "La séparation des activités susceptibles de générer des conflits d'intérêts"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q78",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La liste de surveillance établie dans le cadre de réglementation Abus de marché doit être conservée :",
+      "o": [
+        "Un an",
+        "Cinq ans",
+        "Dix ans"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q79",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les Prestataires (sociétés de gestion, conseillers en investissements financiers …) doivent impérativement :",
+      "o": [
+        "Limiter les rémunérations perçues à un montant fixé avec l’accord du client",
+        "Restituer aux clients les rémunérations perçues dans le cadre de la gestion sous mandat et du conseil indépendant",
+        "Annoncer à leurs clients les rémunérations qu’ils vont toucher, s’ils veulent les conserver"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q80",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Un client envoie une réclamation à son PSI. Quels sont les délais réglementaires d'accusé de réception et de réponse ?",
+      "o": [
+        "Accusé de réception sous 5 jours et réponse sous 1 mois",
+        "Accusé de réception sous 10 jours ouvrables et réponse sous 2 mois maximum à compter de l'envoi par le client",
+        "Accusé de réception sous 15 jours calendaires et réponse sous 3 mois",
+        "Aucun délai légal n'est imposé pour les clients professionnels"
+      ],
+      "a": 1,
+      "e": "Le dispositif de traitement des réclamations (obligatoire et gratuit pour tous les clients) impose un accusé de réception sous 10 jours ouvrables et une réponse sous 2 mois maximum, comptés depuis l'envoi par le client."
+    },
+    {
+      "id": "amf-m02-q81",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Un client qui conteste un litige relatif à un crédit bancaire peut-il saisir le Médiateur de l'AMF ?",
+      "o": [
+        "Oui, le Médiateur de l'AMF est compétent pour tous les litiges bancaires",
+        "Non, les crédits bancaires sont hors champ du Médiateur de l'AMF et relèvent du médiateur bancaire",
+        "Oui, uniquement si le montant dépasse 15 000 €",
+        "Oui, même si une action en justice est déjà engagée"
+      ],
+      "a": 1,
+      "e": "Le Médiateur de l'AMF (gratuit, saisi après une démarche écrite restée insatisfaisante ou sans réponse au bout de 2 mois) est compétent en matière financière (gestion de portefeuille, épargne salariale…), mais pas pour les crédits bancaires ni si une action en justice est engagée."
+    },
+    {
+      "id": "amf-m02-q82",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Quelle amende encourt un prestataire de services de financement participatif (PSFP) qui ne respecte pas l'affichage obligatoire des coordonnées du médiateur ?",
+      "o": [
+        "1 500 €",
+        "7 500 €",
+        "15 000 €",
+        "100 000 €"
+      ],
+      "a": 2,
+      "e": "L'affichage des coordonnées et du site internet du médiateur est obligatoire ; un PSFP en défaut encourt une amende de 15 000 €."
+    },
+    {
+      "id": "amf-m02-q83",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quels cas les prestataires de services d'investissement sont-ils tenus d'avoir une procédure de traitement des réclamations ?",
+      "o": [
+        "Pour les réclamations des clients non professionnels uniquement",
+        "Pour les réclamations de tous les clients, quel que soit leur catégorie",
+        "Pour les réclamations des clients professionnels uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q84",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "A quelles obligations concernant le traitement des réclamations des clients les prestataires de services d'investissement (PSI) sont-ils soumis ?",
+      "o": [
+        "Il est obligatoire pour les prestataires de services d'investissement (PSI) de mettre en place une procédure de traitement des réclamations des clients",
+        "Le traitement des réclamations des clients relève de la seule appréciation du prestataire de services d'investissement (PSI)",
+        "Le règlement général de l'AMF oblige le prestataire à traiter les réclamations dans un délai de 3 mois maximum"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q85",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Par qui est nommé le médiateur de l'AMF ?",
+      "o": [
+        "Par le président de l'AMF après avis de l'ACPR",
+        "Par le président de l'AMF après avis du collège",
+        "Par le président de l'AMF après avis de l'ESMA"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q86",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas le client d'un PSI peut-il recourir à la médiation de l'AMF ?",
+      "o": [
+        "Pour une réclamation concernant ses relevés de compte courant",
+        "Pour une réclamation portant sur la gestion de portefeuille",
+        "Pour une réclamation portant sur un crédit"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q87",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas le médiateur de l'AMF est-il compétent en cas de litige ?",
+      "o": [
+        "Le plan épargne logement",
+        "L'épargne salariale",
+        "L'assurance vie"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q88",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La saisine du service de la médiation de l'AMF est :",
+      "o": [
+        "Payante",
+        "Réservée aux clients patrimoniaux",
+        "Gratuite"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q89",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le délai d'accusé réception à une réclamation client ?",
+      "o": [
+        "Un mois maximum à partir de la date de l'envoi de la réclamation",
+        "Dix jours ouvrables maximum à compter de l'envoi de la réclamation",
+        "Deux mois maximum à partir de la date de l'envoi de la réclamation"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q90",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "En cas de litige avec un établissement de crédit, le client :",
+      "o": [
+        "Doit obligatoirement porter le dossier en justice",
+        "Peut recourir à la médiation bancaire",
+        "Doit obligatoirement s'adresser au médiateur de l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q91",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "A partir de quand, le client d'un PSI (prestataire de services d'investissement) peut-il saisir le médiateur de l'AMF ?",
+      "o": [
+        "Après une première démarche écrite auprès du PSI, mais qui s'avère insatisfaisante",
+        "Dès qu'il a un litige avec son prestataire de services",
+        "Dans un délai d'un mois après le constat de la source du litige"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q92",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quand les prestataires de services d'investissement traitent les réclamations des clients, un enregistrement :",
+      "o": [
+        "Est obligatoire pour la réclamation et les mesures prises",
+        "N'est absolument pas obligatoire",
+        "Est obligatoire seulement pour la réclamation"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q93",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Constitue une réclamation au sens du Règlement Général de l'Autorité des Marchés Financiers (AMF) :",
+      "o": [
+        "Un appel téléphonique d'un client faisant acte de son mécontentement envers un prestataire ayant fourni un conseil en investissement",
+        "Un mail d'un client ordonnant que lui soient transmises toutes les informations relatives aux exécutions d'ordre réalisées pour son compte",
+        "Un courrier en recommandé avec accusé de réception d'un client exigeant des clarifications sur la gestion de son portefeuille"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q94",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La procédure de médiation interne est :",
+      "o": [
+        "Payante uniquement pour les frais de constitution de dossier",
+        "Payante selon l'importance du dossier",
+        "Gratuite"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q95",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Une demande d'information ou de clarification formulée par un client est-elle considérée comme une réclamation ?",
+      "o": [
+        "Oui, elle est soumise au responsable conformité qui, selon le cas, la classe ou non dans les réclamations",
+        "Oui, elle est considérée comme une réclamation car elle suppose une communication insuffisante",
+        "Non, elle n'est pas considérée comme une réclamation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q96",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le rôle du médiateur interne d'un PSI sur les dossiers de réclamation qui lui sont transmis ?",
+      "o": [
+        "Il émet un avis après avoir examiné le dossier en droit et en équité",
+        "Il renvoie les dossiers aux services concernés pour traitement",
+        "Il impose une solution amiable avec le client"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q97",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas le médiateur de l'AMF peut-il intervenir ?",
+      "o": [
+        "Pour les réclamations émanant d'un client non professionnel uniquement",
+        "Pour les réclamations émanant des clients professionnels ou non professionnels",
+        "Pour les réclamations émanant d'un client professionnel uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q98",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'une société de gestion de portefeuille d'OPCVM agréée et ayant son siège social en France commercialise un OPCVM en Espagne:",
+      "o": [
+        "Elle est libre de répondre aux réclamations des porteurs de parts ou actionnaires résidant en Espagne soit en français, soit en espagnol",
+        "Elle doit établir des procédures et des modalités appropriées afin de garantir qu'elle traitera correctement les réclamations des porteurs de parts ou actionnaires résidant en Espagne et que ceux-ci ne sont pas limités dans l'exercice de leurs droits",
+        "Les porteurs de parts ou actionnaires résidant en Espagne devront faire part de leurs éventuelles réclamations en français afin que celles-ci soient prises en compte par la société de gestion de portefeuille"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q99",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les obligations des PSI (Prestataires de Services en Investissement) en matière de suivi des réclamations ?",
+      "o": [
+        "Les PSI ne peuvent pas utiliser les réclamations pour détecter des dysfonctionnements",
+        "Les PSI doivent identifier les dysfonctionnements et mettre en place les actions correctives",
+        "Les PSI ont uniquement des obligations de traitement à respecter vis-à-vis des clients"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q100",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "En matière de traitement des réclamations clients, le PSI doit :",
+      "o": [
+        "Traiter en priorité de manière transparente et efficace les réclamations des clients les plus fidèles",
+        "Etablir et maintenir opérationnelle une procédure efficace et transparente en vue du traitement de la réclamation dans un délai maximum de 2 mois",
+        "Traiter en priorité les réclamations des clients ayant une grande surface financière"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q101",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Si un client engage une procédure judiciaire, il :",
+      "o": [
+        "Peut simultanément s'adresser au médiateur de la consommation",
+        "Doit obligatoirement adhérer à une association de défense des consommateurs",
+        "Ne peut pas recourir à la médiation de la consommation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q102",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Le médiateur de l'AMF peut être saisi :",
+      "o": [
+        "Uniquement par les personnes morales",
+        "Par tout épargnant, personne physique ou morale, quand le montant du préjudice est supérieur à 10 000 €",
+        "Par tout épargnant, personne physique ou morale, quel que soit le montant du préjudice"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q103",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "En cas de litige, un client peut saisir le médiateur de l'AMF en l'absence de réponse de la part du prestataire d'un service financier au bout de :",
+      "o": [
+        "3 mois",
+        "2 mois",
+        "1 mois"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q104",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quels litiges, parmi les suivants, ne sont pas éligibles à la médiation de l'AMF ?",
+      "o": [
+        "Les litiges relatifs à la transmission et réception d'ordres de bourse",
+        "Les litiges relatifs à la gestion de portefeuille",
+        "Les litiges relatifs aux crédits bancaires"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q105",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les obligations d'un Prestataire en Services d'Investissement (PSI) en matière de traitement des réclamations ?",
+      "o": [
+        "Le PSI doit établir et maintenir opérationnelle une procédure efficace et transparente en vue du traitement raisonnable et rapide des réclamations adressées par ses clients",
+        "Le PSI doit déléguer le traitement des réclamations adressées par ses clients existants ou potentiels à une société externe, indépendante et agréée par l'AMF",
+        "Le PSI doit vérifier que les réclamations des clients professionnels sont traitées après les réclamations des clients non-professionnels"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q106",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Lorsqu'un client porte réclamation, le PSI doit accuser réception de la réclamation dans les dix jours ouvrables à compter de la date d'envoi de la réclamation écrite par le client. Dans quel délai doit-il ensuite faire parvenir sa réponse au client ?",
+      "o": [
+        "Dans les 2 mois à partir de la date d'envoi de la réclamation par le client",
+        "Dans les 6 mois à partir de la date d'envoi de la réclamation par le client",
+        "Dans les 30 jours à partir de la réception de la réclamation"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q107",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La procédure de traitement des réclamations au sein des PSI implique que le client puisse présenter sa réclamation à son interlocuteur habituel avant de se tourner vers un service dédié. Quelles sont les règles de gouvernances de ce service particulier ?",
+      "o": [
+        "Il doit être contrôlé par les opérationnels pouvant être mis en cause",
+        "Il doit être séparé des équipes opérationnelles pouvant être mises en cause",
+        "Il doit être dirigé par le médiateur interne du PSI de façon indépendante"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q108",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quels sont les frais applicables au titre de la procédure de gestion des réclamations ?",
+      "o": [
+        "Les réclamations doivent toujours être gratuites pour les clients sauf en cas de recours au médiateur",
+        "Les réclamations peuvent générer des frais à condition que le prix soit raisonnable et ait vocation à couvrir uniquement les frais de traitement du dossier",
+        "Les réclamations doivent toujours être gratuites pour les clients"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q109",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Le médiateur de l'AMF est compétent en matière :",
+      "o": [
+        "Financière",
+        "Bancaire",
+        "D'assurance"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q110",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La décision du médiateur en cas de litige entre un client et sa banque :",
+      "o": [
+        "Est imposée aux parties",
+        "Met fin au litige",
+        "Peut être acceptée ou non par les parties"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q111",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles informations doivent être visibles sur le site internet et les supports du professionnel en ce qui concerne les options de médiation pour les litiges relevant de la compétence de l'AMF ?",
+      "o": [
+        "Les statistiques de résolution des litiges passés",
+        "La mise en place d'une médiation externe",
+        "Les coordonnées du médiateur compétent ainsi que l’adresse de son site internet"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q112",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Le délai de 2 mois maximum pour répondre à la réclamation du client est calculé :",
+      "o": [
+        "A partir de la date d’envoi de la réclamation par le client",
+        "A partir de la date de traitement de la réclamation",
+        "A partir de la date de réception"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q113",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Quel est le délai pour accuser réception de la réclamation écrite ?",
+      "o": [
+        "10 jours ouvrables maximum à compter de la réception de la réclamation écrite",
+        "10 jours calendaires maximum à compter de la réception de la réclamation écrite",
+        "10 jours ouvrables maximum à compter de la date d’envoi de la réclamation écrite"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q114",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle condition doit être remplie pour les réclamations exprimées à l'oral ou par messagerie instantanée ne permettant pas au client de disposer d’une copie datée de sa réclamation ?",
+      "o": [
+        "Le client doit être invité à formaliser son mécontentement au moyen d’un support écrit durable s’il ne peut lui être donné immédiatement entière satisfaction",
+        "Les réclamations doivent être ignorées car elles ne sont pas valables",
+        "Le client doit recevoir une réponse immédiate à sa réclamation"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q115",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Que doit obligatoirement comporter une réponse écrite à une réclamation ?",
+      "o": [
+        "Les informations permettant de saisir le médiateur compétent",
+        "Les coordonnées du directeur d’agence",
+        "La référence au DIC (Document d’Information Clé) concerné"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q116",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Quelle est la sanction encourue par un prestataire de services de financement participatif qui ne communiquerait pas au client les coordonnées du (des) médiateur(s) dont il relève ?",
+      "o": [
+        "Une amende administrative de 5 000 euros",
+        "Aucune car ces prestataires ne sont pas soumis à la réglementation de l'AMF en matière de traitement des réclamations",
+        "Une amende administrative de 15 000 euros"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m02-q117",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "L' Instruction-recommandation AMF DOC-2012-07 relative au traitement des réclamations s'applique, notamment :",
+      "o": [
+        "Aux prestataires de services sur actifs numériques agréés et aux intermédiaires en biens divers",
+        "Aux prestataires de services sur actifs numériques agréés mais pas aux intermédiaires en biens divers",
+        "Aux intermédiaires en biens divers mais pas aux prestataires de services sur actifs numériques agréés"
+      ],
+      "a": 0,
+      "e": ""
+    }
+  ],
+  "formulas": []
+}

@@ -1,0 +1,3938 @@
+{
+  "id": "m09",
+  "index": 8,
+  "number": 9,
+  "name": "Fonctionnement des marchés",
+  "weights": {
+    "catA": 2,
+    "catC": 5
+  },
+  "sumatra": "Back-office",
+  "maps": [
+    {
+      "t": "Lieux d'exécution et acteurs",
+      "r": [
+        "Lieux d'exécution et acteurs du marché",
+        [
+          [
+            "Marché financier",
+            [
+              [
+                "Lieu physique ou virtuel",
+                []
+              ]
+            ]
+          ],
+          [
+            "Lieux d'exécution (MIF 2)",
+            [
+              [
+                "Marché réglementé",
+                [
+                  [
+                    "Euronext compartiments A, B et C",
+                    [
+                      [
+                        "Classés selon la capitalisation",
+                        []
+                      ]
+                    ]
+                  ],
+                  [
+                    "Entreprise de marché : société commerciale privée (Euronext)",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "SMN (système multilatéral de négociation)",
+                [
+                  [
+                    "Actions déjà admises sur un marché réglementé de l'EEE",
+                    []
+                  ],
+                  [
+                    "Euronext Growth : PME",
+                    []
+                  ],
+                  [
+                    "Euronext Access : PME hors marché réglementé",
+                    []
+                  ],
+                  [
+                    "Mêmes règles de transparence qu'un marché réglementé",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "OTF (système organisé de négociation)",
+                [
+                  [
+                    "Obligations, produits structurés, quotas d'émission, dérivés",
+                    []
+                  ],
+                  [
+                    "Jamais d'actions",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Internalisateur systématique",
+                [
+                  [
+                    "PSI qui exécute les ordres de ses clients face à son propre compte",
+                    []
+                  ],
+                  [
+                    "En dehors d'un marché réglementé",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Gré à gré (OTC)",
+                [
+                  [
+                    "Pas de bourse centralisée",
+                    []
+                  ],
+                  [
+                    "Publication via un dispositif agréé (APA)",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Dark pools",
+                [
+                  [
+                    "Ordres de grande taille",
+                    []
+                  ],
+                  [
+                    "Aucune transparence avant la négociation",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Acteurs",
+            [
+              [
+                "Membre négociateur / broker",
+                [
+                  [
+                    "Les non-membres lui transmettent leurs ordres",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Market maker / teneur de marché / animateur",
+                [
+                  [
+                    "Affiche en continu un prix d'achat et de vente",
+                    []
+                  ],
+                  [
+                    "Apporte la liquidité",
+                    []
+                  ],
+                  [
+                    "Accord obligatoire avec la plateforme",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Contrat de liquidité : possible pour toute société cotée",
+                []
+              ],
+              [
+                "Ordres transmis par des courtiers classiques ou en ligne",
+                []
+              ]
+            ]
+          ],
+          [
+            "Agences de notation de crédit",
+            [
+              [
+                "Notes courtes et longues sur la capacité à rembourser",
+                []
+              ],
+              [
+                "Autorisées et supervisées par l'ESMA",
+                []
+              ],
+              [
+                "Méthodes publiques et stables",
+                []
+              ]
+            ]
+          ],
+          [
+            "Autres marchés",
+            [
+              [
+                "Forex : marché des devises",
+                []
+              ],
+              [
+                "Matières premières : couverture des prix",
+                []
+              ],
+              [
+                "Marchés à terme : prix fixé aujourd'hui, transaction plus tard",
+                [
+                  [
+                    "Dérivés standardisés sur les marchés organisés",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "OAT : cours permanent pour les particuliers",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Ordres et séance de bourse",
+      "r": [
+        "Ordres et séance de bourse",
+        [
+          [
+            "Types d'ordres",
+            [
+              [
+                "Au marché",
+                [
+                  [
+                    "Sans limite de prix",
+                    []
+                  ],
+                  [
+                    "Prioritaire sur tous les autres",
+                    []
+                  ],
+                  [
+                    "Exécuté tout de suite aux meilleurs prix disponibles",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "À cours limité",
+                [
+                  [
+                    "Prix maximum à l'achat, prix minimum à la vente",
+                    []
+                  ],
+                  [
+                    "Garantit le prix, pas l'exécution",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "À la meilleure limite",
+                [
+                  [
+                    "Sans prix indiqué",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "À seuil de déclenchement (stop)",
+                [
+                  [
+                    "Se déclenche à partir d'un prix choisi",
+                    []
+                  ],
+                  [
+                    "Stop-loss possible par algorithme",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Durée de validité",
+            [
+              [
+                "Ordre jour : annulé s'il n'est pas exécuté dans la journée",
+                []
+              ]
+            ]
+          ],
+          [
+            "Priorité dans le carnet (Euronext)",
+            [
+              [
+                "D'abord le prix",
+                []
+              ],
+              [
+                "Puis l'heure d'arrivée",
+                []
+              ]
+            ]
+          ],
+          [
+            "Déroulement de la séance (Euronext Paris)",
+            [
+              [
+                "Préouverture de 7 h 15 à 9 h",
+                [
+                  [
+                    "Les ordres s'accumulent sans transaction",
+                    []
+                  ],
+                  [
+                    "Cours théorique d'ouverture diffusé en continu",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Fixing d'ouverture",
+                []
+              ],
+              [
+                "Continu à partir de 9 h",
+                [
+                  [
+                    "Chaque nouvel ordre est confronté au carnet",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Fixing de clôture",
+                [
+                  [
+                    "Le cours de clôture est le cours de référence",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "TAL (trading at last) : échanges au cours de clôture",
+                []
+              ]
+            ]
+          ],
+          [
+            "Fixing",
+            [
+              [
+                "Ordres accumulés puis confrontés ensemble",
+                []
+              ],
+              [
+                "Cours qui permet d'exécuter le plus d'ordres",
+                []
+              ],
+              [
+                "Pour les valeurs peu liquides",
+                []
+              ]
+            ]
+          ],
+          [
+            "Seuils de variation",
+            [
+              [
+                "Dépassés : courte suspension de la cotation",
+                []
+              ],
+              [
+                "Suspension possible à la demande de l'émetteur",
+                []
+              ]
+            ]
+          ],
+          [
+            "SRD (service de règlement différé)",
+            [
+              [
+                "Paiement ou livraison le dernier jour du mois boursier",
+                []
+              ],
+              [
+                "Négociation à terme",
+                []
+              ]
+            ]
+          ],
+          [
+            "Trading algorithmique",
+            [
+              [
+                "Paramètres des ordres fixés automatiquement",
+                []
+              ],
+              [
+                "MIF 2 : déclaration aux autorités, tests, marquage des ordres",
+                []
+              ]
+            ]
+          ],
+          [
+            "Indices",
+            [
+              [
+                "CAC 40 calculé par Euronext, principal indice de Paris",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Transparence et données",
+      "r": [
+        "Transparence et données de marché",
+        [
+          [
+            "Avant la négociation",
+            [
+              [
+                "Marchés réglementés et SMN : 5 meilleures offres et demandes, avec leurs quantités",
+                []
+              ],
+              [
+                "Marché dirigé par les prix : cours acheteur et vendeur avec volumes",
+                []
+              ],
+              [
+                "Euronext : prix et volume de chaque ordre affichés aussitôt",
+                []
+              ]
+            ]
+          ],
+          [
+            "Après la négociation",
+            [
+              [
+                "Prix, volume et heure en temps réel",
+                []
+              ],
+              [
+                "Pour tous les modes d'exécution",
+                []
+              ],
+              [
+                "Pour tous les instruments (MIF 2)",
+                []
+              ],
+              [
+                "Gré à gré : publication via un dispositif agréé",
+                []
+              ]
+            ]
+          ],
+          [
+            "PSCD (prestataires de services de communication de données)",
+            [
+              [
+                "Agréés par l'AMF ou l'ACPR",
+                []
+              ],
+              [
+                "Peuvent consolider les données (système consolidé autorisé)",
+                []
+              ],
+              [
+                "Euronext diffuse aussi des données",
+                []
+              ]
+            ]
+          ],
+          [
+            "Reporting",
+            [
+              [
+                "Tous les PSI déclarent leurs transactions à l'AMF",
+                [
+                  [
+                    "Ordres exécutés avec l'identité des clients, avant la fin du jour ouvré suivant",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "L'entreprise de marché rend compte des ordres à l'AMF chaque jour",
+                []
+              ],
+              [
+                "Ordres conservés 5 ans par les membres",
+                []
+              ],
+              [
+                "Avis au client avec l'heure d'exécution",
+                []
+              ]
+            ]
+          ],
+          [
+            "Identifiants",
+            [
+              [
+                "ISIN : code international unique d'un instrument",
+                []
+              ],
+              [
+                "LEI",
+                [
+                  [
+                    "Code mondial unique d'une entité",
+                    []
+                  ],
+                  [
+                    "Délivré par l'INSEE en France",
+                    []
+                  ],
+                  [
+                    "Obligatoire pour les instruments cotés",
+                    []
+                  ],
+                  [
+                    "Facilite le suivi des risques",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Émetteurs",
+            [
+              [
+                "Informations nouvelles publiées hors des heures de bourse (recommandation AMF)",
+                []
+              ],
+              [
+                "Rachat de plus de 10 % d'un emprunt : déclaration sous 4 jours de bourse",
+                []
+              ]
+            ]
+          ],
+          [
+            "ETF",
+            [
+              [
+                "Tous types cotables en France, y compris les ETF actifs (2024)",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "8-0-0-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Marché financier",
+      "question": "Quels sont les points essentiels à retenir sur « Marché financier » (Lieux d'exécution et acteurs) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Lieu physique [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché",
+      "bullets": [
+        {
+          "text": "Lieu physique ou virtuel",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Marché réglementé",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « Marché réglementé » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Euronext compartiments [ … ]",
+        "Entreprise de marché : société [ … (4 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "Euronext compartiments A, B et C",
+          "depth": 0
+        },
+        {
+          "text": "Classés selon la capitalisation",
+          "depth": 1
+        },
+        {
+          "text": "Entreprise de marché : société commerciale privée (Euronext)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-0-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Euronext compartiments A, B et C",
+      "question": "Dans « Marché réglementé », que faut-il retenir sur « Euronext compartiments A, B et C » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Classés selon [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2) › Marché réglementé",
+      "bullets": [
+        {
+          "text": "Classés selon la capitalisation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-1-0-1",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Entreprise de marché",
+      "question": "Dans « Marché réglementé », que faut-il retenir sur : « Entreprise de marché » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Entreprise de marché : société [ … (4 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2) › Marché réglementé",
+      "bullets": [
+        {
+          "text": "société commerciale privée (Euronext)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "SMN (système multilatéral de négociation)",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « SMN (système multilatéral de négociation) » ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Actions déjà admises [ … ]",
+        "Euronext Growth : [ … (1 mot) ]",
+        "Euronext Access : PME [ … (4 mots) ]",
+        "Mêmes règles [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "Actions déjà admises sur un marché réglementé de l'EEE",
+          "depth": 0
+        },
+        {
+          "text": "Euronext Growth : PME",
+          "depth": 0
+        },
+        {
+          "text": "Euronext Access : PME hors marché réglementé",
+          "depth": 0
+        },
+        {
+          "text": "Mêmes règles de transparence qu'un marché réglementé",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-1-1-2",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-1-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Euronext Access",
+      "question": "Dans « SMN (système multilatéral de négociation) », que faut-il retenir sur : « Euronext Access » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Euronext Access : PME [ … (4 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2) › SMN (système multilatéral de négociation)",
+      "bullets": [
+        {
+          "text": "PME hors marché réglementé",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "OTF (système organisé de négociation)",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « OTF (système organisé de négociation) » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Obligations, produits [ … ]",
+        "J… d…"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "Obligations, produits structurés, quotas d'émission, dérivés",
+          "depth": 0
+        },
+        {
+          "text": "Jamais d'actions",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Internalisateur systématique",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « Internalisateur systématique » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "PSI qui exécute [ … ]",
+        "En dehors [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "PSI qui exécute les ordres de ses clients face à son propre compte",
+          "depth": 0
+        },
+        {
+          "text": "En dehors d'un marché réglementé",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-4",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Gré à gré (OTC)",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « Gré à gré (OTC) » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Pas de [ … ]",
+        "Publication via [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "Pas de bourse centralisée",
+          "depth": 0
+        },
+        {
+          "text": "Publication via un dispositif agréé (APA)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-1-5",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-1-5",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Dark pools",
+      "question": "Dans « Lieux d'exécution (MIF 2) », que faut-il retenir sur « Dark pools » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Ordres de [ … ]",
+        "Aucune transparence [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Lieux d'exécution (MIF 2)",
+      "bullets": [
+        {
+          "text": "Ordres de grande taille",
+          "depth": 0
+        },
+        {
+          "text": "Aucune transparence avant la négociation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Acteurs",
+      "question": "Quels sont les points essentiels à retenir sur « Acteurs » (Lieux d'exécution et acteurs) ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Membre négociateur [ … ]",
+        "Market maker [ … ]",
+        "Contrat de liquidité : possible [ … (5 mots) ]",
+        "Ordres transmis par [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché",
+      "bullets": [
+        {
+          "text": "Membre négociateur / broker",
+          "depth": 0
+        },
+        {
+          "text": "Les non-membres lui transmettent leurs ordres",
+          "depth": 1
+        },
+        {
+          "text": "Market maker / teneur de marché / animateur",
+          "depth": 0
+        },
+        {
+          "text": "Affiche en continu un prix d'achat et de vente",
+          "depth": 1
+        },
+        {
+          "text": "Apporte la liquidité",
+          "depth": 1
+        },
+        {
+          "text": "Accord obligatoire avec la plateforme",
+          "depth": 1
+        },
+        {
+          "text": "Contrat de liquidité : possible pour toute société cotée",
+          "depth": 0
+        },
+        {
+          "text": "Ordres transmis par des courtiers classiques ou en ligne",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-2-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-2-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Membre négociateur / broker",
+      "question": "Dans « Acteurs », que faut-il retenir sur « Membre négociateur / broker » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Les non-membres [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Acteurs",
+      "bullets": [
+        {
+          "text": "Les non-membres lui transmettent leurs ordres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-2-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-2-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Market maker / teneur de marché / animateur",
+      "question": "Dans « Acteurs », que faut-il retenir sur « Market maker / teneur de marché / animateur » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Affiche en continu [ … ]",
+        "A… la l…",
+        "Accord obligatoire [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Acteurs",
+      "bullets": [
+        {
+          "text": "Affiche en continu un prix d'achat et de vente",
+          "depth": 0
+        },
+        {
+          "text": "Apporte la liquidité",
+          "depth": 0
+        },
+        {
+          "text": "Accord obligatoire avec la plateforme",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-2-2",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-2-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Contrat de liquidité",
+      "question": "Dans « Acteurs », que faut-il retenir sur : « Contrat de liquidité » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Contrat de liquidité : possible [ … (5 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Acteurs",
+      "bullets": [
+        {
+          "text": "possible pour toute société cotée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Agences de notation de crédit",
+      "question": "Quels sont les points essentiels à retenir sur « Agences de notation de crédit » (Lieux d'exécution et acteurs) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Notes courtes et [ … ]",
+        "Autorisées et [ … ]",
+        "Méthodes publiques [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché",
+      "bullets": [
+        {
+          "text": "Notes courtes et longues sur la capacité à rembourser",
+          "depth": 0
+        },
+        {
+          "text": "Autorisées et supervisées par l'ESMA",
+          "depth": 0
+        },
+        {
+          "text": "Méthodes publiques et stables",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-4",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Autres marchés",
+      "question": "Quels autres marchés faut-il connaître dans « Lieux d'exécution et acteurs » ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Forex : marché [ … (3 mots) ]",
+        "Matières premières : couverture [ … (3 mots) ]",
+        "Marchés à terme : prix [ … (6 mots) ]",
+        "OAT : cours [ … (5 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché",
+      "bullets": [
+        {
+          "text": "Forex : marché des devises",
+          "depth": 0
+        },
+        {
+          "text": "Matières premières : couverture des prix",
+          "depth": 0
+        },
+        {
+          "text": "Marchés à terme : prix fixé aujourd'hui, transaction plus tard",
+          "depth": 0
+        },
+        {
+          "text": "Dérivés standardisés sur les marchés organisés",
+          "depth": 1
+        },
+        {
+          "text": "OAT : cours permanent pour les particuliers",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-4-0",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-4-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Forex",
+      "question": "Dans « Lieux d'exécution et acteurs », que faut-il retenir sur : « Forex » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Forex : marché [ … (3 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Autres marchés",
+      "bullets": [
+        {
+          "text": "marché des devises",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-4-1",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-4-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Matières premières",
+      "question": "Dans « Lieux d'exécution et acteurs », que faut-il retenir sur : « Matières premières » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Matières premières : couverture [ … (3 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Autres marchés",
+      "bullets": [
+        {
+          "text": "couverture des prix",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-0-0-4-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-4-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Marchés à terme : prix fixé aujourd'hui, transaction plus tard",
+      "question": "Quels sont les points essentiels à retenir sur « Marchés à terme : prix fixé aujourd'hui, transaction plus tard » (Lieux d'exécution et acteurs) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Dérivés standardisés [ … ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Autres marchés",
+      "bullets": [
+        {
+          "text": "Dérivés standardisés sur les marchés organisés",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-0-0-4-3",
+      "kind": "precise",
+      "m": 8,
+      "i": 0,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Lieux d'exécution et acteurs",
+      "nodeId": "0-4-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "OAT",
+      "question": "Dans « Lieux d'exécution et acteurs », que faut-il retenir sur : « OAT » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "OAT : cours [ … (5 mots) ]"
+      ],
+      "context": "Lieux d'exécution et acteurs du marché › Autres marchés",
+      "bullets": [
+        {
+          "text": "cours permanent pour les particuliers",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-0-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Au marché",
+      "question": "Dans « Types d'ordres », que faut-il retenir sur « Au marché » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Sans limite [ … ]",
+        "Prioritaire sur [ … ]",
+        "Exécuté tout [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Types d'ordres",
+      "bullets": [
+        {
+          "text": "Sans limite de prix",
+          "depth": 0
+        },
+        {
+          "text": "Prioritaire sur tous les autres",
+          "depth": 0
+        },
+        {
+          "text": "Exécuté tout de suite aux meilleurs prix disponibles",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-0-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "À cours limité",
+      "question": "Dans « Types d'ordres », que faut-il retenir sur « À cours limité » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Prix maximum à [ … ]",
+        "Garantit le [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Types d'ordres",
+      "bullets": [
+        {
+          "text": "Prix maximum à l'achat, prix minimum à la vente",
+          "depth": 0
+        },
+        {
+          "text": "Garantit le prix, pas l'exécution",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-0-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "À la meilleure limite",
+      "question": "Dans « Types d'ordres », que faut-il retenir sur « À la meilleure limite » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "S… p… i…"
+      ],
+      "context": "Ordres et séance de bourse › Types d'ordres",
+      "bullets": [
+        {
+          "text": "Sans prix indiqué",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-0-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "À seuil de déclenchement (stop)",
+      "question": "Dans « Types d'ordres », que faut-il retenir sur « À seuil de déclenchement (stop) » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Se déclenche [ … ]",
+        "Stop-loss possible [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Types d'ordres",
+      "bullets": [
+        {
+          "text": "Se déclenche à partir d'un prix choisi",
+          "depth": 0
+        },
+        {
+          "text": "Stop-loss possible par algorithme",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Durée de validité",
+      "question": "Quels sont les points essentiels à retenir sur « Durée de validité » (Ordres et séance de bourse) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Ordre jour : annulé [ … (8 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Ordre jour : annulé s'il n'est pas exécuté dans la journée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-1-0-1-0",
+      "kind": "precise",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-1-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Ordre jour",
+      "question": "Dans « Durée de validité », que faut-il retenir sur : « Ordre jour » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Ordre jour : annulé [ … (8 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse › Durée de validité",
+      "bullets": [
+        {
+          "text": "annulé s'il n'est pas exécuté dans la journée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Priorité dans le carnet (Euronext)",
+      "question": "Quels sont les points essentiels à retenir sur « Priorité dans le carnet (Euronext) » (Ordres et séance de bourse) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "D… le p…",
+        "P… l… d…"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "D'abord le prix",
+          "depth": 0
+        },
+        {
+          "text": "Puis l'heure d'arrivée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Déroulement de la séance (Euronext Paris)",
+      "question": "Quels sont les points essentiels à retenir sur « Déroulement de la séance (Euronext Paris) » (Ordres et séance de bourse) ?",
+      "expectation": "5 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Préouverture de [ ___ ] 15 à [ ___ ]",
+        "F… d…",
+        "Continu à partir de [ ___ ]",
+        "F… de c…",
+        "TAL (trading at last) : échanges [ … (5 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Préouverture de 7 h 15 à 9 h",
+          "depth": 0
+        },
+        {
+          "text": "Les ordres s'accumulent sans transaction",
+          "depth": 1
+        },
+        {
+          "text": "Cours théorique d'ouverture diffusé en continu",
+          "depth": 1
+        },
+        {
+          "text": "Fixing d'ouverture",
+          "depth": 0
+        },
+        {
+          "text": "Continu à partir de 9 h",
+          "depth": 0
+        },
+        {
+          "text": "Chaque nouvel ordre est confronté au carnet",
+          "depth": 1
+        },
+        {
+          "text": "Fixing de clôture",
+          "depth": 0
+        },
+        {
+          "text": "Le cours de clôture est le cours de référence",
+          "depth": 1
+        },
+        {
+          "text": "TAL (trading at last) : échanges au cours de clôture",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-3-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-3-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Préouverture de 7 h 15 à 9 h",
+      "question": "Dans « Déroulement de la séance (Euronext Paris) », que faut-il retenir sur « Préouverture de 7 h 15 à 9 h » ?",
+      "expectation": "2 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Les ordres [ … ]",
+        "Cours théorique [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Déroulement de la séance (Euronext Paris)",
+      "bullets": [
+        {
+          "text": "Les ordres s'accumulent sans transaction",
+          "depth": 0
+        },
+        {
+          "text": "Cours théorique d'ouverture diffusé en continu",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-3-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-3-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Continu à partir de 9 h",
+      "question": "Dans « Déroulement de la séance (Euronext Paris) », que faut-il retenir sur « Continu à partir de 9 h » ?",
+      "expectation": "1 point clé à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Chaque nouvel [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Déroulement de la séance (Euronext Paris)",
+      "bullets": [
+        {
+          "text": "Chaque nouvel ordre est confronté au carnet",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-3-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-3-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Fixing de clôture",
+      "question": "Dans « Déroulement de la séance (Euronext Paris) », que faut-il retenir sur « Fixing de clôture » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Le cours de [ … ]"
+      ],
+      "context": "Ordres et séance de bourse › Déroulement de la séance (Euronext Paris)",
+      "bullets": [
+        {
+          "text": "Le cours de clôture est le cours de référence",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-1-0-3-4",
+      "kind": "precise",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-3-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "TAL (trading at last)",
+      "question": "Dans « Déroulement de la séance (Euronext Paris) », que faut-il retenir sur : « TAL (trading at last) » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "TAL (trading at last) : échanges [ … (5 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse › Déroulement de la séance (Euronext Paris)",
+      "bullets": [
+        {
+          "text": "échanges au cours de clôture",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-4",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Fixing",
+      "question": "Quels sont les points essentiels à retenir sur « Fixing » (Ordres et séance de bourse) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Ordres accumulés [ … ]",
+        "Cours qui [ … ]",
+        "Pour les [ … ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Ordres accumulés puis confrontés ensemble",
+          "depth": 0
+        },
+        {
+          "text": "Cours qui permet d'exécuter le plus d'ordres",
+          "depth": 0
+        },
+        {
+          "text": "Pour les valeurs peu liquides",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-5",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Seuils de variation",
+      "question": "Quel(s) seuil(s) précis faut-il retenir pour « Seuils de variation » (Ordres et séance de bourse) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Dépassés : courte [ … (5 mots) ]",
+        "Suspension possible [ … ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Dépassés : courte suspension de la cotation",
+          "depth": 0
+        },
+        {
+          "text": "Suspension possible à la demande de l'émetteur",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-1-0-5-0",
+      "kind": "precise",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-5-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Dépassés",
+      "question": "Dans « Seuils de variation », que faut-il retenir sur : « Dépassés » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Dépassés : courte [ … (5 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse › Seuils de variation",
+      "bullets": [
+        {
+          "text": "courte suspension de la cotation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-6",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-6",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "SRD (service de règlement différé)",
+      "question": "Quels sont les points essentiels à retenir sur « SRD (service de règlement différé) » (Ordres et séance de bourse) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Paiement ou livraison [ … ]",
+        "N… à t…"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Paiement ou livraison le dernier jour du mois boursier",
+          "depth": 0
+        },
+        {
+          "text": "Négociation à terme",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-7",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-7",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Trading algorithmique",
+      "question": "Quels sont les points essentiels à retenir sur « Trading algorithmique » (Ordres et séance de bourse) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Paramètres des [ … ]",
+        "MIF 2 : déclaration [ … (7 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "Paramètres des ordres fixés automatiquement",
+          "depth": 0
+        },
+        {
+          "text": "MIF 2 : déclaration aux autorités, tests, marquage des ordres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-1-0-7-1",
+      "kind": "precise",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-7-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "MIF 2",
+      "question": "Dans « Trading algorithmique », que faut-il retenir sur : « MIF 2 » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "MIF 2 : déclaration [ … (7 mots) ]"
+      ],
+      "context": "Ordres et séance de bourse › Trading algorithmique",
+      "bullets": [
+        {
+          "text": "déclaration aux autorités, tests, marquage des ordres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-1-0-8",
+      "kind": "synth",
+      "m": 8,
+      "i": 1,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Ordres et séance de bourse",
+      "nodeId": "0-8",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Indices",
+      "question": "Quels sont les points essentiels à retenir sur « Indices » (Ordres et séance de bourse) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "CAC 40 calculé [ … ]"
+      ],
+      "context": "Ordres et séance de bourse",
+      "bullets": [
+        {
+          "text": "CAC 40 calculé par Euronext, principal indice de Paris",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Avant la négociation",
+      "question": "Quels sont les points essentiels à retenir sur « Avant la négociation » (Transparence et données) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Marchés réglementés et SMN : 5 [ … (8 mots) ]",
+        "Marché dirigé par les prix : cours [ … (6 mots) ]",
+        "Euronext : prix [ … (8 mots) ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Marchés réglementés et SMN : 5 meilleures offres et demandes, avec leurs quantités",
+          "depth": 0
+        },
+        {
+          "text": "Marché dirigé par les prix : cours acheteur et vendeur avec volumes",
+          "depth": 0
+        },
+        {
+          "text": "Euronext : prix et volume de chaque ordre affichés aussitôt",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-0-0",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Marchés réglementés et SMN",
+      "question": "Dans « Avant la négociation », que faut-il retenir sur : « Marchés réglementés et SMN » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Marchés réglementés et SMN : 5 [ … (8 mots) ]"
+      ],
+      "context": "Transparence et données de marché › Avant la négociation",
+      "bullets": [
+        {
+          "text": "5 meilleures offres et demandes, avec leurs quantités",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-0-1",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Marché dirigé par les prix",
+      "question": "Dans « Avant la négociation », que faut-il retenir sur : « Marché dirigé par les prix » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Marché dirigé par les prix : cours [ … (6 mots) ]"
+      ],
+      "context": "Transparence et données de marché › Avant la négociation",
+      "bullets": [
+        {
+          "text": "cours acheteur et vendeur avec volumes",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-0-2",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Euronext",
+      "question": "Dans « Avant la négociation », que faut-il retenir sur : « Euronext » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Euronext : prix [ … (8 mots) ]"
+      ],
+      "context": "Transparence et données de marché › Avant la négociation",
+      "bullets": [
+        {
+          "text": "prix et volume de chaque ordre affichés aussitôt",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Après la négociation",
+      "question": "Quels sont les points essentiels à retenir sur « Après la négociation » (Transparence et données) ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Prix, volume [ … ]",
+        "Pour tous [ … ]",
+        "Pour tous [ … ]",
+        "Gré à gré : publication [ … (5 mots) ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Prix, volume et heure en temps réel",
+          "depth": 0
+        },
+        {
+          "text": "Pour tous les modes d'exécution",
+          "depth": 0
+        },
+        {
+          "text": "Pour tous les instruments (MIF 2)",
+          "depth": 0
+        },
+        {
+          "text": "Gré à gré : publication via un dispositif agréé",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-1-3",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-1-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Gré à gré",
+      "question": "Dans « Après la négociation », que faut-il retenir sur : « Gré à gré » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Gré à gré : publication [ … (5 mots) ]"
+      ],
+      "context": "Transparence et données de marché › Après la négociation",
+      "bullets": [
+        {
+          "text": "publication via un dispositif agréé",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-2",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "PSCD (prestataires de services de communication de données)",
+      "question": "Quels sont les points essentiels à retenir sur « PSCD (prestataires de services de communication de données) » (Transparence et données) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Agréés par [ … ]",
+        "Peuvent consolider [ … ]",
+        "Euronext diffuse [ … ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Agréés par l'AMF ou l'ACPR",
+          "depth": 0
+        },
+        {
+          "text": "Peuvent consolider les données (système consolidé autorisé)",
+          "depth": 0
+        },
+        {
+          "text": "Euronext diffuse aussi des données",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-3",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Reporting",
+      "question": "Quels sont les points essentiels à retenir sur « Reporting » (Transparence et données) ?",
+      "expectation": "4 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Tous les [ … ]",
+        "L'entreprise de marché [ … ]",
+        "Ordres conservés [ ___ ] par les membres",
+        "Avis au [ … ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Tous les PSI déclarent leurs transactions à l'AMF",
+          "depth": 0
+        },
+        {
+          "text": "Ordres exécutés avec l'identité des clients, avant la fin du jour ouvré suivant",
+          "depth": 1
+        },
+        {
+          "text": "L'entreprise de marché rend compte des ordres à l'AMF chaque jour",
+          "depth": 0
+        },
+        {
+          "text": "Ordres conservés 5 ans par les membres",
+          "depth": 0
+        },
+        {
+          "text": "Avis au client avec l'heure d'exécution",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-3-0",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-3-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Tous les PSI déclarent leurs transactions à l'AMF",
+      "question": "Dans « Reporting », que faut-il retenir sur « Tous les PSI déclarent leurs transactions à l'AMF » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Ordres exécutés avec [ … ]"
+      ],
+      "context": "Transparence et données de marché › Reporting",
+      "bullets": [
+        {
+          "text": "Ordres exécutés avec l'identité des clients, avant la fin du jour ouvré suivant",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-4",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Identifiants",
+      "question": "Quels sont les points essentiels à retenir sur « Identifiants » (Transparence et données) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "ISIN : code [ … (5 mots) ]",
+        "L…"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "ISIN : code international unique d'un instrument",
+          "depth": 0
+        },
+        {
+          "text": "LEI",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-4-0",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-4-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "ISIN",
+      "question": "Dans « Identifiants », que faut-il retenir sur : « ISIN » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "ISIN : code [ … (5 mots) ]"
+      ],
+      "context": "Transparence et données de marché › Identifiants",
+      "bullets": [
+        {
+          "text": "code international unique d'un instrument",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-4-1",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-4-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "LEI",
+      "question": "Dans « Identifiants », que faut-il retenir sur « LEI » ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Code mondial [ … ]",
+        "Délivré par [ … ]",
+        "Obligatoire pour [ … ]",
+        "Facilite le [ … ]"
+      ],
+      "context": "Transparence et données de marché › Identifiants",
+      "bullets": [
+        {
+          "text": "Code mondial unique d'une entité",
+          "depth": 0
+        },
+        {
+          "text": "Délivré par l'INSEE en France",
+          "depth": 0
+        },
+        {
+          "text": "Obligatoire pour les instruments cotés",
+          "depth": 0
+        },
+        {
+          "text": "Facilite le suivi des risques",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-5",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Émetteurs",
+      "question": "Quels sont les points essentiels à retenir sur « Émetteurs » (Transparence et données) ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Informations nouvelles publiées [ … ]",
+        "Rachat de plus de 10 % d'un emprunt : déclaration sous [ ___ ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Informations nouvelles publiées hors des heures de bourse (recommandation AMF)",
+          "depth": 0
+        },
+        {
+          "text": "Rachat de plus de 10 % d'un emprunt : déclaration sous 4 jours de bourse",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "p-8-2-0-5-1",
+      "kind": "precise",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-5-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Rachat de plus de 10 % d'un emprunt",
+      "question": "Dans « Émetteurs », que faut-il retenir sur : « Rachat de plus de 10 % d'un emprunt » ?",
+      "expectation": "1 règle précise à restituer · délai / durée exacte",
+      "clues": [
+        "Rachat de plus de 10 % d'un emprunt : déclaration sous [ ___ ]"
+      ],
+      "context": "Transparence et données de marché › Émetteurs",
+      "bullets": [
+        {
+          "text": "déclaration sous 4 jours de bourse",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "8-2-0-6",
+      "kind": "synth",
+      "m": 8,
+      "i": 2,
+      "modName": "Fonctionnement des marchés",
+      "mapTitle": "Transparence et données",
+      "nodeId": "0-6",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "ETF",
+      "question": "Quels sont les points essentiels à retenir sur « ETF » (Transparence et données) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Tous types cotables [ … ]"
+      ],
+      "context": "Transparence et données de marché",
+      "bullets": [
+        {
+          "text": "Tous types cotables en France, y compris les ETF actifs (2024)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m09-q1",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Sous MIF 2, quels instruments financiers peuvent être négociés sur un OTF (système organisé de négociation) ?",
+      "o": [
+        "Exclusivement des actions du CAC 40",
+        "Des obligations, produits structurés, quotas d'émission et instruments dérivés, mais jamais d'actions",
+        "Tous les instruments financiers, actions comprises",
+        "Uniquement des crypto-actifs"
+      ],
+      "a": 1,
+      "e": "Un OTF (Organised Trading Facility) accueille obligations, produits structurés, quotas d'émission et dérivés, mais jamais d'actions (à la différence d'un marché réglementé ou d'un SMN)."
+    },
+    {
+      "id": "amf-m09-q2",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sur Euronext, comment sont classés les compartiments A, B et C du marché réglementé, et à quelles entreprises s'adressent Euronext Growth et Euronext Access ?",
+      "o": [
+        "A, B, C selon le secteur d'activité ; Growth et Access pour les États",
+        "A, B, C selon la capitalisation boursière ; Euronext Growth et Euronext Access sont des SMN dédiés aux PME (hors marché réglementé)",
+        "A, B, C selon la date d'introduction ; Growth pour les obligations",
+        "Il n'existe aucune distinction entre marché réglementé et SMN"
+      ],
+      "a": 1,
+      "e": "Les compartiments A, B et C d'Euronext (marché réglementé géré par une société commerciale privée) classent les sociétés selon leur capitalisation ; Euronext Growth et Euronext Access sont des SMN destinés aux PME."
+    },
+    {
+      "id": "amf-m09-q3",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quel est le rôle d'un « market maker » (teneur de marché / animateur) sur une plateforme de négociation ?",
+      "o": [
+        "Assurer la compensation et le transfert de propriété à J+2",
+        "Afficher en continu un prix d'achat et un prix de vente afin d'apporter de la liquidité, dans le cadre d'un accord obligatoire avec la plateforme",
+        "Superviser les agences de notation européennes",
+        "Exécuter uniquement des ordres dans des dark pools"
+      ],
+      "a": 1,
+      "e": "Le market maker (teneur de marché) affiche en continu des prix acheteur et vendeur pour apporter de la liquidité au titre, en vertu d'un accord obligatoire avec la plateforme."
+    },
+    {
+      "id": "amf-m09-q4",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Qu'est-ce qu'un « internalisateur systématique » au sens de MIF 2 ?",
+      "o": [
+        "Une chambre de compensation centrale",
+        "Un PSI qui exécute de façon organisée, fréquente et systématique les ordres de ses clients face à son propre compte, en dehors d'un marché réglementé",
+        "Un régulateur national membre de l'ESMA",
+        "Un courtier qui transmet les ordres uniquement sur Euronext"
+      ],
+      "a": 1,
+      "e": "Un internalisateur systématique est un PSI qui exécute les ordres de ses clients en négociant pour son propre compte en dehors d'un marché réglementé, SMN ou OTF."
+    },
+    {
+      "id": "amf-m09-q5",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Un internalisateur systématique est un prestataire de services d'investissement qui, de façon organisée, fréquente et systématique, négocie pour compte propre en exécutant les ordres de ses clients :",
+      "o": [
+        "Dans le cadre d'un système multilatéral de négociation réglementé",
+        "Dans le cadre d'un marché réglementé",
+        "En dehors d'un marché réglementé"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q6",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une entreprise de marché doit avoir la forme :",
+      "o": [
+        "D'un groupement d'intérêt économique",
+        "D'une administration publique",
+        "D'une société commerciale"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q7",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre au marché :",
+      "o": [
+        "Comporte un prix minimum pour un ordre de vente et un prix maximum pour un ordre d'achat",
+        "Est prioritaire en termes d'exécution par rapport aux autres types d'ordres",
+        "Est exécuté au plus mauvais prix disponible lorsqu'il atteint le carnet d'ordres central"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q8",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "La suspension de cotation d'un instrument financier sur un marché réglementé :",
+      "o": [
+        "Se traduit par un arrêt définitif de la cotation du titre concerné sur ledit marché",
+        "Peut être demandée par l'émetteur de l'instrument financier",
+        "Peut être effectuée à l'initiative du Président de l'AMF uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q9",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les cours auxquels sont effectuées les transactions sur les marchés réglementés sont :",
+      "o": [
+        "Confidentiels",
+        "Publiés par l'entreprise de marché",
+        "Publiés par l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q10",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Selon quelle périodicité les entreprises de marché doivent-elles rendre compte à l'AMF des ordres reçus des membres des marchés réglementés qu'elle gère et des transactions effectuées dans ses systèmes ?",
+      "o": [
+        "Mensuelle",
+        "Quotidienne",
+        "Hebdomadaire"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q11",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel délai un émetteur ayant acquis, sur le marché ou hors marché, en une ou plusieurs fois, plus de 10 % de titres représentant un même emprunt obligataire doit-il en informer le marché ?",
+      "o": [
+        "Il n'a aucune obligation d'information dans ce cas",
+        "Immédiatement",
+        "Dans un délai de quatre jours de négociation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q12",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le LEI (legal entity identifier) est un identifiant unique attribué aux intervenants sur les marchés financiers afin de :",
+      "o": [
+        "Faciliter la gestion et le contrôle des risques par les autorités publiques",
+        "Connaître précisément le nombre d'intervenants par marché",
+        "Mesurer le risque de corruption au niveau mondial"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q13",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "L'activité de tenue de marché sur un ou plusieurs instruments financiers admis sur une plate-forme de négociation :",
+      "o": [
+        "Nécessite la conclusion d'un accord entre le membre de marché et le gestionnaire de la plate-forme de négociation",
+        "Nécessite une autorisation spécifique du ministère de l'Economie et des Finances",
+        "Peut être exercée librement par tout membre de ce marché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q14",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quelles sont les sociétés qui peuvent conclure un contrat de liquidité avec un PSI ?",
+      "o": [
+        "Les sociétés dont les actions font partie d'un indice",
+        "Les sociétés dont les actions sont cotées en continu",
+        "Toutes les sociétés dont les actions sont cotées"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q15",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un PSI effectue des opérations de gré à gré sur des actions cotées pour compte propre ou pour le compte de clients :",
+      "o": [
+        "Il doit publier ces informations par l'intermédiaire d'un dispositif de publication agréé",
+        "Il doit publier immédiatement les heures, prix et volumes traités, ceci par tout moyen",
+        "Il n'est pas soumis aux obligations de transparence post-négociation sur ces opérations"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q16",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle règle s'applique aux agences de notation ?",
+      "o": [
+        "Elles doivent publier leurs méthodes de notation et les appliquer de façon stable",
+        "Elles doivent garder secrètes leurs méthodes de notation",
+        "Elles ne peuvent communiquer leurs méthodes de notation qu'aux entreprises notées"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q17",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Qu'est-ce qu'une agence de notation de crédit ?",
+      "o": [
+        "Une personne physique dont l’activité inclut l’émission de notations de crédit à titre professionnel",
+        "Une personne physique ou morale dont l’activité inclut l’émission de notations de crédit à titre professionnel",
+        "Une personne morale dont l’activité inclut l’émission de notations de crédit à titre professionnel"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q18",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les marchés à terme permettent d'effectuer une transaction :",
+      "o": [
+        "Ultérieurement, à un prix fixé aujourd'hui",
+        "Aujourd'hui, au prix de marché",
+        "Ultérieurement, au prix de marché de cette date"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q19",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les marchés suivants, lequel est un marché réglementé ?",
+      "o": [
+        "Le FOREX (Foreign Exchange, marché des changes)",
+        "Les compartiments A, B et C d'Euronext",
+        "Euronext Access (anciennement marché libre)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q20",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En Europe, la création de systèmes consolidés de publication, regroupant des transactions exécutées sur plusieurs plate-formes :",
+      "o": [
+        "Est interdite car elle génère des risques d'abus de marché",
+        "Est possible et encadrée réglementairement",
+        "Est impossible, vu le nombre de transactions à centraliser"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q21",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qui est en charge de la supervision des agences de notation ?",
+      "o": [
+        "Le pôle commun AMF/ACPR",
+        "Une autorité spécifique",
+        "L'Autorité européenne des marchés financiers (AEMF)"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q22",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "A partir de quel critère, les compartiments actions A, B et C sont-ils définis sur Euronext ?",
+      "o": [
+        "Le type de marché sur lequel l'action est admise",
+        "La liquidité du titre",
+        "La capitalisation boursière de l'entreprise"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q23",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le Système Organisé de Négociation (\"Organised Trading Facility\" OTF) :",
+      "o": [
+        "Est réservé uniquement aux traders à haute fréquence",
+        "Est réservé à la négociation des obligations, des produits financiers structurés, des quotas d'émission ou des instruments dérivés",
+        "Est réservé à la négociation des actions uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q24",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Pour avoir le droit d'exercer en Europe, une agence de notation doit bénéficier d'une autorisation de:",
+      "o": [
+        "L'Autorité européenne des marchés financiers (AEMF ou ESMA)",
+        "La Commission Européenne",
+        "L'Autorité des marchés financiers (AMF)"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q25",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la caractéristique majeure d'un marché de gré à gré ?",
+      "o": [
+        "Une garantie de bonne fin des transactions",
+        "Une absence de bourse centralisée",
+        "Une gestion multilatérale du risque"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q26",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Que permet le code LEI (Legal Entity Identifier) ?",
+      "o": [
+        "L'immatriculation mondiale unique des acteurs des marchés financiers",
+        "La fourniture d'informations sur les données transactionnelles",
+        "L'identification des personnes physiques"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q27",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sur un marché dirigé par les prix :",
+      "o": [
+        "Les prix résultent de la fourchette prix achat/vente proposée par un teneur de marché",
+        "La cotation est dite au fixing quotidien sans l'intervention d'un teneur de marché",
+        "Le cours résulte de la confrontation des prix acheteurs et vendeurs dans un carnet d'ordres électronique"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q28",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "L'ordre \"au marché\" permet :",
+      "o": [
+        "De maîtriser le prix d'exécution",
+        "De se protéger contre les fluctuations du marché",
+        "D'acheter ou de vendre sans limite de prix"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q29",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Qui calcule l'indice CAC 40 ?",
+      "o": [
+        "L'entreprise de marché Euronext Paris",
+        "La société de diffusion de données \"Bloomberg\"",
+        "Les services statistiques de l'AMF"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q30",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le marché des matières premières est un marché qui :",
+      "o": [
+        "Est réservé aux producteurs de matières premières",
+        "Permet notamment de se couvrir contre des risques d'évolutions défavorables des cours des matières premières",
+        "Est un segment du marché monétaire"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q31",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les transactions sur des produits dérivés :",
+      "o": [
+        "Sont toujours réalisées sur des marchés de gré à gré",
+        "Concerne la valeur ou le statut futurs d’un sous-jacent, comme un actif, un indice ou un taux d’intérêt",
+        "Sont nécessairement effectuées sur un marché OTC, organisé ou pas"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q32",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Euronext Growth est un marché destiné à accueillir :",
+      "o": [
+        "Les petites et moyennes entreprises",
+        "Toutes les entreprises dont le capital est compris entre 1,5 et 3 milliards d'euros",
+        "Les entreprises internationales spécialisées sur le secteur des nouvelles technologies"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q33",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les produits dérivés négociés sur des marchés organisés :",
+      "o": [
+        "Ne portent que sur les métaux précieux",
+        "Sont standardisés en termes d'échéances et de montants",
+        "Ne concernent que les produits de taux"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q34",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sur le marché français, les OAT aux particuliers :",
+      "o": [
+        "Ont en permanence un cours représentatif de l'offre et de la demande",
+        "Sont négociables au fixing (10h30 et 16h)",
+        "Sont négociables deux fois par semaine"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q35",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L'obligation de transparence post-négociation introduite par la Directive MIF s'applique :",
+      "o": [
+        "A tous les modes d'exécution des transactions",
+        "Aux marchés réglementés et aux internalisateurs systématiques",
+        "Aux seuls marchés réglementés"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q36",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Un animateur de marché :",
+      "o": [
+        "Est chargé de gérer un marché OTC (Over the counter)",
+        "Négocie les titres à \"la corbeille\" pour ses clients",
+        "Assure la liquidité d'un titre d'une société cotée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q37",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les agences de notation :",
+      "o": [
+        "Délivrent des notes à court et long terme sur la capacité des emprunteurs à rembourser leur dette",
+        "Délivrent uniquement des notes à long terme sur les emprunts des Etats",
+        "Sont des institutions dépendant du Fonds monétaire international"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q38",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Comment assurer la liquidité du marché ?",
+      "o": [
+        "En désignant d'office des animateurs",
+        "Via des contrats de liquidité qui pourront animer le marché",
+        "En suspendant la cotation des titres"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q39",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre \"jour\" :",
+      "o": [
+        "Est enregistré un jour donné pour être exécuté le jour suivant",
+        "Comporte une durée de validité comprise entre 2 et 7 jours",
+        "Sera retiré du marché en cas de non-exécution dans la journée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q40",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi ces différents statuts, quel est celui que peut adopter un \"broker\" en instruments financiers ?",
+      "o": [
+        "Société de gestion",
+        "Négociateur sur les marchés",
+        "Assureur"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q41",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles actions peuvent être échangées au sein d'un Système Multilatéral de Négociation (SMN) ?",
+      "o": [
+        "Des actions qui ont été préalablement admises à la négociation sur un marché réglementé français",
+        "Des actions qui ont été préalablement admises à la négociation sur un marché réglementé au sein de l'Espace Economique Européen (EEE)",
+        "Des actions qui ne sont pas admises par ailleurs sur un marché réglementé"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q42",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "En France, quelles sont les valeurs cotées sur \"Euronext Access\" ?",
+      "o": [
+        "Essentiellement des petites et moyennes entreprises qui ne sont pas admises sur le marché réglementé",
+        "Les valeurs dont les émetteurs ne souhaitent pas publier d'information financière",
+        "Essentiellement des valeurs du marché réglementé (hors valeurs admises au Service de Règlement Différé)"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q43",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Comment une entreprise qui exploite un marché réglementé ou un Système Multilatéral de Négociation (SMN) répond-elle à son obligation de transparence pré-négociation concernant une action ?",
+      "o": [
+        "En publiant dès que possible le prix, le volume et l'heure de toute transaction qui vient d'être exécutée pour cette action",
+        "En publiant les cinq meilleurs prix acheteurs et vendeurs qui se trouvent dans le marché pour cette action ainsi que les quantités exprimées à ces prix",
+        "En publiant en différé de 15 minutes la meilleure offre et la meilleure demande pour cette action"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q44",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Au sein des marchés d'instruments financiers, le rôle de l'apporteur de liquidité est notamment :",
+      "o": [
+        "D'amortir les variations de volatilité sur le marché et de garantir les transactions à tout moment au meilleur prix",
+        "D'apporter de nouveaux titres financiers sur les marchés réglementés d'instruments financiers",
+        "D'apporter des liquidités aux investisseurs en prenant les titres financiers achetés comme garantie"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q45",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sur le marché réglementé des actions, que se passe-t-il si les limites de variation de cours fixées par l'entreprise de marché sont franchies ?",
+      "o": [
+        "Les transactions sont suspendues temporairement quelques instants",
+        "Les transactions sont maintenues mais avec une alerte qui doit être bien visible pour tous les investisseurs",
+        "Les transactions sont suspendues jusqu'au lendemain matin"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q46",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Sur les marchés actions, quelle différence existe-t-il entre l'obligation de transparence pré-négociation qui échoit à un Système Multilatéral de Négociation (SMN) et celle qui échoit à un marché réglementé ?",
+      "o": [
+        "Le SMN peut utiliser une dérogation pour ne pas publier d'information sur l'offre et la demande (système de dark pool)",
+        "Aucune, les deux sont soumis aux mêmes exigences",
+        "Le SMN est soumis à des exigences de transparence renforcée par rapport au marché réglementé"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q47",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le FOREX est :",
+      "o": [
+        "Un marché de devises",
+        "Un marché d'obligations",
+        "Un marché des matières premières"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q48",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L'ESMA :",
+      "o": [
+        "Peut retirer un agrément à un établissement de crédit",
+        "Exerce conjointement avec la Banque Mondiale une surveillance directe sur les grandes banques nationales au niveau mondial",
+        "Exerce une surveillance directe sur certaines entités financières spécifiques comme les agences de notation de crédit et les référentiels centraux"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q49",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Euronext est :",
+      "o": [
+        "Un service public",
+        "Une entreprise privée",
+        "Une entreprise publique"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q50",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Un marché financier est un lieu :",
+      "o": [
+        "Physique, en toutes circonstances",
+        "Virtuel, en toutes circonstances",
+        "Physique ou virtuel"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q51",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi les trois types d'ordre suivants, lequel est prioritaire :",
+      "o": [
+        "L'ordre à déclenchement",
+        "L'ordre au marché",
+        "L'ordre à la meilleure limite"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q52",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quel type d'ordre de bourse est prioritaire sur tous les autres et exécuté immédiatement aux meilleurs prix disponibles, sans limite de prix ?",
+      "o": [
+        "L'ordre à cours limité",
+        "L'ordre au marché",
+        "L'ordre à seuil de déclenchement (stop)",
+        "L'ordre à la meilleure limite"
+      ],
+      "a": 1,
+      "e": "L'ordre au marché ne comporte aucune limite de prix, est prioritaire sur tous les autres ordres et s'exécute immédiatement aux meilleurs prix disponibles dans le carnet (l'ordre à cours limité garantit le prix mais pas l'exécution)."
+    },
+    {
+      "id": "amf-m09-q53",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Sur Euronext Paris, selon quel double critère de priorité les ordres du carnet sont-ils exécutés ?",
+      "o": [
+        "D'abord la quantité la plus élevée, puis le prix",
+        "D'abord le prix, puis l'heure d'arrivée (premier arrivé, premier servi à prix égal)",
+        "D'abord la catégorie du client, puis le montant",
+        "Uniquement par tirage au sort au fixing"
+      ],
+      "a": 1,
+      "e": "Dans le carnet d'ordres d'Euronext, la priorité s'établit d'abord sur le prix, puis sur l'heure d'arrivée."
+    },
+    {
+      "id": "amf-m09-q54",
+      "i": 1,
+      "cat": "C",
+      "num": true,
+      "q": "Sur Euronext Paris, comment se déroule la phase de préouverture (7 h 15 à 9 h 00) ?",
+      "o": [
+        "Les ordres sont exécutés immédiatement en continu",
+        "Les ordres s'accumulent dans le carnet sans aucune transaction, tandis qu'un cours théorique d'ouverture est diffusé en continu jusqu'au fixing d'ouverture à 9 h",
+        "Seuls les particuliers peuvent passer des ordres",
+        "La bourse est totalement fermée à toute réception d'ordre"
+      ],
+      "a": 1,
+      "e": "De 7 h 15 à 9 h (préouverture), les ordres s'accumulent sans exécution et un cours théorique d'ouverture est calculé en continu jusqu'au fixing d'ouverture (puis séance en continu à partir de 9 h, fixing de clôture et TAL)."
+    },
+    {
+      "id": "amf-m09-q55",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Que permet le SRD aux investisseurs ?",
+      "o": [
+        "De réduire les frais de courtage",
+        "De négocier à terme des instruments financiers",
+        "D'investir sur les valeurs cotées au fixing"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q56",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Que permet le SRD (Service à Règlement Différé) aux investisseurs ?",
+      "o": [
+        "D'intervenir sur les marchés dérivés",
+        "D'acquérir des valeurs de jeunes sociétés à faible capitalisation en les réglant à terme",
+        "De régler les titres achetés ou de livrer les titres vendus en fin de mois boursier"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q57",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En quoi consiste l'internalisation systématique ?",
+      "o": [
+        "A transmettre les ordres de la clientèle à un marché domestique réglementé",
+        "A exécuter les ordres de la clientèle en se portant directement contrepartie",
+        "A exécuter les ordres de la clientèle sur un marché réglementé"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q58",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Le Service de Règlement Différé (SRD) permet :",
+      "o": [
+        "Le dénouement de l'opération le dernier jour du mois boursier",
+        "Le report de la position acheteuse uniquement",
+        "Le dénouement de l'opération 3 jours après l'exécution de l'ordre"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q59",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "L'ordre de bourse \"au marché\" :",
+      "o": [
+        "Permet aux investisseurs de définir le prix à partir duquel l'achat ou la vente se fera",
+        "Consiste à vendre ou à acheter sans limite de prix dans la limite des quantités disponibles",
+        "N'est jamais prioritaire sur les autres types d'ordres"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q60",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Selon les règles de marché d'Euronext, les ordres à prix limité sont exécutés avec la priorité suivante :",
+      "o": [
+        "La taille de l'ordre d'abord, puis l'ordre d'arrivée dans le carnet d'ordres central",
+        "Uniquement l'ordre d'arrivée dans le carnet d'ordres central",
+        "La limite de prix d'abord, puis l'ordre d'arrivée dans le carnet d'ordres central"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q61",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Comment se déroule la cotation au fixing ?",
+      "o": [
+        "Il est possible de modifier les ordres existants à n'importe quel moment du fixing.",
+        "Chaque fixing commence par une période d'accumulation durant laquelle les ordres sont enregistrés.",
+        "Chaque fixing commence par une période de détermination du prix."
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q62",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Les règles de priorité d'exécution des ordres en attente sur le carnet d'ordres électronique Euronext sont :",
+      "o": [
+        "Le prix et la taille de l'ordre",
+        "Par limite de prix d'abord, puis par ordre chronologique",
+        "Par ordre chronologique d'abord, puis par type de donneur d'ordre"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q63",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Que se passe-t-il pendant la période TAL (Trading at last) ?",
+      "o": [
+        "Les exécutions se font au cours d'ouverture du marché",
+        "Les exécutions se font au cours de clôture du marché",
+        "Les exécutions se font au cours de clôture de la séance précédente"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q64",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la caractéristique des ordres à seuil de déclenchement ?",
+      "o": [
+        "Un ordre de vente à seuil de déclenchement fixe un cours auquel et éventuellement au-dessus duquel l'ordre devra être exécuté",
+        "L'ordre à seuil de déclenchement ne peut être passé qu'à l'achat, jamais à la vente",
+        "Un ordre de vente à seuil de déclenchement fixe un cours auquel et éventuellement au-dessous duquel l'ordre devra être exécuté"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q65",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "S'agissant des valeurs cotées au fixing :",
+      "o": [
+        "Les ordres sont accumulés dans le carnet d'ordres pendant une période donnée, puis confrontés tous ensemble à l'issue de cette période",
+        "Ce type de cotation s'applique aux titres les plus liquides",
+        "Les ordres à l'achat et à la vente sont confrontés au fil de l'eau durant la séance de bourse"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q66",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre à cours limité :",
+      "o": [
+        "Permet une exécution au meilleur cours constaté pendant la durée de validité de l'ordre",
+        "Comporte l'indication d'un prix maximum à l'achat ou d'un prix minimum à la vente",
+        "Comporte l'indication d'une quantité maximale de titres à vendre au cours d'une journée"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q67",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "La cotation au \"fixing\" concerne plutôt :",
+      "o": [
+        "Les valeurs très liquides",
+        "Les valeurs peu liquides",
+        "Les actions des sociétés du CAC 40"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q68",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "A partir de quelle heure se déroule la séance de cotation en continu du marché Euronext Paris :",
+      "o": [
+        "12 h",
+        "9h",
+        "11 h"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q69",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Les ordres à seuil de déclenchement permettent aux investisseurs de :",
+      "o": [
+        "Définir un niveau de prix à partir duquel l'achat ou la vente est déclenché",
+        "S'assurer d'un rendement supérieur en contrepartie d'un risque supérieur",
+        "Définir une tranche horaire dans laquelle l'ordre sera déclenché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q70",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "En phase de préouverture, quelle information est diffusée par Euronext ?",
+      "o": [
+        "Euronext diffuse toutes les 15 minutes un cours prévisionnel d'ouverture",
+        "Euronext commence à diffuser un cours théorique 5 minutes avant l'ouverture",
+        "Euronext diffuse au fil de l'eau un cours prévisionnel d'ouverture"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q71",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les gestionnaires de systèmes de négociation à carnet d'ordres assurant la cotation de valeurs en continu doivent publier :",
+      "o": [
+        "Au moins les dix meilleures limites de prix à l'achat et à la vente",
+        "Au moins les cinq meilleures limites de prix à l'achat et à la vente sur ces valeurs",
+        "Au moins les vingt meilleures limites de prix à l'achat et à la vente"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q72",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La réglementation impose aux PSI ayant fait exécuter des ordres pour compte de clients de fournir à leur autorité de tutelle :",
+      "o": [
+        "La liste de tous les ordres exécutés, avec l'identification des clients concernés, ceci au plus tard au terme du jour ouvrable suivant",
+        "Seulement la liste des ordres les plus volumineux, ceci au plus tard à la fin du mois",
+        "La liste de tous les ordres exécutés, avec l'identification des clients concernés, ceci au plus tard à la fin du mois"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q73",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Concernant l'heure de divulgation de faits nouveaux par l'émetteur, l'AMF :",
+      "o": [
+        "Recommande de ne pas les divulguer pendant les heures de bourse",
+        "N'a pas de position",
+        "Recommande de les divulguer pendant les heures de bourse"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q74",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Un membre du marché d'Euronext doit conserver les ordres de bourse des clients pendant :",
+      "o": [
+        "Dix ans",
+        "Un an",
+        "Cinq ans"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q75",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Durant la période de négociation en continu :",
+      "o": [
+        "Chaque ordre arrivant est confronté immédiatement aux ordres de sens opposé présents en carnet pour déterminer s'il maximise le volume échangé",
+        "Les agents doivent réviser leurs position en continu",
+        "Chaque ordre arrivant est confronté immédiatement aux ordres de sens opposé présents en carnet pour déterminer s'il peut être exécuté"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q76",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Euronext doit publier :",
+      "o": [
+        "Immédiatement l'information qui concerne les transactions mais peut différer la publication des ordres introduits dans le carnet d'ordres central",
+        "Immédiatement l'information des ordres introduits dans le carnet d'ordres central mais peut différer la publication des transactions",
+        "Immédiatement le volume et le prix attachés à tous les ordres introduits dans le carnet d'ordres central"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q77",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre à la meilleure limite :",
+      "o": [
+        "Est assorti d'un prix maximum fixé par la banque du donneur d'ordre",
+        "N'est assorti d'aucune indication de prix",
+        "Est assorti d'un prix maximum fixé par le donneur d'ordre"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q78",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Que sont les dark pools ?",
+      "o": [
+        "Des plates-formes organisées spécialisées dans le cleared market system",
+        "Des plates-formes organisées pour l'appariement des ordres de grande taille entre clients d'un même PSI",
+        "Des plates-formes organisées liées aux ordres de grande taille, sans aucune transparence pré-négociation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q79",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Lorsqu'ils ne sont pas membres d'Euronext, les intermédiaires financiers qui collectent des ordres auprès de leurs clients :",
+      "o": [
+        "Transmettent les ordres à un membre négociateur",
+        "Exécutent ces ordres sur le marché",
+        "Transmettent les ordres à un valorisateur"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q80",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Le trading algorithmique est la négociation d'instruments financiers pour laquelle :",
+      "o": [
+        "Un groupe de traders se réunit de façon hebdomadaire pour choisir les seuils d'intervention les plus pertinents",
+        "Les résultats d'un programme de choix de valeurs sont validés régulièrement par un comité d'experts indépendants",
+        "Un algorithme informatique détermine automatiquement les différents paramètres des ordres avec une intervention humaine limitée ou inexistante"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q81",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Comment sont calculés les fixing d'ouverture et de clôture ?",
+      "o": [
+        "Le système détermine le prix moyen des ordres d'achat",
+        "Le système calcule le cours permettant l'exécution du maximum d'ordres",
+        "Le système détermine le prix moyen des ordres de vente"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q82",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "S'agissant du trading algorithmique, quelle affirmation est exacte ?",
+      "o": [
+        "Les ordres stop-loss peuvent être lancés via du trading algorithmique",
+        "Le trading algorithmique est obligatoirement du trading de haute fréquence",
+        "Le trading algorithmique est réservé aux marchés réglementés"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q83",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quelles sont les modalités de transmission des ordres de bourse ?",
+      "o": [
+        "Via des réseaux sociaux",
+        "Via des groupes de messagerie",
+        "Via des courtiers traditionnels ou en ligne"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q84",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quel est le rôle principal d'un market maker ?",
+      "o": [
+        "Il assure la liquidité des titres en proposant en permanence des prix à l'achat et à la vente",
+        "Il surveille la transparence des marchés",
+        "Il assure la garantie de bonne fin des transactions qu'il négocie"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q85",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Selon les règles d'Euronext, comment s'effectue la priorité d'exécution des ordres dans le carnet central ?",
+      "o": [
+        "Priorité stricte de temps, puis priorité de prix en cas d'égalité",
+        "Priorité stricte de volume, puis priorité de prix en cas d'égalité",
+        "Priorité stricte de prix, puis priorité de temps en cas d'égalité de prix"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q86",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quel est le cours qui est considéré comme le cours du jour, ou cours de référence, de la séance de Bourse ?",
+      "o": [
+        "Le cours de clôture",
+        "Le cours le plus haut",
+        "Le cours d'ouverture"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q87",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quel est le principal indice de la Bourse de Paris ?",
+      "o": [
+        "Dow Jones",
+        "CAC 40",
+        "Nasdaq"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q88",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre de bourse \"à cours limité\" :",
+      "o": [
+        "Est un ordre assorti d'un cours minimal pour un acheteur",
+        "Est un ordre assorti d'un cours minimal pour un vendeur",
+        "Est un ordre assorti d'un cours maximal pour un vendeur"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q89",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Lors de la préouverture de la séance de bourse (de 7h15 à 9h) :",
+      "o": [
+        "Les ordres s'accumulent mais aucune transaction n'intervient",
+        "Seuls les grands établissements financiers peuvent réaliser des transactions",
+        "Les ordres passés ne peuvent être ni modifiés, ni annulés"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q90",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Un ordre \"à cours limité\" comporte :",
+      "o": [
+        "L'indication d'un prix maximum (à l'achat) ou d'un prix minimum (à la vente)",
+        "L'indication d'une quantité maximale de titres à vendre ou à acheter au cours d'une journée",
+        "Une priorité d'exécution"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q91",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Sur le marché réglementé d'Euronext Paris, un ordre transmis pour être exécuté immédiatement et intégralement aux meilleurs prix proposés dans le carnet d'ordres, est un ordre :",
+      "o": [
+        "Au marché",
+        "A cours limité",
+        "A la meilleure limite"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q92",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La Directive MIF2 a renforcé l'encadrement du trading algorithmique en demandant aux PSI réalisant du trading algorithmique :",
+      "o": [
+        "De payer une taxe spécifique pour avoir le droit d'utiliser leur algorithme au-delà d'un seuil déterminé pour chaque valeur en fonction de sa liquidité",
+        "De notifier les autorités compétentes, tester les algorithmes qu'ils utilisent et leurs ordres doivent être marqués pour être identifiés par les autorités",
+        "D'intervenir uniquement sur les marchés actions les plus liquides après avoir reçu une autorisation des marchés sur lesquels ils interviennent"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q93",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le carnet d'ordres d'Euronext Paris, les ordres sont exécutés selon l'ordre de priorité suivant :",
+      "o": [
+        "L'heure de saisie dans le carnet d'ordres puis la quantité d'instruments financiers proposée ou demandée",
+        "Le niveau de prix proposé puis l'heure de saisie dans le carnet d'ordres",
+        "Le niveau de prix proposé puis la quantité d'instruments financiers proposée ou demandée"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q94",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Sur le marché réglementé d'Euronext Paris, le Service de Règlement Différé (SRD) permet :",
+      "o": [
+        "De différer d'un mois la livraison du titre financier, pour un paiement au comptant",
+        "De réaliser le paiement des titres financiers achetés, au moment de leur livraison",
+        "De différer le paiement des titres financiers achetés, au dernier jour ouvré du mois"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q95",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "L’ordre à cours limité peut garantir :",
+      "o": [
+        "La vente d’un titre à prix spécifié",
+        "Un nombre de titres vendus",
+        "Le moment où l’ordre est exécuté"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q96",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "En France, la cotation des ETF est possible :",
+      "o": [
+        "Seulement pour les ETF \"actifs\", pour limiter leur accès aux clients professionnels",
+        "Seulement pour les ETF \"passifs\", pour favoriser leur accès aux clients non professionnels",
+        "Pour tous types d'ETF, ce qui permet à tous les investisseurs d'avoir une offre plus large et plus transparente"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q97",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "En matière de reporting réglementaire (MIF 2), dans quel délai tous les PSI doivent-ils déclarer leurs transactions exécutées à l'AMF, et combien de temps les membres doivent-ils conserver les ordres ?",
+      "o": [
+        "Déclaration sous 4 jours de bourse ; conservation 3 ans",
+        "Déclaration avant la fin du jour ouvré suivant (avec identité des clients) ; conservation des ordres pendant 5 ans",
+        "Déclaration mensuelle ; conservation 10 ans",
+        "Déclaration réservée aux seules transactions de plus de 1 M€"
+      ],
+      "a": 1,
+      "e": "Tous les PSI déclarent leurs transactions exécutées (avec l'identité des clients) à l'AMF avant la fin du jour ouvré suivant, et les membres conservent les ordres pendant 5 ans."
+    },
+    {
+      "id": "amf-m09-q98",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la différence entre un code ISIN et un code LEI ?",
+      "o": [
+        "L'ISIN identifie de manière unique un instrument financier à l'international ; le LEI identifie de manière unique une entité juridique (délivré par l'INSEE en France)",
+        "Le LEI identifie une action et l'ISIN une banque",
+        "L'ISIN est réservé aux obligations d'État",
+        "Le LEI est facultatif pour les instruments cotés"
+      ],
+      "a": 0,
+      "e": "L'ISIN est le code international unique d'un instrument financier, tandis que le LEI (délivré par l'INSEE en France, obligatoire pour les entités intervenant sur instruments cotés) est l'identifiant mondial unique d'une entité juridique."
+    },
+    {
+      "id": "amf-m09-q99",
+      "i": 2,
+      "cat": "C",
+      "num": true,
+      "q": "Lorsqu'un émetteur rachète plus de 10 % d'un emprunt obligataire, dans quel délai doit-il le déclarer ?",
+      "o": [
+        "Sous 24 heures",
+        "Sous 4 jours de bourse",
+        "Sous 15 jours calendaires",
+        "Lors du rapport financier annuel uniquement"
+      ],
+      "a": 1,
+      "e": "Le rachat de plus de 10 % d'un emprunt doit être déclaré sous 4 jours de bourse. Par ailleurs, l'AMF recommande aux émetteurs de publier leurs informations nouvelles hors des heures de bourse."
+    },
+    {
+      "id": "amf-m09-q100",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Après chaque opération, les prestataires de services d'investissement (PSI) doivent fournir un certain nombre d'informations à leurs clients. Notamment :",
+      "o": [
+        "L'indication de l'heure d'exécution de l'ordre",
+        "La rentabilité projetée à un an de l'opération",
+        "L'identité de la personne qui a exécuté l'ordre"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q101",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "En France, le LEI (Legal Entity Identifier) indiqué par les personnes morales lors de leurs transactions financières est attribué par :",
+      "o": [
+        "L'Autorité européenne des marchés financiers (ESMA)",
+        "La Banque de France",
+        "L'INSEE"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q102",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi ces acteurs, lequel est un diffuseur de données financières relatives aux titres cotés ?",
+      "o": [
+        "L'Autorité de contrôle prudentiel et de résolution (ACPR)",
+        "Euronext",
+        "La Commission Européenne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q103",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Pour exercer leur activité de publication des transactions, les prestataires de services de communication de données (PSCD) doivent être agréés par :",
+      "o": [
+        "L'AMF ou l'ACPR selon leur statut",
+        "Le ministère de l'économie et des finances",
+        "La Banque Centrale Européenne"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q104",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "L'Insee est :",
+      "o": [
+        "L'institut chargé d'établir les statistiques douanières de la France",
+        "L'institut chargé de calculer le PIB de la France",
+        "L'institut européen chargé de compiler les données des pays de l'Union européenne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q105",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle règle s'applique en matière de transparence prénégociation pour les marchés réglementés et les SMN ?",
+      "o": [
+        "Ils doivent publier le nombre d'ordres et d'actions qu'ils représentent pour la meilleure offre et la meilleure demande",
+        "Ils doivent publier les quantités de titres en attente aussi bien pour l'offre que pour la demande",
+        "Ils doivent publier le nombre d'ordres et d'actions correspondant aux cinq meilleures offres et aux cinq meilleures demandes"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q106",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le code ISIN est une immatriculation :",
+      "o": [
+        "Uniquement pour les sociétés du CAC 40",
+        "Renseignant sur le propriétaire du titre",
+        "Internationale unique pour les instruments financiers"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q107",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les obligations de transparence pré-négociation relatives à l'affichage de prix dans un système dirigé par les prix (carnet central ou enchère périodique) ?",
+      "o": [
+        "L'affichage des cours (prix acheteur/vendeur et volumes associés)",
+        "L’historique complet des ordres",
+        "L'Informations sur les identités des participants"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q108",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles informations Euronext doit-il rendre publiques dans le cadre de la transparence post-négociation ?",
+      "o": [
+        "En temps réel, le prix et l'heure de la transaction uniquement",
+        "En temps réel, le prix, le volume d'actions négociées et l'heure de la transaction",
+        "En temps réel, le prix et le volume d'actions négociées uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q109",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Pour quel type d'instruments financiers, les règles MIF II de transparence des informations sont-elles harmonisées entre les différents systèmes de négociation ?",
+      "o": [
+        "Tous les instruments et les contrats financiers",
+        "Uniquement les actions et obligations cotées",
+        "Uniquement les actions et obligations non cotées"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q110",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle mission peut, entre autres, assurer un prestataire de services de communication de données ?",
+      "o": [
+        "Harmoniser les méthodes de calcul utilisées sur les marchés de taux",
+        "Gérer un système de consolidation de données boursières",
+        "Calculer le flottant d'un émetteur"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q111",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Le LEI (legal entity identifier) est obligatoire pour les transactions portant sur :",
+      "o": [
+        "Les bons d'Etat",
+        "Les parts sociales",
+        "Les instruments financiers cotés en bourse"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q112",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "En France, sont soumis au reporting des transactions à l'AMF :",
+      "o": [
+        "Uniquement les sociétés de gestions de portefeuille",
+        "Les prestataires de services d'investissement et les sociétés de gestions de portefeuille",
+        "Tous les prestataires de services d'investissement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m09-q113",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Une évolution réglementaire en 2024 sur la cotation des ETF :",
+      "o": [
+        "A modifié les horaires de cotation.",
+        "A limité la cotation des ETF selon leur profil de risques.",
+        "A permis une cotation des ETF \"actifs\" comme pour les ETF \"passifs\"."
+      ],
+      "a": 2,
+      "e": ""
+    }
+  ],
+  "formulas": []
+}

@@ -1,0 +1,415 @@
+{
+  "id": "t08-deriv",
+  "index": 7,
+  "number": 8,
+  "name": "Derivatives and Risk Management",
+  "session": 2,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Contrats à terme (Forwards, Futures), Swaps, Options, absence d'arbitrage, parité Call-Put (Put-Call Parity) et valorisation binomiale à une période.",
+  "los": [
+    "Distinguer engagements fermes (Forwards, Futures, Swaps) et engagements conditionnels (Options).",
+    "Déterminer le prix à terme sans arbitrage d'un actif avec coûts de stockage et avantages/revenus (carry).",
+    "Appliquer la Put-Call Parity pour détecter des arbitrages ou construire des positions synthétiques.",
+    "Valoriser une option européenne dans un arbre binomial à une période (probabilités risque-neutres)."
+  ],
+  "maps": [],
+  "calculations": [
+    {
+      "id": "cfa-t08-calc1",
+      "category": "Forwards & Carry",
+      "title": "Prix à terme sans arbitrage d'une action versant un dividende",
+      "prompt": "Une action cote S0 = 100 €. La valeur actuelle des dividendes attendus sur l'année est PV(I) = 2 € et le taux sans risque annuel est r = 5 %. Calculez le prix forward à 1 an F0(T).",
+      "inputs": [
+        {
+          "label": "Spot S0",
+          "value": "100 €"
+        },
+        {
+          "label": "PV(dividendes)",
+          "value": "2 €"
+        },
+        {
+          "label": "Taux sans risque r",
+          "value": "5 % (1 an)"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Ajustement du spot par les revenus connus",
+          "detail": "On soustrait la valeur actuelle des dividendes (avantages de détention) : S0 − PV(I) = 100 − 2 = 98 €.",
+          "latex": "S_0 - \\text{PV}(I) = 100 - 2 = 98\\text{ €}"
+        },
+        {
+          "title": "Capitalisation au taux sans risque",
+          "detail": "F0(T) = 98 × 1,05 = 102,90 €.",
+          "latex": "F_0(T) = (100 - 2) \\times 1{,}05 = 102{,}90\\text{ €}"
+        }
+      ],
+      "answer": "F0(T) = 102,90 €",
+      "trap": "Les avantages/revenus (dividendes, convenience yield) RÉDUISENT le prix forward, tandis que les coûts de stockage (storage costs) l'AUGMENTENT."
+    },
+    {
+      "id": "cfa-t08-calc2",
+      "category": "Options · Put-Call Parity",
+      "title": "Détermination du prix d'un Put via la Put-Call Parity",
+      "prompt": "Une action (sans dividende) cote S0 = 50 €. Un Call européen à 1 an de strike X = 50 € vaut c0 = 4,50 € et r = 5 %. Quelle est la valeur théorique du Put européen de même strike et même échéance ?",
+      "inputs": [
+        {
+          "label": "S0 / X",
+          "value": "50 € / 50 €"
+        },
+        {
+          "label": "c0",
+          "value": "4,50 €"
+        },
+        {
+          "label": "r (1 an)",
+          "value": "5 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Relation Put-Call Parity",
+          "detail": "S0 + p0 = c0 + X / (1 + r)^T (Protective Put = Fiduciary Call).",
+          "latex": "p_0 = c_0 + \\frac{X}{1 + r} - S_0"
+        },
+        {
+          "title": "Application numérique",
+          "detail": "X / (1 + r) = 50 / 1,05 = 47,62 € → p0 = 4,50 + 47,62 − 50 = 2,12 €.",
+          "latex": "p_0 = 4{,}50 + 47{,}62 - 50 = 2{,}12\\text{ €}"
+        }
+      ],
+      "answer": "p0 = 2,12 €",
+      "trap": "La Put-Call Parity ne s'applique strictement qu'aux options EUROPÉENNES de même sous-jacent, même strike et même échéance."
+    },
+    {
+      "id": "cfa-t08-calc3",
+      "category": "Modèle binomial",
+      "title": "Valorisation d'un Call dans un arbre binomial à 1 période",
+      "prompt": "S0 = 100 €, facteur hausse u = 1,20 (S+ = 120 €), facteur baisse d = 0,85 (S− = 85 €), taux sans risque r = 5 %. Valorisez un Call européen à 1 période de strike X = 105 €.",
+      "inputs": [
+        {
+          "label": "S0 / u / d",
+          "value": "100 € / 1,20 / 0,85"
+        },
+        {
+          "label": "Strike X / r",
+          "value": "105 € / 5 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Payoffs à l'échéance",
+          "detail": "En hausse : c+ = max(0, 120 − 105) = 15 €. En baisse : c− = max(0, 85 − 105) = 0 €.",
+          "latex": "c^+ = 15\\text{ €},\\quad c^- = 0\\text{ €}"
+        },
+        {
+          "title": "Probabilité risque-neutre π",
+          "detail": "π = (1 + r − d) / (u − d) = (1,05 − 0,85) / (1,20 − 0,85) = 0,20 / 0,35 = 57,14 %.",
+          "latex": "\\pi = \\frac{1{,}05 - 0{,}85}{1{,}20 - 0{,}85} = 0{,}5714"
+        },
+        {
+          "title": "Actualisation au taux sans risque",
+          "detail": "c0 = (0,5714 × 15 + 0,4286 × 0) / 1,05 = 8,5714 / 1,05 = 8,16 €.",
+          "latex": "c_0 = \\frac{0{,}5714 \\times 15}{1{,}05} = 8{,}16\\text{ €}"
+        }
+      ],
+      "answer": "c0 = 8,16 €",
+      "trap": "Les probabilités réelles subjectives de hausse/baisse n'entrent JAMAIS dans le prix d'une option par arbitrage : seule la probabilité risque-neutre π intervient."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t08-fc1",
+      "question": "Quelle est la valeur initiale (V0) d'un contrat Forward ou d'un Swap standard à son initiation ?",
+      "expectation": "Distinction Prix vs Valeur",
+      "clues": [
+        "Pas d'échange de cash au départ"
+      ],
+      "bullets": [
+        {
+          "text": "La VALEUR initiale V0 est nulle (0 €) ; le PRIX forward F0(T) est justement fixé pour que V0 = 0.",
+          "depth": 0
+        }
+      ],
+      "hasNum": true
+    },
+    {
+      "id": "cfa-t08-fc2",
+      "question": "Citez 3 différences majeures entre un contrat Forward et un contrat Futures.",
+      "expectation": "Standardisation, chambre de compensation, appels de marge",
+      "clues": [
+        "OTC vs Bourse · Mark-to-market"
+      ],
+      "bullets": [
+        {
+          "text": "Futures : négociés en bourse, standardisés, garantis par une chambre de compensation (CCP) avec appels de marge quotidiens (mark-to-market).",
+          "depth": 0
+        },
+        {
+          "text": "Forwards : de gré à gré (OTC), sur mesure, risque de contrepartie, règlement uniquement à l'échéance.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t08-fc3",
+      "question": "Comment s'écrit la Put-Call Parity en termes de portefeuilles équivalents ?",
+      "expectation": "Protective Put = Fiduciary Call",
+      "clues": [
+        "S0 + p0 = ?"
+      ],
+      "bullets": [
+        {
+          "text": "S0 + p0 = c0 + X / (1 + r)^T (Protective Put = Fiduciary Call).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t08-fc4",
+      "question": "Quelle est la différence entre valeur intrinsèque (exercise value) et valeur temps (time value) d'une option ?",
+      "expectation": "Décomposition de la prime",
+      "clues": [
+        "Prime = Valeur intrinsèque + Valeur temps"
+      ],
+      "bullets": [
+        {
+          "text": "Valeur intrinsèque = max(0, S − X) pour un Call ; max(0, X − S) pour un Put.",
+          "depth": 0
+        },
+        {
+          "text": "Valeur temps = Prime − Valeur intrinsèque (maximale à la monnaie / ATM, décroît jusqu'à 0 à l'échéance).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t08-fc5",
+      "question": "Quel est l'effet d'une hausse de la volatilité du sous-jacent sur la valeur d'un Call et d'un Put ?",
+      "expectation": "Sens pour les deux options",
+      "clues": [
+        "Asymétrie du payoff des options"
+      ],
+      "bullets": [
+        {
+          "text": "Une hausse de la volatilité AUGMENTE la valeur des Calls ET des Puts (le gain potentiel s'élargit tandis que la perte maximale reste plafonnée à la prime).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t08-fc6",
+      "question": "Comment répliquer un emprunt sans risque synthétique à partir de la Put-Call Parity ?",
+      "expectation": "Isoler −PV(X)",
+      "clues": [
+        "Long Put + Short Call + Long Action = ?"
+      ],
+      "bullets": [
+        {
+          "text": "Long Action (S0) + Long Put (p0) + Short Call (−c0) = Prêt sans risque (+PV(X)). L'inverse (Short S0 + Short p0 + Long c0) = Emprunt sans risque.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "cfa-t08-q1",
+      "num": true,
+      "q": "Une action cote 100 €, verse un dividende de valeur actuelle 2 € et le taux sans risque à 1 an est de 5 %. Quel est son prix forward sans arbitrage ?",
+      "o": [
+        "102,90 €",
+        "105,00 €",
+        "107,10 €"
+      ],
+      "a": 0,
+      "e": "F0(T) = (S0 − PV(I)) × (1 + r) = (100 − 2) × 1,05 = 102,90 €."
+    },
+    {
+      "id": "cfa-t08-q2",
+      "num": true,
+      "q": "Pour S0 = 50 €, X = 50 €, r = 5 % (1 an) et un Call européen à 4,50 €, quel est le prix sans arbitrage du Put européen correspondant ?",
+      "o": [
+        "2,12 €",
+        "4,50 €",
+        "6,88 €"
+      ],
+      "a": 0,
+      "e": "p0 = c0 + X/(1+r) − S0 = 4,50 + 50/1,05 − 50 = 2,12 €."
+    },
+    {
+      "id": "cfa-t08-q3",
+      "num": true,
+      "q": "Dans un arbre binomial 1 période (S0=100, u=1,20, d=0,85, r=5 %), quel est le prix d'un Call de strike 105 € ?",
+      "o": [
+        "6,43 €",
+        "8,16 €",
+        "10,00 €"
+      ],
+      "a": 1,
+      "e": "π = (1,05−0,85)/(1,20−0,85) = 0,5714 ; c0 = (0,5714 × 15) / 1,05 = 8,16 €."
+    },
+    {
+      "id": "cfa-t08-q4",
+      "num": false,
+      "q": "Quelle est la valeur d'un contrat Forward standard au moment exact de sa conclusion (t = 0) ?",
+      "o": [
+        "Égale au prix spot S0",
+        "Nulle (0)",
+        "Égale au taux sans risque multiplié par le nominal"
+      ],
+      "a": 1,
+      "e": "Le prix forward F0(T) est fixé précisément pour que la valeur initiale du contrat soit nulle pour les deux parties."
+    },
+    {
+      "id": "cfa-t08-q5",
+      "num": false,
+      "q": "Lors d'une augmentation soudaine de la volatilité implicite, toutes choses égales par ailleurs :",
+      "o": [
+        "Le prix des Calls monte et celui des Puts baisse",
+        "Le prix des Calls et celui des Puts augmentent tous les deux",
+        "Seules les options dans la monnaie prennent de la valeur"
+      ],
+      "a": 1,
+      "e": "La volatilité accroît la probabilité de mouvements favorables importants sans aggraver la perte maximale limitée à la prime : Calls et Puts montent."
+    },
+    {
+      "id": "cfa-t08-q6",
+      "num": false,
+      "q": "Un swap de taux vanille (payer fixe / recevoir variable) peut s'interpréter économiquement comme :",
+      "o": [
+        "Une série de contrats à terme sur taux (FRAs) réglés à dates successives",
+        "Un achat de Call européen",
+        "Une vente d'action à découvert"
+      ],
+      "a": 0,
+      "e": "Un swap de taux équivaut à une séquence de FRAs à taux fixe unique (swap rate) sur plusieurs périodes successives."
+    },
+    {
+      "id": "cfa-t08-q7",
+      "num": false,
+      "q": "Quel avantage majeur offrent les contrats Futures par rapport aux Forwards ?",
+      "o": [
+        "Une personnalisation totale des échéances et nominaux",
+        "La réduction drastique du risque de contrepartie via la CCP et les appels de marge quotidiens",
+        "L'absence totale de dépôt de garantie"
+      ],
+      "a": 1,
+      "e": "La chambre de compensation (CCP) s'interpose et règle quotidiennement les gains/pertes (mark-to-market), maîtrisant le risque de contrepartie."
+    },
+    {
+      "id": "cfa-t08-q8",
+      "num": false,
+      "q": "Comment le convenience yield (rendement de commodité d'une matière première physique) influence-t-il le prix forward ?",
+      "o": [
+        "Il augmente le prix forward",
+        "Il réduit le prix forward",
+        "Il n'a aucun effet sur le prix forward"
+      ],
+      "a": 1,
+      "e": "Le convenience yield est un avantage non monétaire à détenir l'actif physique : comme un dividende, il réduit le prix forward."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "cfa-fm-fwdprice",
+      "name": "Prix Forward sans arbitrage (Cost-of-Carry)",
+      "tag": "Forwards",
+      "summary": "Fixe le prix à terme en capitalisant le spot ajusté des coûts de stockage et des revenus/avantages connus.",
+      "latex": "F_0(T) = \\left[S_0 - \\text{PV}(\\text{Revenus}) + \\text{PV}(\\text{Coûts})\\right] (1 + r)^T",
+      "vars": [
+        {
+          "sym": "S_0",
+          "desc": "Prix au comptant de l'actif sous-jacent"
+        },
+        {
+          "sym": "\\text{PV}(\\text{Revenus})",
+          "desc": "Valeur actuelle des dividendes, coupons ou convenience yield"
+        },
+        {
+          "sym": "\\text{PV}(\\text{Coûts})",
+          "desc": "Valeur actuelle des coûts de stockage / assurance"
+        }
+      ],
+      "example": {
+        "given": "S0 = 100 €, PV(dividendes) = 2 €, r = 5 %, T = 1 an.",
+        "calcLatex": "F_0(1) = (100 - 2) \\times 1{,}05 = 102{,}90\\text{ €}",
+        "result": "Prix forward = 102,90 €."
+      },
+      "qcmIds": [
+        "cfa-t08-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-pcp",
+      "name": "Parité Call–Put (Put-Call Parity)",
+      "tag": "Options · Indispensable",
+      "summary": "Égalité sans arbitrage entre un Protective Put et un Fiduciary Call pour options européennes de même strike X et échéance T.",
+      "latex": "S_0 + p_0 = c_0 + \\frac{X}{(1 + r)^T}",
+      "vars": [
+        {
+          "sym": "S_0",
+          "desc": "Cours spot du sous-jacent (sans revenu sur [0,T])"
+        },
+        {
+          "sym": "c_0, p_0",
+          "desc": "Primes du Call européen et du Put européen"
+        },
+        {
+          "sym": "X / (1+r)^T",
+          "desc": "Valeur actuelle d'une obligation zéro-coupon de nominal X"
+        }
+      ],
+      "example": {
+        "given": "S0 = 50 €, X = 50 €, r = 5 %, T = 1 an, c0 = 4,50 €.",
+        "calcLatex": "p_0 = 4{,}50 + \\frac{50}{1{,}05} - 50 = 2{,}12\\text{ €}",
+        "result": "Prix théorique du Put p0 = 2,12 €."
+      },
+      "qcmIds": [
+        "cfa-t08-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-binom",
+      "name": "Modèle binomial à 1 période (Probabilité risque-neutre)",
+      "tag": "Valorisation d'options",
+      "summary": "Valorise une option comme l'espérance actualisée au taux sans risque de ses payoffs sous probabilité risque-neutre π.",
+      "latex": "\\pi = \\frac{1 + r - d}{u - d} \\qquad;\\qquad c_0 = \\frac{\\pi \\, c^+ + (1 - \\pi) \\, c^-}{1 + r}",
+      "vars": [
+        {
+          "sym": "u, d",
+          "desc": "Facteurs multiplicatifs en scénario haussier et baissier"
+        },
+        {
+          "sym": "\\pi",
+          "desc": "Probabilité risque-neutre de hausse"
+        },
+        {
+          "sym": "c^+, c^-",
+          "desc": "Payoffs du Call à l'échéance en cas de hausse ou baisse"
+        }
+      ],
+      "example": {
+        "given": "S0 = 100 €, u = 1,20, d = 0,85, r = 5 %, X = 105 € (c+ = 15 €, c− = 0 €).",
+        "calcLatex": "\\pi = \\frac{1{,}05 - 0{,}85}{1{,}20 - 0{,}85} = 0{,}5714 \\implies c_0 = \\frac{0{,}5714 \\times 15}{1{,}05} = 8{,}16\\text{ €}",
+        "result": "Valeur du Call c0 = 8,16 €."
+      },
+      "qcmIds": [
+        "cfa-t08-q3"
+      ]
+    }
+  ]
+}

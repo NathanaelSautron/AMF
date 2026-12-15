@@ -1,0 +1,520 @@
+{
+  "id": "t10-portfolio",
+  "index": 9,
+  "number": 10,
+  "name": "Portfolio Construction",
+  "session": 2,
+  "weightLabel": "8–12 %",
+  "weightMid": 10.0,
+  "tabs": [
+    "map",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Processus de gestion, Investment Policy Statement (IPS), frontière efficiente de Markowitz, CAPM (CML vs SML), mesures de performance ajustées du risque et biais comportementaux.",
+  "los": [
+    "Rédiger et structurer un Investment Policy Statement (objectifs risque/rendement + 5 contraintes LLTTU).",
+    "Calculer le rendement et la volatilité d'un portefeuille à deux actifs et expliquer l'effet de la corrélation sur la diversification.",
+    "Appliquer le CAPM, distinguer Capital Market Line (CML) et Security Market Line (SML), et calculer Sharpe, Treynor et Alpha de Jensen.",
+    "Identifier les principaux biais comportementaux cognitifs et émotionnels affectant les investisseurs."
+  ],
+  "maps": [
+    {
+      "t": "IPS, CAPM & Finance comportementale",
+      "r": [
+        "Portfolio Construction",
+        [
+          [
+            "IPS (Objectifs & Contraintes)",
+            [
+              [
+                "Risque : Capacité (objective) vs Volonté (psychologique)"
+              ],
+              [
+                "Contraintes LLTTU : Liquidity, Legal, Time horizon, Taxes, Unique circumstances"
+              ]
+            ]
+          ],
+          [
+            "Théorie moderne & CAPM",
+            [
+              [
+                "Diversification maximale quand ρ < 1 (idéalement ρ = −1)"
+              ],
+              [
+                "CML : risque TOTAL (σ) · portefeuilles efficients uniquement"
+              ],
+              [
+                "SML : risque SYSTÉMATIQUE (β) · tous titres et portefeuilles"
+              ],
+              [
+                "Titre au-dessus de la SML = sous-évalué (alpha > 0)"
+              ]
+            ]
+          ],
+          [
+            "Ratios de performance",
+            [
+              [
+                "Sharpe = (Rp − Rf) / σp (risque total)"
+              ],
+              [
+                "Treynor = (Rp − Rf) / βp (risque systématique)"
+              ],
+              [
+                "Alpha de Jensen = Rp − [Rf + βp(Rm − Rf)]"
+              ]
+            ]
+          ],
+          [
+            "Biais comportementaux",
+            [
+              [
+                "Cognitifs (erreur de traitement : ancrage, confirmation, représentativité, cadrage)"
+              ],
+              [
+                "Émotionnels (impulsion : aversion aux pertes, excès de confiance, statu quo, dotation)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "cfa-t10-calc1",
+      "category": "Risque de portefeuille",
+      "title": "Écart-type d'un portefeuille à 2 actifs",
+      "prompt": "Un portefeuille investit 60 % dans l'actif A (σA = 15 %) et 40 % dans l'actif B (σB = 10 %), avec une corrélation ρ = 0,25. Calculez la volatilité σp du portefeuille.",
+      "inputs": [
+        {
+          "label": "Actif A",
+          "value": "wA = 60 % · σA = 15 %"
+        },
+        {
+          "label": "Actif B",
+          "value": "wB = 40 % · σB = 10 %"
+        },
+        {
+          "label": "Corrélation ρ",
+          "value": "0,25"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Calcul de la variance du portefeuille",
+          "detail": "σp² = (0,6)²(0,15)² + (0,4)²(0,10)² + 2(0,6)(0,4)(0,15)(0,10)(0,25) = 0,0081 + 0,0016 + 0,0018 = 0,0115.",
+          "latex": "\\sigma_p^2 = 0{,}0081 + 0{,}0016 + 0{,}0018 = 0{,}0115"
+        },
+        {
+          "title": "Racine carrée (écart-type)",
+          "detail": "σp = √0,0115 = 10,72 % (inférieur à la moyenne pondérée 13 % grâce à la diversification).",
+          "latex": "\\sigma_p = \\sqrt{0{,}0115} = 10{,}72\\%"
+        }
+      ],
+      "answer": "σp = 10,72 %",
+      "trap": "N'oubliez jamais de prendre la racine carrée finale : 0,0115 est la variance, pas la volatilité !"
+    },
+    {
+      "id": "cfa-t10-calc2",
+      "category": "CAPM & Performance",
+      "title": "Rendement attendu CAPM et Ratio de Sharpe",
+      "prompt": "Le taux sans risque est Rf = 3 %, la prime de risque de marché (ERP) est de 5 % et une action a un bêta de 1,2. (1) Quel est son rendement attendu CAPM ? (2) Si un portefeuille réalise 11 % avec σ = 16 %, quel est son ratio de Sharpe ?",
+      "inputs": [
+        {
+          "label": "Rf / ERP",
+          "value": "3 % / 5 %"
+        },
+        {
+          "label": "Bêta β",
+          "value": "1,2"
+        },
+        {
+          "label": "Portefeuille",
+          "value": "Rp = 11 % · σp = 16 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Application du CAPM",
+          "detail": "E(R) = Rf + β × ERP = 3 % + 1,2 × 5 % = 9,0 %.",
+          "latex": "E(R) = 3\\% + 1{,}2(5\\%) = 9{,}0\\%"
+        },
+        {
+          "title": "Ratio de Sharpe",
+          "detail": "Sharpe = (Rp − Rf) / σp = (11 % − 3 %) / 16 % = 0,50.",
+          "latex": "\\text{Sharpe} = \\frac{11\\% - 3\\%}{16\\%} = 0{,}50"
+        }
+      ],
+      "answer": "E(R) CAPM = 9,0 % · Ratio de Sharpe = 0,50",
+      "trap": "Vérifiez toujours si l'énoncé donne la PRIME de risque (E(Rm) − Rf) ou le RENDEMENT total du marché E(Rm) !"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t10-fc1",
+      "question": "En cas de conflit entre la capacité (ability) et la volonté (willingness) de prendre du risque dans un IPS, laquelle prévaut ?",
+      "expectation": "Règle prudentielle de gestion",
+      "clues": [
+        "Retenir la plus prudente des deux"
+      ],
+      "bullets": [
+        {
+          "text": "Toujours retenir la plus faible (la plus conservatrice) des deux ; si la capacité est faible, elle s'impose impérativement.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc2",
+      "question": "Quelle est la différence fondamentale entre la CML (Capital Market Line) et la SML (Security Market Line) ?",
+      "expectation": "Mesure de risque en abscisse et périmètre",
+      "clues": [
+        "σ vs β"
+      ],
+      "bullets": [
+        {
+          "text": "CML : risque TOTAL (σ) en abscisse ; ne s'applique qu'aux portefeuilles parfaitement efficients (pente = Sharpe du marché).",
+          "depth": 0
+        },
+        {
+          "text": "SML : risque SYSTÉMATIQUE (β) en abscisse ; s'applique à tout titre individuel ou portefeuille (pente = prime de risque de marché).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc3",
+      "question": "Que signifie un titre positionné AU-DESSUS de la Security Market Line (SML) ?",
+      "expectation": "Valorisation et signe de l'alpha",
+      "clues": [
+        "Rendement attendu > rendement exigé par le CAPM"
+      ],
+      "bullets": [
+        {
+          "text": "Le titre est SOUS-ÉVALUÉ (undervalued) : il offre un alpha positif (rendement anticipé supérieur à son rendement d'équilibre CAPM) → opportunité d'achat.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc4",
+      "question": "Quelles sont les 5 contraintes d'un IPS (moyen mnémotechnique LLTTU) ?",
+      "expectation": "Les 5 catégories de contraintes",
+      "clues": [
+        "L · L · T · T · U"
+      ],
+      "bullets": [
+        {
+          "text": "Liquidity (liquidité), Legal & Regulatory (juridique), Time Horizon (horizon), Tax concerns (fiscalité), Unique circumstances (contraintes propres / ESG).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc5",
+      "question": "Quel type de risque est rémunéré par le marché dans le modèle CAPM ?",
+      "expectation": "Systématique vs idiosyncratique",
+      "clues": [
+        "Le risque spécifique se diversifie gratuitement"
+      ],
+      "bullets": [
+        {
+          "text": "Uniquement le risque SYSTÉMATIQUE (mesuré par β), car le risque non systématique (spécifique) peut être éliminé par diversification.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc6",
+      "question": "Qu'est-ce que l'aversion aux pertes (Loss Aversion Bias) en finance comportementale ?",
+      "expectation": "Type de biais et comportement typique",
+      "clues": [
+        "Biais émotionnel · vendre trop tôt les gagnants"
+      ],
+      "bullets": [
+        {
+          "text": "Biais émotionnel : la douleur d'une perte est ressentie plus intensément que le plaisir d'un gain équivalent → pousse à conserver trop longtemps les positions perdantes et vendre trop vite les gagnantes (disposition effect).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc7",
+      "question": "Comment s'écrit le bêta d'un titre i en fonction de sa corrélation avec le marché ?",
+      "expectation": "Formule β_i",
+      "clues": [
+        "Cov(Ri, Rm) / Var(Rm)"
+      ],
+      "bullets": [
+        {
+          "text": "β_i = Cov(Ri, Rm) / σm² = ρ_{i,m} × (σ_i / σ_m).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t10-fc8",
+      "question": "Comment traiter différemment un biais cognitif et un biais émotionnel chez un client ?",
+      "expectation": "Corriger vs s'adapter",
+      "clues": [
+        "Éducation vs adaptation de l'allocation"
+      ],
+      "bullets": [
+        {
+          "text": "Biais cognitifs (erreurs de raisonnement) : peuvent souvent être corrigés par la pédagogie et l'information.",
+          "depth": 0
+        },
+        {
+          "text": "Biais émotionnels (enracinés) : difficiles à corriger → il faut souvent adapter le portefeuille pour qu'il reste supportable psychologiquement.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "cfa-t10-q1",
+      "num": true,
+      "q": "Un portefeuille détient 60 % de A (σ=15 %) et 40 % de B (σ=10 %) avec ρ = 0,25. Quelle est la volatilité du portefeuille ?",
+      "o": [
+        "10,72 %",
+        "12,50 %",
+        "13,00 %"
+      ],
+      "a": 0,
+      "e": "σp = √[(0,6²)(0,15²) + (0,4²)(0,10²) + 2(0,6)(0,4)(0,15)(0,10)(0,25)] = √0,0115 = 10,72 %."
+    },
+    {
+      "id": "cfa-t10-q2",
+      "num": true,
+      "q": "Avec Rf = 3 %, une prime de risque de marché (ERP) de 5 % et un bêta de 1,2, quel est le rendement attendu selon le CAPM ?",
+      "o": [
+        "6,6 %",
+        "9,0 %",
+        "9,6 %"
+      ],
+      "a": 1,
+      "e": "E(R) = 3 % + 1,2 × 5 % = 9,0 %."
+    },
+    {
+      "id": "cfa-t10-q3",
+      "num": true,
+      "q": "Un portefeuille réalise un rendement de 11 % pour une volatilité de 16 % tandis que le taux sans risque est de 3 %. Quel est son ratio de Sharpe ?",
+      "o": [
+        "0,50",
+        "0,69",
+        "0,80"
+      ],
+      "a": 0,
+      "e": "Sharpe = (11 % − 3 %) / 16 % = 8 % / 16 % = 0,50."
+    },
+    {
+      "id": "cfa-t10-q4",
+      "num": false,
+      "q": "Un titre offre un rendement attendu estimé par un analyste supérieur à son rendement d'équilibre CAPM. Où se situe-t-il par rapport à la SML ?",
+      "o": [
+        "Au-dessus de la SML (titre sous-évalué)",
+        "En dessous de la SML (titre surévalué)",
+        "Exactement sur la CML"
+      ],
+      "a": 0,
+      "e": "Un rendement anticipé supérieur à l'exigence CAPM situe le titre au-dessus de la SML (alpha positif, donc sous-évalué)."
+    },
+    {
+      "id": "cfa-t10-q5",
+      "num": false,
+      "q": "Quelle est la mesure de risque portée sur l'axe horizontal de la Capital Market Line (CML) ?",
+      "o": [
+        "Le bêta (β)",
+        "L'écart-type total (σ)",
+        "La variance idiosyncratique"
+      ],
+      "a": 1,
+      "e": "La CML représente les combinaisons de l'actif sans risque et du portefeuille de marché en fonction du risque total σ."
+    },
+    {
+      "id": "cfa-t10-q6",
+      "num": false,
+      "q": "Un client dispose d'un horizon court et de besoins de liquidité immédiats (faible capacité de risque), mais déclare vouloir investir agressivement en actions. Que doit retenir le gérant ?",
+      "o": [
+        "La volonté déclarée du client",
+        "La faible capacité de risque (approche prudente)",
+        "Une pondération 50/50 sans en parler au client"
+      ],
+      "a": 1,
+      "e": "En cas de contradiction entre capacité et volonté de risque, la capacité (plus conservatrice) prime afin de protéger les objectifs financiers du client."
+    },
+    {
+      "id": "cfa-t10-q7",
+      "num": false,
+      "q": "Un investisseur refuse de vendre une action achetée 100 € et tombée à 65 € uniquement parce qu'il attend qu'elle « revienne à son prix d'achat ». Quel biais illustre ce comportement ?",
+      "o": [
+        "Biais de disponibilité",
+        "Aversion aux pertes / ancrage sur le prix d'achat",
+        "Biais de représentativité"
+      ],
+      "a": 1,
+      "e": "Refuser de matérialiser une moins-value et se fixer sur le prix d'achat historique combine aversion aux pertes (émotionnel) et ancrage (cognitif)."
+    },
+    {
+      "id": "cfa-t10-q8",
+      "num": false,
+      "q": "Pour évaluer la performance d'un gérant dont le portefeuille ne représente qu'une petite poche d'un portefeuille global bien diversifié, quelle mesure est la plus adaptée ?",
+      "o": [
+        "Le ratio de Treynor ou l'Alpha de Jensen (basés sur β)",
+        "La volatilité totale seule",
+        "Le rendement brut sans ajustement de risque"
+      ],
+      "a": 0,
+      "e": "Dans un portefeuille global déjà diversifié, le risque pertinent d'une sous-poche est son risque systématique (β), capturé par Treynor et Jensen's Alpha."
+    },
+    {
+      "id": "cfa-t10-q9",
+      "num": false,
+      "q": "Lorsque la corrélation entre deux actifs risqués vaut exactement +1,0, quel bénéfice de diversification obtient-on ?",
+      "o": [
+        "Une réduction maximale du risque",
+        "Aucun bénéfice de diversification (σp = moyenne pondérée des σ)",
+        "Un portefeuille sans risque"
+      ],
+      "a": 1,
+      "e": "La diversification ne réduit le risque que lorsque la corrélation est strictement inférieure à +1."
+    },
+    {
+      "id": "cfa-t10-q10",
+      "num": false,
+      "q": "Dans la construction d'un portefeuille, que désigne l'allocation stratégique d'actifs (Strategic Asset Allocation — SAA) ?",
+      "o": [
+        "Les paris tactiques à court terme sur les devises",
+        "Les pondérations cibles de long terme par classe d'actifs cohérentes avec l'IPS",
+        "Le choix individuel d'une action sous-évaluée"
+      ],
+      "a": 1,
+      "e": "La SAA définit les poids cibles de long terme par classe d'actifs à partir des objectifs de l'IPS et des anticipations de marché de long terme ; c'est le principal moteur du risque et du rendement."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "cfa-fm-portstd",
+      "name": "Volatilité d'un portefeuille à 2 actifs",
+      "tag": "Diversification",
+      "summary": "Montre comment la corrélation ρ < 1 réduit le risque global sous la moyenne pondérée des volatilités.",
+      "latex": "\\sigma_p = \\sqrt{w_A^2 \\sigma_A^2 + w_B^2 \\sigma_B^2 + 2 w_A w_B \\sigma_A \\sigma_B \\rho_{A,B}}",
+      "vars": [
+        {
+          "sym": "w_A, w_B",
+          "desc": "Poids respectifs des deux actifs (w_A + w_B = 1)"
+        },
+        {
+          "sym": "\\sigma_A, \\sigma_B",
+          "desc": "Écarts-types individuels des rendements"
+        },
+        {
+          "sym": "\\rho_{A,B}",
+          "desc": "Coefficient de corrélation entre A et B (∈ [−1, +1])"
+        }
+      ],
+      "example": {
+        "given": "wA = 60 % (σA = 15 %), wB = 40 % (σB = 10 %), ρ = 0,25.",
+        "calcLatex": "\\sigma_p = \\sqrt{0{,}0081 + 0{,}0016 + 0{,}0018} = \\sqrt{0{,}0115} = 10{,}72\\%",
+        "result": "σp = 10,72 % (gain de diversification vs 13,0 %)."
+      },
+      "qcmIds": [
+        "cfa-t10-q1",
+        "cfa-t10-q9"
+      ]
+    },
+    {
+      "id": "cfa-fm-capm",
+      "name": "Modèle d'Évaluation des Actifs Financiers (CAPM & Bêta)",
+      "tag": "CAPM · Clé",
+      "summary": "Détermine le rendement exigé d'équilibre d'un titre à partir de son seul risque systématique β.",
+      "latex": "E(R_i) = R_f + \\beta_i \\left[E(R_m) - R_f\\right] \\qquad;\\qquad \\beta_i = \\frac{\\text{Cov}(R_i, R_m)}{\\sigma_m^2} = \\rho_{i,m}\\frac{\\sigma_i}{\\sigma_m}",
+      "vars": [
+        {
+          "sym": "R_f",
+          "desc": "Taux sans risque"
+        },
+        {
+          "sym": "\\beta_i",
+          "desc": "Sensibilité systématique au marché"
+        },
+        {
+          "sym": "E(R_m) - R_f",
+          "desc": "Prime de risque du marché actions (ERP)"
+        }
+      ],
+      "example": {
+        "given": "Rf = 3 %, ERP = 5 %, β = 1,2.",
+        "calcLatex": "E(R_i) = 3\\% + 1{,}2(5\\%) = 9{,}0\\%",
+        "result": "Rendement exigé CAPM = 9,0 %."
+      },
+      "qcmIds": [
+        "cfa-t10-q2",
+        "cfa-t10-q4"
+      ]
+    },
+    {
+      "id": "cfa-fm-sharpe",
+      "name": "Ratio de Sharpe",
+      "tag": "Performance",
+      "summary": "Rendement excédentaire par unité de risque TOTAL (σ) : adapté à l'évaluation d'un portefeuille autonome.",
+      "latex": "\\text{Sharpe} = \\frac{R_p - R_f}{\\sigma_p}",
+      "vars": [
+        {
+          "sym": "R_p - R_f",
+          "desc": "Rendement excédentaire au-dessus du taux sans risque"
+        },
+        {
+          "sym": "\\sigma_p",
+          "desc": "Écart-type total (volatilité) du portefeuille"
+        }
+      ],
+      "example": {
+        "given": "Rp = 11 %, Rf = 3 %, σp = 16 %.",
+        "calcLatex": "\\text{Sharpe} = \\frac{11\\% - 3\\%}{16\\%} = 0{,}50",
+        "result": "Ratio de Sharpe = 0,50."
+      },
+      "qcmIds": [
+        "cfa-t10-q3"
+      ]
+    },
+    {
+      "id": "cfa-fm-treynor",
+      "name": "Ratio de Treynor & Alpha de Jensen",
+      "tag": "Performance · SML",
+      "summary": "Mesurent la performance par rapport au risque systématique (β) pour une poche intégrée à un portefeuille diversifié.",
+      "latex": "\\text{Treynor} = \\frac{R_p - R_f}{\\beta_p} \\qquad;\\qquad \\alpha_p = R_p - \\left[R_f + \\beta_p(R_m - R_f)\\right]",
+      "vars": [
+        {
+          "sym": "\\beta_p",
+          "desc": "Bêta systématique du portefeuille"
+        },
+        {
+          "sym": "\\alpha_p",
+          "desc": "Surperformance au-dessus de la SML (alpha de Jensen)"
+        }
+      ],
+      "example": {
+        "given": "Rp = 11 %, Rf = 3 %, βp = 1,2, ERP = 5 % (CAPM = 9 %).",
+        "calcLatex": "\\text{Treynor} = \\frac{8\\%}{1{,}2} = 6{,}67\\% \\quad;\\quad \\alpha_p = 11\\% - 9\\% = +2{,}0\\%",
+        "result": "Treynor = 6,67 % · Alpha de Jensen = +2,0 %."
+      },
+      "qcmIds": [
+        "cfa-t10-q8"
+      ]
+    }
+  ]
+}
