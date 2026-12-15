@@ -1,0 +1,2963 @@
+{
+  "id": "m03",
+  "index": 2,
+  "number": 3,
+  "name": "Sécurité financière",
+  "weights": {
+    "catA": 3,
+    "catC": 0
+  },
+  "sumatra": "Démarchage",
+  "maps": [
+    {
+      "t": "Blanchiment et acteurs LCB-FT",
+      "r": [
+        "Blanchiment et acteurs LCB-FT",
+        [
+          [
+            "Le délit de blanchiment",
+            [
+              [
+                "Justifier mensongèrement l'origine de biens issus d'un crime ou d'un délit",
+                []
+              ],
+              [
+                "Aider au placement, à la dissimulation ou à la conversion de ces fonds",
+                []
+              ],
+              [
+                "Convertir ou transférer des biens pour masquer leur origine",
+                []
+              ],
+              [
+                "C'est un délit, pas une contravention",
+                []
+              ],
+              [
+                "Peines",
+                [
+                  [
+                    "Simple : 5 ans et 375 000 €",
+                    []
+                  ],
+                  [
+                    "Aggravé (bande organisée, concours d'un professionnel) : 10 ans et 750 000 €",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "TRACFIN",
+            [
+              [
+                "Cellule française de renseignement financier",
+                []
+              ],
+              [
+                "Lutte contre les circuits clandestins, le blanchiment et le financement du terrorisme",
+                []
+              ],
+              [
+                "Reçoit, analyse et enquête sur les déclarations de soupçon",
+                []
+              ],
+              [
+                "Seul destinataire des déclarations liées au terrorisme",
+                []
+              ],
+              [
+                "Enquête aussi sur les faux ordres de virement",
+                []
+              ],
+              [
+                "Saisit le procureur de la République si nécessaire",
+                []
+              ]
+            ]
+          ],
+          [
+            "Superviseurs",
+            [
+              [
+                "ACPR pour les banques (sanctions)",
+                []
+              ],
+              [
+                "AMF pour les SGP",
+                []
+              ],
+              [
+                "AMF pour l'enregistrement des PSAN, après vérification de leur dispositif LCB-FT et gel des avoirs",
+                []
+              ]
+            ]
+          ],
+          [
+            "GAFI",
+            [
+              [
+                "Organisme intergouvernemental, nombre limité de pays",
+                []
+              ],
+              [
+                "Fixe les normes internationales LCB-FT",
+                []
+              ],
+              [
+                "La coopération internationale est au cœur de sa mission",
+                []
+              ]
+            ]
+          ],
+          [
+            "ALBC / AMLA (UE)",
+            [
+              [
+                "Harmonise le contrôle interne et la vigilance",
+                []
+              ],
+              [
+                "Supervise directement certaines entités à risque, PSAN compris",
+                []
+              ],
+              [
+                "Coopère avec les autorités nationales pour éviter les doublons",
+                []
+              ]
+            ]
+          ],
+          [
+            "Directives européennes",
+            [
+              [
+                "5e directive : bénéficiaire effectif et crypto-actifs",
+                []
+              ],
+              [
+                "SGP : approche par les risques",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Vigilance et déclarations",
+      "r": [
+        "Vigilance et déclarations",
+        [
+          [
+            "Connaissance client (KYC)",
+            [
+              [
+                "À l'entrée en relation et tout au long de la relation",
+                []
+              ],
+              [
+                "Identifier le client, ses mandataires et le bénéficiaire effectif",
+                []
+              ],
+              [
+                "Justificatifs fournis par le client et vérifiés",
+                []
+              ],
+              [
+                "Pièces exigées",
+                [
+                  [
+                    "En face à face : original d'une pièce d'identité officielle avec photo",
+                    []
+                  ],
+                  [
+                    "À distance : copie de la pièce + signature électronique certifiée",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Bénéficiaire effectif",
+                [
+                  [
+                    "Toujours une ou plusieurs personnes physiques",
+                    []
+                  ],
+                  [
+                    "Contrôle le client en dernier lieu",
+                    []
+                  ],
+                  [
+                    "Personne morale : remonter jusqu'aux personnes physiques",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Client impossible à identifier",
+            [
+              [
+                "Aucune opération",
+                []
+              ],
+              [
+                "Aucune relation d'affaires",
+                []
+              ]
+            ]
+          ],
+          [
+            "Niveaux de vigilance",
+            [
+              [
+                "Simplifiée, seulement pour les produits à faible risque",
+                []
+              ],
+              [
+                "Renforcée, pour les PPE",
+                [
+                  [
+                    "Peut s'étendre au bénéficiaire effectif",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Déclaration de soupçon",
+            [
+              [
+                "Origine criminelle possible ou lien avec le terrorisme",
+                []
+              ],
+              [
+                "Fraude fiscale, en précisant les raisons",
+                []
+              ],
+              [
+                "Opération déjà exécutée, informer TRACFIN sans délai",
+                []
+              ],
+              [
+                "Confidentielle",
+                []
+              ],
+              [
+                "Bonne foi, pas de poursuite pour violation du secret professionnel",
+                []
+              ]
+            ]
+          ],
+          [
+            "Seuil espèces",
+            [
+              [
+                "Déclaration à partir de 10 000 € sur un mois calendaire",
+                []
+              ]
+            ]
+          ],
+          [
+            "Conservation",
+            [
+              [
+                "5 ans après la fin de la relation",
+                []
+              ],
+              [
+                "Documents d'identité et opérations",
+                []
+              ]
+            ]
+          ],
+          [
+            "Externalisation",
+            [
+              [
+                "La SGP reste responsable",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Corruption, gel, fiscalité, crypto",
+      "r": [
+        "Corruption, gel, fiscalité, crypto",
+        [
+          [
+            "Sapin 2 (corruption)",
+            [
+              [
+                "Plus de 500 salariés et plus de 100 M€ de chiffre d'affaires",
+                []
+              ],
+              [
+                "Cartographie des risques et prévention",
+                []
+              ]
+            ]
+          ],
+          [
+            "Gel des avoirs",
+            [
+              [
+                "Décidé par le ministre des Finances",
+                []
+              ],
+              [
+                "Toutes les ressources économiques",
+                []
+              ],
+              [
+                "Bloquer les avoirs et toutes les opérations",
+                []
+              ],
+              [
+                "Concerne tous les prestataires",
+                [
+                  [
+                    "Y compris tous les courtiers en assurance",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Fiscalité internationale",
+            [
+              [
+                "FATCA",
+                [
+                  [
+                    "Loi américaine contre l'évasion fiscale",
+                    []
+                  ],
+                  [
+                    "Identifie les contribuables américains",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "EAI / CRS (OCDE)",
+                [
+                  [
+                    "Échange automatique des données de comptes financiers",
+                    []
+                  ],
+                  [
+                    "Transmises au pays de résidence fiscale",
+                    []
+                  ],
+                  [
+                    "Liste des États évolutive",
+                    []
+                  ],
+                  [
+                    "Parts d'OPC déclarables sous conditions",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Crypto-actifs",
+            [
+              [
+                "Attractifs pour la fraude (pseudonymat)",
+                []
+              ],
+              [
+                "PSAN : toutes les obligations LCB-FT et de gel",
+                []
+              ],
+              [
+                "Identification même pour une opération occasionnelle",
+                []
+              ],
+              [
+                "Monnaie électronique anonyme jamais acceptée",
+                []
+              ],
+              [
+                "Travel rule",
+                [
+                  [
+                    "Collecter, vérifier et transmettre les informations de chaque transfert",
+                    []
+                  ],
+                  [
+                    "Vérifier l'origine et la destination",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "MiCA et TFR : vigilance renforcée des PSCA",
+                []
+              ],
+              [
+                "Soupçon de terrorisme : gel immédiat",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "2-0-0-0",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Le délit de blanchiment",
+      "question": "Quels sont les points essentiels à retenir sur « Le délit de blanchiment » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "5 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Justifier mensongèrement l'origine [ … ]",
+        "Aider au placement, [ … ]",
+        "Convertir ou transférer [ … ]",
+        "C'est un [ … ]",
+        "P…"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "Justifier mensongèrement l'origine de biens issus d'un crime ou d'un délit",
+          "depth": 0
+        },
+        {
+          "text": "Aider au placement, à la dissimulation ou à la conversion de ces fonds",
+          "depth": 0
+        },
+        {
+          "text": "Convertir ou transférer des biens pour masquer leur origine",
+          "depth": 0
+        },
+        {
+          "text": "C'est un délit, pas une contravention",
+          "depth": 0
+        },
+        {
+          "text": "Peines",
+          "depth": 0
+        },
+        {
+          "text": "Simple : 5 ans et 375 000 €",
+          "depth": 1
+        },
+        {
+          "text": "Aggravé (bande organisée, concours d'un professionnel) : 10 ans et 750 000 €",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-0-4",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Peines",
+      "question": "Quelles sont les peines et sanctions encourues pour « Le délit de blanchiment » ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Simple : [ ___ ] et [ ___ ]",
+        "Aggravé (bande organisée, concours d'un professionnel) : [ ___ ] et [ ___ ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT › Le délit de blanchiment",
+      "bullets": [
+        {
+          "text": "Simple : 5 ans et 375 000 €",
+          "depth": 0
+        },
+        {
+          "text": "Aggravé (bande organisée, concours d'un professionnel) : 10 ans et 750 000 €",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-0-0-0-4-0",
+      "kind": "precise",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-0-4-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Simple",
+      "question": "Dans « Peines », que faut-il retenir sur : « Simple » ?",
+      "expectation": "1 règle précise à restituer · délai / durée exacte",
+      "clues": [
+        "Simple : [ ___ ] et [ ___ ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT › Le délit de blanchiment › Peines",
+      "bullets": [
+        {
+          "text": "5 ans et 375 000 €",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-1",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "TRACFIN",
+      "question": "Quels sont les points essentiels à retenir sur « TRACFIN » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "6 points clés à retrouver",
+      "clues": [
+        "Cellule française [ … ]",
+        "Lutte contre les [ … ]",
+        "Reçoit, analyse et [ … ]",
+        "Seul destinataire [ … ]",
+        "Enquête aussi [ … ]",
+        "Saisit le [ … ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "Cellule française de renseignement financier",
+          "depth": 0
+        },
+        {
+          "text": "Lutte contre les circuits clandestins, le blanchiment et le financement du terrorisme",
+          "depth": 0
+        },
+        {
+          "text": "Reçoit, analyse et enquête sur les déclarations de soupçon",
+          "depth": 0
+        },
+        {
+          "text": "Seul destinataire des déclarations liées au terrorisme",
+          "depth": 0
+        },
+        {
+          "text": "Enquête aussi sur les faux ordres de virement",
+          "depth": 0
+        },
+        {
+          "text": "Saisit le procureur de la République si nécessaire",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-2",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Superviseurs",
+      "question": "Quels sont les points essentiels à retenir sur « Superviseurs » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "ACPR pour [ … ]",
+        "AMF pour [ … ]",
+        "AMF pour l'enregistrement [ … ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "ACPR pour les banques (sanctions)",
+          "depth": 0
+        },
+        {
+          "text": "AMF pour les SGP",
+          "depth": 0
+        },
+        {
+          "text": "AMF pour l'enregistrement des PSAN, après vérification de leur dispositif LCB-FT et gel des avoirs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-3",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "GAFI",
+      "question": "Quels sont les points essentiels à retenir sur « GAFI » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Organisme intergouvernemental, [ … ]",
+        "Fixe les [ … ]",
+        "La coopération internationale [ … ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "Organisme intergouvernemental, nombre limité de pays",
+          "depth": 0
+        },
+        {
+          "text": "Fixe les normes internationales LCB-FT",
+          "depth": 0
+        },
+        {
+          "text": "La coopération internationale est au cœur de sa mission",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-4",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "ALBC / AMLA (UE)",
+      "question": "Quels sont les points essentiels à retenir sur « ALBC / AMLA (UE) » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Harmonise le [ … ]",
+        "Supervise directement [ … ]",
+        "Coopère avec les [ … ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "Harmonise le contrôle interne et la vigilance",
+          "depth": 0
+        },
+        {
+          "text": "Supervise directement certaines entités à risque, PSAN compris",
+          "depth": 0
+        },
+        {
+          "text": "Coopère avec les autorités nationales pour éviter les doublons",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-0-0-5",
+      "kind": "synth",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Directives européennes",
+      "question": "Quels sont les points essentiels à retenir sur « Directives européennes » (Blanchiment et acteurs LCB-FT) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "5e directive : bénéficiaire [ … (4 mots) ]",
+        "SGP : approche [ … (4 mots) ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT",
+      "bullets": [
+        {
+          "text": "5e directive : bénéficiaire effectif et crypto-actifs",
+          "depth": 0
+        },
+        {
+          "text": "SGP : approche par les risques",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-0-0-5-0",
+      "kind": "precise",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-5-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "5e directive",
+      "question": "Dans « Directives européennes », que faut-il retenir sur : « 5e directive » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "5e directive : bénéficiaire [ … (4 mots) ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT › Directives européennes",
+      "bullets": [
+        {
+          "text": "bénéficiaire effectif et crypto-actifs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-0-0-5-1",
+      "kind": "precise",
+      "m": 2,
+      "i": 0,
+      "modName": "Sécurité financière",
+      "mapTitle": "Blanchiment et acteurs LCB-FT",
+      "nodeId": "0-5-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "SGP",
+      "question": "Dans « Directives européennes », que faut-il retenir sur : « SGP » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "SGP : approche [ … (4 mots) ]"
+      ],
+      "context": "Blanchiment et acteurs LCB-FT › Directives européennes",
+      "bullets": [
+        {
+          "text": "approche par les risques",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-0",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Connaissance client (KYC)",
+      "question": "Quels sont les points essentiels à retenir sur « Connaissance client (KYC) » (Vigilance et déclarations) ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "À l'entrée en [ … ]",
+        "Identifier le client, [ … ]",
+        "Justificatifs fournis [ … ]",
+        "P… e…",
+        "B… e…"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "À l'entrée en relation et tout au long de la relation",
+          "depth": 0
+        },
+        {
+          "text": "Identifier le client, ses mandataires et le bénéficiaire effectif",
+          "depth": 0
+        },
+        {
+          "text": "Justificatifs fournis par le client et vérifiés",
+          "depth": 0
+        },
+        {
+          "text": "Pièces exigées",
+          "depth": 0
+        },
+        {
+          "text": "En face à face : original d'une pièce d'identité officielle avec photo",
+          "depth": 1
+        },
+        {
+          "text": "À distance : copie de la pièce + signature électronique certifiée",
+          "depth": 1
+        },
+        {
+          "text": "Bénéficiaire effectif",
+          "depth": 0
+        },
+        {
+          "text": "Toujours une ou plusieurs personnes physiques",
+          "depth": 1
+        },
+        {
+          "text": "Contrôle le client en dernier lieu",
+          "depth": 1
+        },
+        {
+          "text": "Personne morale : remonter jusqu'aux personnes physiques",
+          "depth": 1
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-0-3",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Pièces exigées",
+      "question": "Dans « Connaissance client (KYC) », que faut-il retenir sur « Pièces exigées » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "En face à face : original [ … (7 mots) ]",
+        "À distance : copie [ … (8 mots) ]"
+      ],
+      "context": "Vigilance et déclarations › Connaissance client (KYC)",
+      "bullets": [
+        {
+          "text": "En face à face : original d'une pièce d'identité officielle avec photo",
+          "depth": 0
+        },
+        {
+          "text": "À distance : copie de la pièce + signature électronique certifiée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-1-0-0-3-0",
+      "kind": "precise",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0-3-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "En face à face",
+      "question": "Dans « Pièces exigées », que faut-il retenir sur : « En face à face » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "En face à face : original [ … (7 mots) ]"
+      ],
+      "context": "Vigilance et déclarations › Connaissance client (KYC) › Pièces exigées",
+      "bullets": [
+        {
+          "text": "original d'une pièce d'identité officielle avec photo",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-1-0-0-3-1",
+      "kind": "precise",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0-3-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "À distance",
+      "question": "Dans « Pièces exigées », que faut-il retenir sur : « À distance » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "À distance : copie [ … (8 mots) ]"
+      ],
+      "context": "Vigilance et déclarations › Connaissance client (KYC) › Pièces exigées",
+      "bullets": [
+        {
+          "text": "copie de la pièce + signature électronique certifiée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-0-4",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Bénéficiaire effectif",
+      "question": "Dans « Connaissance client (KYC) », que faut-il retenir sur « Bénéficiaire effectif » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Toujours une [ … ]",
+        "Contrôle le [ … ]",
+        "Personne morale : remonter [ … (4 mots) ]"
+      ],
+      "context": "Vigilance et déclarations › Connaissance client (KYC)",
+      "bullets": [
+        {
+          "text": "Toujours une ou plusieurs personnes physiques",
+          "depth": 0
+        },
+        {
+          "text": "Contrôle le client en dernier lieu",
+          "depth": 0
+        },
+        {
+          "text": "Personne morale : remonter jusqu'aux personnes physiques",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-1-0-0-4-2",
+      "kind": "precise",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-0-4-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Personne morale",
+      "question": "Dans « Bénéficiaire effectif », que faut-il retenir sur : « Personne morale » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Personne morale : remonter [ … (4 mots) ]"
+      ],
+      "context": "Vigilance et déclarations › Connaissance client (KYC) › Bénéficiaire effectif",
+      "bullets": [
+        {
+          "text": "remonter jusqu'aux personnes physiques",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-1",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Client impossible à identifier",
+      "question": "Qu'impose la réglementation AMF dans le cas : « Client impossible à identifier » (Vigilance et déclarations) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "A… o…",
+        "A… r… d…"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "Aucune opération",
+          "depth": 0
+        },
+        {
+          "text": "Aucune relation d'affaires",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-2",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Niveaux de vigilance",
+      "question": "Quels sont les points essentiels à retenir sur « Niveaux de vigilance » (Vigilance et déclarations) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Simplifiée, seulement [ … ]",
+        "Renforcée, pour [ … ]"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "Simplifiée, seulement pour les produits à faible risque",
+          "depth": 0
+        },
+        {
+          "text": "Renforcée, pour les PPE",
+          "depth": 0
+        },
+        {
+          "text": "Peut s'étendre au bénéficiaire effectif",
+          "depth": 1
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-2-1",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-2-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Renforcée, pour les PPE",
+      "question": "Dans « Niveaux de vigilance », que faut-il retenir sur « Renforcée, pour les PPE » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Peut s'étendre [ … ]"
+      ],
+      "context": "Vigilance et déclarations › Niveaux de vigilance",
+      "bullets": [
+        {
+          "text": "Peut s'étendre au bénéficiaire effectif",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-3",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Déclaration de soupçon",
+      "question": "Quels sont les points essentiels à retenir sur « Déclaration de soupçon » (Vigilance et déclarations) ?",
+      "expectation": "5 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Origine criminelle [ … ]",
+        "Fraude fiscale, [ … ]",
+        "Opération déjà [ … ]",
+        "C…",
+        "Bonne foi, pas [ … ]"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "Origine criminelle possible ou lien avec le terrorisme",
+          "depth": 0
+        },
+        {
+          "text": "Fraude fiscale, en précisant les raisons",
+          "depth": 0
+        },
+        {
+          "text": "Opération déjà exécutée, informer TRACFIN sans délai",
+          "depth": 0
+        },
+        {
+          "text": "Confidentielle",
+          "depth": 0
+        },
+        {
+          "text": "Bonne foi, pas de poursuite pour violation du secret professionnel",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-4",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Seuil espèces",
+      "question": "Quel(s) seuil(s) précis faut-il retenir pour « Seuil espèces » (Vigilance et déclarations) ?",
+      "expectation": "1 point clé à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Déclaration à partir de [ ___ ] sur un mois calendaire"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "Déclaration à partir de 10 000 € sur un mois calendaire",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-5",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Conservation",
+      "question": "Quelle est la durée et l'étendue de conservation exigées (Vigilance et déclarations) ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "[ ___ ] après la fin de la relation",
+        "Documents d'identité [ … ]"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "5 ans après la fin de la relation",
+          "depth": 0
+        },
+        {
+          "text": "Documents d'identité et opérations",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "2-1-0-6",
+      "kind": "synth",
+      "m": 2,
+      "i": 1,
+      "modName": "Sécurité financière",
+      "mapTitle": "Vigilance et déclarations",
+      "nodeId": "0-6",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Externalisation",
+      "question": "Quelle règle s'applique en cas d'externalisation (Vigilance et déclarations) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "La SGP [ … ]"
+      ],
+      "context": "Vigilance et déclarations",
+      "bullets": [
+        {
+          "text": "La SGP reste responsable",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-0",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Sapin 2 (corruption)",
+      "question": "Quels sont les points essentiels à retenir sur « Sapin 2 (corruption) » (Corruption, gel, fiscalité, crypto) ?",
+      "expectation": "2 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Plus de 500 salariés et plus de [ ___ ] de chiffre d'affaires",
+        "Cartographie des [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto",
+      "bullets": [
+        {
+          "text": "Plus de 500 salariés et plus de 100 M€ de chiffre d'affaires",
+          "depth": 0
+        },
+        {
+          "text": "Cartographie des risques et prévention",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-1",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Gel des avoirs",
+      "question": "Quels sont les points essentiels à retenir sur « Gel des avoirs » (Corruption, gel, fiscalité, crypto) ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Décidé par [ … ]",
+        "Toutes les [ … ]",
+        "Bloquer les [ … ]",
+        "Concerne tous [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto",
+      "bullets": [
+        {
+          "text": "Décidé par le ministre des Finances",
+          "depth": 0
+        },
+        {
+          "text": "Toutes les ressources économiques",
+          "depth": 0
+        },
+        {
+          "text": "Bloquer les avoirs et toutes les opérations",
+          "depth": 0
+        },
+        {
+          "text": "Concerne tous les prestataires",
+          "depth": 0
+        },
+        {
+          "text": "Y compris tous les courtiers en assurance",
+          "depth": 1
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-1-3",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-1-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Concerne tous les prestataires",
+      "question": "Dans « Gel des avoirs », que faut-il retenir sur « Concerne tous les prestataires » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Y compris [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Gel des avoirs",
+      "bullets": [
+        {
+          "text": "Y compris tous les courtiers en assurance",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-2-0",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-2-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "FATCA",
+      "question": "Dans « Fiscalité internationale », que faut-il retenir sur « FATCA » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Loi américaine [ … ]",
+        "Identifie les [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Fiscalité internationale",
+      "bullets": [
+        {
+          "text": "Loi américaine contre l'évasion fiscale",
+          "depth": 0
+        },
+        {
+          "text": "Identifie les contribuables américains",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-2-1",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-2-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "EAI / CRS (OCDE)",
+      "question": "Dans « Fiscalité internationale », que faut-il retenir sur « EAI / CRS (OCDE) » ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "Échange automatique [ … ]",
+        "Transmises au [ … ]",
+        "Liste des [ … ]",
+        "Parts d'OPC [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Fiscalité internationale",
+      "bullets": [
+        {
+          "text": "Échange automatique des données de comptes financiers",
+          "depth": 0
+        },
+        {
+          "text": "Transmises au pays de résidence fiscale",
+          "depth": 0
+        },
+        {
+          "text": "Liste des États évolutive",
+          "depth": 0
+        },
+        {
+          "text": "Parts d'OPC déclarables sous conditions",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-3",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Crypto-actifs",
+      "question": "Quels sont les points essentiels à retenir sur « Crypto-actifs » (Corruption, gel, fiscalité, crypto) ?",
+      "expectation": "7 points clés à retrouver",
+      "clues": [
+        "Attractifs pour [ … ]",
+        "PSAN : toutes [ … (7 mots) ]",
+        "Identification même [ … ]",
+        "Monnaie électronique [ … ]",
+        "T… r…",
+        "MiCA et TFR : vigilance [ … (4 mots) ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto",
+      "bullets": [
+        {
+          "text": "Attractifs pour la fraude (pseudonymat)",
+          "depth": 0
+        },
+        {
+          "text": "PSAN : toutes les obligations LCB-FT et de gel",
+          "depth": 0
+        },
+        {
+          "text": "Identification même pour une opération occasionnelle",
+          "depth": 0
+        },
+        {
+          "text": "Monnaie électronique anonyme jamais acceptée",
+          "depth": 0
+        },
+        {
+          "text": "Travel rule",
+          "depth": 0
+        },
+        {
+          "text": "Collecter, vérifier et transmettre les informations de chaque transfert",
+          "depth": 1
+        },
+        {
+          "text": "Vérifier l'origine et la destination",
+          "depth": 1
+        },
+        {
+          "text": "MiCA et TFR : vigilance renforcée des PSCA",
+          "depth": 0
+        },
+        {
+          "text": "Soupçon de terrorisme : gel immédiat",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-2-0-3-1",
+      "kind": "precise",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-3-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "PSAN",
+      "question": "Dans « Crypto-actifs », que faut-il retenir sur : « PSAN » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "PSAN : toutes [ … (7 mots) ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Crypto-actifs",
+      "bullets": [
+        {
+          "text": "toutes les obligations LCB-FT et de gel",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "2-2-0-3-4",
+      "kind": "synth",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-3-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Travel rule",
+      "question": "Dans « Crypto-actifs », que faut-il retenir sur « Travel rule » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Collecter, vérifier et [ … ]",
+        "Vérifier l'origine [ … ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Crypto-actifs",
+      "bullets": [
+        {
+          "text": "Collecter, vérifier et transmettre les informations de chaque transfert",
+          "depth": 0
+        },
+        {
+          "text": "Vérifier l'origine et la destination",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-2-0-3-5",
+      "kind": "precise",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-3-5",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "MiCA et TFR",
+      "question": "Dans « Crypto-actifs », que faut-il retenir sur : « MiCA et TFR » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "MiCA et TFR : vigilance [ … (4 mots) ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Crypto-actifs",
+      "bullets": [
+        {
+          "text": "vigilance renforcée des PSCA",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-2-2-0-3-6",
+      "kind": "precise",
+      "m": 2,
+      "i": 2,
+      "modName": "Sécurité financière",
+      "mapTitle": "Corruption, gel, fiscalité, crypto",
+      "nodeId": "0-3-6",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Soupçon de terrorisme",
+      "question": "Dans « Crypto-actifs », que faut-il retenir sur : « Soupçon de terrorisme » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Soupçon de terrorisme : [ … (2 mots) ]"
+      ],
+      "context": "Corruption, gel, fiscalité, crypto › Crypto-actifs",
+      "bullets": [
+        {
+          "text": "gel immédiat",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m03-q1",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Quelles sont les peines pénales encourues pour un délit de blanchiment simple, puis pour un blanchiment aggravé (bande organisée ou concours d'un professionnel) ?",
+      "o": [
+        "Simple : 1 an et 15 000 € ; Aggravé : 3 ans et 75 000 €",
+        "Simple : 5 ans et 375 000 € ; Aggravé : 10 ans et 750 000 €",
+        "Simple : 3 ans et 100 000 € ; Aggravé : 7 ans et 500 000 €",
+        "Le blanchiment est une contravention passible uniquement d'une amende administrative"
+      ],
+      "a": 1,
+      "e": "Le blanchiment est un délit (et non une contravention) puni de 5 ans d'emprisonnement et 375 000 € d'amende en forme simple, portés à 10 ans et 750 000 € en forme aggravée."
+    },
+    {
+      "id": "amf-m03-q2",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le rôle de TRACFIN dans le dispositif français de lutte contre le blanchiment et le financement du terrorisme (LCB-FT) ?",
+      "o": [
+        "Il sanctionne directement les banques en défaut de contrôle interne",
+        "Il est la cellule française de renseignement financier qui reçoit, analyse et enquête sur les déclarations de soupçon et saisit le procureur si nécessaire",
+        "Il agrée les sociétés de gestion de portefeuille",
+        "Il publie les normes internationales LCB-FT à la place du GAFI"
+      ],
+      "a": 1,
+      "e": "TRACFIN est la cellule française de renseignement financier : il reçoit, analyse et enquête sur les déclarations de soupçon (seul destinataire pour le terrorisme), enquête aussi sur les faux ordres de virement et saisit le procureur de la République si nécessaire."
+    },
+    {
+      "id": "amf-m03-q3",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle autorité européenne (ALBC / AMLA) a été créée pour renforcer la lutte contre le blanchiment au sein de l'UE ?",
+      "o": [
+        "Une autorité qui harmonise le contrôle interne et supervise directement certaines entités à risque, PSAN compris",
+        "Un tribunal pénal européen dédié aux délits d'initié",
+        "Un organisme réservé exclusivement aux banques centrales",
+        "Une filiale du GAFI chargée de la fiscalité américaine"
+      ],
+      "a": 0,
+      "e": "L'ALBC / AMLA harmonise le contrôle interne et la vigilance dans l'UE, supervise directement certaines entités à risque (PSAN compris) et coopère avec les autorités nationales pour éviter les doublons."
+    },
+    {
+      "id": "amf-m03-q4",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le délit, consistant pour l'auteur d'un crime ou d'un délit, à justifier de manière mensongère l'origine de biens ou de revenus, afin d'en tirer un profit ?",
+      "o": [
+        "Il s'agit du délit de financement du terrorisme",
+        "Il s'agit du délit d'abus de confiance",
+        "Il s'agit du délit de blanchiment d'argent"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q5",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le délit de blanchiment est considéré comme aggravé :",
+      "o": [
+        "Lorsque le montant des sommes blanchies dépasse un certain seuil",
+        "Lorsqu'il est commis à un niveau international",
+        "Lorsqu'il est commis en bande organisée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q6",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les affirmations suivantes, laquelle est vraie ?",
+      "o": [
+        "Le blanchiment des capitaux est une infraction administrative",
+        "Le blanchiment des capitaux est susceptible d'une contravention",
+        "Le blanchiment des capitaux est un délit"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q7",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la mission principale de TRACFIN ?",
+      "o": [
+        "Mettre en œuvre les sanctions décidées par l'AMF et concernant la lutte anti blanchiment",
+        "Lutter contre les circuits financiers clandestins, le blanchiment de capitaux et le financement du terrorisme",
+        "Vérifier les procédures de maîtrise des risques sur les produits dérivés"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q8",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque les investigations menées par TRACFIN mettent en évidence des faits susceptibles de relever du blanchiment du produit d'une infraction punie d'une peine privative de liberté supérieure à un an ou du financement du terrorisme, TRACFIN :",
+      "o": [
+        "Saisit la police judiciaire",
+        "Saisit le procureur de la République",
+        "Engage une procédure de sanction en interne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q9",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le rôle principal du Groupe d'Action Financière (GAFI) ?",
+      "o": [
+        "Superviser le respect des accords commerciaux internationaux et trancher les différends entre les États membres du G20",
+        "Définir et promouvoir les normes internationales en matière de lutte contre le blanchiment de capitaux et le financement du terrorisme (LCB-FT)",
+        "Établir les quotas et les règles de prêt international entre les banques centrales des pays membres de l'Union européenne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q10",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La cellule française de lutte contre le blanchiment de capitaux s'appelle :",
+      "o": [
+        "GAFI",
+        "FIU",
+        "TRACFIN"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q11",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qui exerce le pouvoir de sanction en cas de manquements aux obligations de déclaration à TRACFIN pour les banques ?",
+      "o": [
+        "L'IOSCO (ou OICV)",
+        "L'ACPR",
+        "L'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q12",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Comment qualifie-t-on l'acte d'apporter son concours à une opération de placement du produit (direct ou indirect) d'un crime ou d'un délit ?",
+      "o": [
+        "Blanchiment de capitaux",
+        "Manipulation de cours",
+        "Délit d'initié"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q13",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Concernant l'identification du client par les entreprises d'investissement dans le cadre de la lutte anti-blanchiment :",
+      "o": [
+        "Celle-ci se fonde uniquement sur les déclarations verbales du client",
+        "Celle-ci doit se faire au regard de justificatifs fournis par le client et vérifiés par le prestataire",
+        "Celle-ci ne concerne que les clients occasionnels du prestataire"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q14",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Quelle peine maximale encourt un collaborateur d'un organisme financier qui apporte son concours à une opération de blanchiment ?",
+      "o": [
+        "Vingt ans d'emprisonnement et 300 000 euros d'amende",
+        "Dix ans d'emprisonnement et 750 000 euros d'amende",
+        "Trois ans d'emprisonnement et 500 000 euros d'amende"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q15",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle activité, parmi les suivantes, est considérée comme du blanchiment de capitaux ?",
+      "o": [
+        "Le financement du terrorisme",
+        "L'optimisation fiscale",
+        "La conversion ou le transfert de biens en vue de déguiser leur origine illicite"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q16",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Constitue le délit de blanchiment de capitaux le fait d'apporter son concours à une opération de placement, de dissimulation ou de conversion du produit direct ou indirect :",
+      "o": [
+        "D'un crime ou d'un délit",
+        "D'une infraction quelle qu'elle soit",
+        "D'un crime exclusivement"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q17",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'il n'existe pas de soupçon de blanchiment ou de financement du terrorisme, des mesures de vigilance simplifiées peuvent être mises en oeuvre :",
+      "o": [
+        "En aucun cas",
+        "Uniquement pour les produits qui présentent un faible risque de blanchiment ou de financement du terrorisme",
+        "Dans tous les cas"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q18",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le rôle du Groupe d'Action Financière - GAFI ?",
+      "o": [
+        "Concevoir les normes et assurer l'impulsion de la stratégie en matière de lutte contre le blanchiment des capitaux",
+        "Concevoir et diffuser les méthodologies de la normalisation comptable internationale",
+        "Superviser les agences de notation financière"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q19",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La 5e Directive LCB-FT impose aux établissements financiers :",
+      "o": [
+        "La mise en place pour une société d'un système de signature électronique",
+        "La mise en place, pour une société, d'un système d'identification du directeur exécutif",
+        "La mise en place, pour une société, d'un système d'identification du bénéficiaire effectif en dernier ressort"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q20",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Que prévoit la 5e Directive LCB-FT ?",
+      "o": [
+        "L'assujettissement à la LCB-FT de certains services liés aux cryptos-actifs",
+        "Des mesures d'exonération pour les établissements qui n'interviennent pas sur les crypto-actifs",
+        "De différer à la 6e Directive l'assujettissement à la LCB-FT des services liés aux cryptos-actifs"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q21",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est l'autorité compétente en matière de contrôle du dispositif de lutte contre le blanchiment mis en place par les sociétés de gestion de portefeuille ?",
+      "o": [
+        "Tracfin",
+        "L'Autorité des Marchés Financiers",
+        "La Banque de France"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q22",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Quelles sont les peines encourues pour un délit de blanchiment ?",
+      "o": [
+        "Le délit de blanchiment est puni d'un an d'emprisonnement et de 150 000 euros d'amende",
+        "Le délit de blanchiment est puni de huit ans d'emprisonnement et de 500 000 euros d'amende",
+        "Le délit de blanchiment est puni de cinq ans d'emprisonnement et de 375 000 euros d'amende"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q23",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La notion de \"blanchiment de capitaux\" recouvre notamment :",
+      "o": [
+        "La conversion ou le transfert de biens provenant d'une activité criminelle ou d'une participation à une telle activité",
+        "Le fait de rapatrier des fonds d'un pays étranger",
+        "Le fait de donner une apparence illicite aux fonds issus d'une activité licite"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q24",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel type d'organisation est le GAFI (Groupe d'action financière) ?",
+      "o": [
+        "Un organisme dépendant de l'OCDE",
+        "Un organisme dépendant des Nations Unies",
+        "Un organisme intergouvernemental regroupant un nombre limité de pays"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q25",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque la procédure d'identification prévue par la lutte contre le blanchiment d'argent et le financement du terrorisme (LCBFT) est appliquée à une personne morale, à quelle obligation complémentaire doivent répondre les professionnels assujettis ?",
+      "o": [
+        "Ils doivent appliquer systématiquement des mesures d'examen renforcé",
+        "Ils doivent réaliser une vérification de l'authenticité des documents présentés par le client auprès des autorités qui les ont émis",
+        "Ils doivent étendre la procédure d'identification aux personnes physiques qui contrôlent cette personne morale"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q26",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Pour quel organisme la coopération internationale en termes de lutte contre le blanchiment de capitaux et de financement du terrorisme constitue-t-elle un des objectifs principaux ?",
+      "o": [
+        "Pour le Comité de Bâle (Basel Commitee for Banking supervision)",
+        "Pour l'Organisation de Coopération et de Développement Economiques (OCDE)",
+        "Pour le Groupe d'Action Financière (GAFI)"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q27",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En application des directives européennes de lutte contre le blanchiment des capitaux en vigueur, les sociétés de gestion :",
+      "o": [
+        "Doivent s'en remettre au dispositif de LCB-FT de leur teneur de comptes ou de leur dépositaire",
+        "N'ont pas d'obligation en matière de LCB-FT",
+        "Doivent mener une approche par les risques en matière de LCB-FT"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q28",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "TRACFIN peut mener des enquêtes relatives à :",
+      "o": [
+        "Un conflit d'intérêt entre un PSI et son client",
+        "Une manipulation du cours de titres",
+        "De faux ordres de virement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q29",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les PSAN (Prestataires de Service sur Actifs Numériques), une fois enregistrés auprès de l'AMF :",
+      "o": [
+        "Sont soumis à une partie seulement des obligations relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme et au gel des avoirs",
+        "Ne sont soumis à aucune obligation relative à la lutte contre le blanchiment des capitaux et le financement du terrorisme et au gel des avoirs",
+        "Doivent mettre en œuvre l’intégralité des obligations relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme et au gel des avoirs"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q30",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La déclaration auprès de TRACFIN des sommes inscrites dans leurs livres par les professionnels assujettis au dispositif anti blanchiment est :",
+      "o": [
+        "Validée au préalable par l'AMF",
+        "Partagée avec les parties prenantes à l'opération afin d'obtenir en amont leurs éventuels commentaires",
+        "Confidentielle"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q31",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'une société de gestion de portefeuille confie à un prestataire externe la réalisation de tout ou partie des activités relatives aux obligations qui lui incombe au titre de la LCB-FT :",
+      "o": [
+        "La société de gestion de portefeuille n'est plus responsable du respect de ses obligations au regard de la LCB-FT",
+        "Le prestataire endosse les responsabilités liées aux obligations en matière de LCB-FT",
+        "La société de gestion de portefeuille demeure responsable du respect de ses obligations de LCB-FT"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q32",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "A quel périmètre la compétence de l'autorité européenne de lutte contre le blanchiment et le financement du terrorisme (AMLA en anglais ou ALBC en français) s'applique-t-elle ?",
+      "o": [
+        "Aux seules entreprises de secteurs non financiers (et à leurs préposés) présentant un risque accru de blanchiment",
+        "Aux seules entreprises (et à leurs préposés) du secteur des jeux d'argent, du luxe, de l'immobilier, ainsi que les agents des joueurs de football et les clubs de football",
+        "Aux entreprises du secteur financier (et à leurs préposés) présentant un risque accru de blanchiment"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q33",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "A quelle(s) action(s) la nouvelle autorité européenne de lutte contre le blanchiment et le financement du terrorisme (AMLA en anglais ou ALBC en français) est elle autorisée ?",
+      "o": [
+        "A installer des dispositifs d'écoute des conversations téléphoniques et des accès discrets aux plateformes de communication utilisées par les entreprises ciblées",
+        "A contrôler directement certaines entreprises de son choix",
+        "A radier des entreprises du répertoire des entreprises du pays de l'UE où celle-ci est enregistrée"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q34",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La transposition des règlements européen MiCA et TFR (Transfer of Funds Regulation) impose une obligation de vigilance renforcée des PSCA en matière de :",
+      "o": [
+        "LCB-FT",
+        "Gouvernance",
+        "Lutte contre la corruption"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q35",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L'Autorité européenne de lutte contre le blanchiment a-t-elle pour mission de superviser directement certains prestataires de services sur actifs numériques (PSAN) ?",
+      "o": [
+        "Non, la supervision des PSAN est du domaine exclusif des régulateurs locaux",
+        "Oui, et les superviseurs locaux ne sont plus en charge de cette supervision",
+        "Oui, au même titre que les autres PSI"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q36",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L’ALBC (l’Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme) harmonise au sein de l’Union Européenne :",
+      "o": [
+        "Les procédures de contrôle interne et de vigilance",
+        "Les normes prudentielles de Bâle",
+        "Les politiques budgétaires des États membres"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q37",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La coopération entre l’ALBC (l’Autorité de lutte contre le blanchiment de capitaux et le financement du terrorisme) et les autorités nationales vise à :",
+      "o": [
+        "Remplacer les régulateurs nationaux",
+        "Éviter les doublons et renforcer la cohérence des contrôles",
+        "Aligner la fiscalité en Union Européenne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q38",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de connaissance client (KYC), quelle pièce d'identité est exigée lors d'une entrée en relation à distance ?",
+      "o": [
+        "Une simple déclaration sur l'honneur du client",
+        "Une copie de la pièce d'identité officielle accompagnée d'une signature électronique certifiée (ou mesure équivalente)",
+        "Uniquement un relevé d'identité bancaire (RIB)",
+        "Aucune pièce n'est requise sous 15 000 €"
+      ],
+      "a": 1,
+      "e": "En face à face, l'original d'une pièce d'identité officielle avec photo est exigé ; à distance, il faut une copie de la pièce d'identité accompagnée d'une signature électronique certifiée."
+    },
+    {
+      "id": "amf-m03-q39",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Qui est nécessairement le « bénéficiaire effectif » d'une société cliente dans le cadre du KYC ?",
+      "o": [
+        "La société mère qui détient les actions",
+        "Le commissaire aux comptes de la société",
+        "Toujours une ou plusieurs personnes physiques qui contrôlent le client en dernier lieu",
+        "Le prestataire de services d'investissement qui tient le compte"
+      ],
+      "a": 2,
+      "e": "Le bénéficiaire effectif est toujours une ou plusieurs personnes physiques qui contrôlent le client en dernier lieu : pour une personne morale, il faut remonter la chaîne de détention jusqu'aux personnes physiques."
+    },
+    {
+      "id": "amf-m03-q40",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle conduite doit tenir un établissement financier lorsqu'il lui est impossible d'identifier un client ou de vérifier son identité ?",
+      "o": [
+        "Ouvrir le compte avec un plafond temporaire de 1 000 €",
+        "N'exécuter aucune opération et n'établir aucune relation d'affaires",
+        "Exécuter l'opération puis demander les justificatifs sous 30 jours",
+        "Appliquer la vigilance simplifiée par défaut"
+      ],
+      "a": 1,
+      "e": "Si le client ne peut être identifié, l'établissement ne doit exécuter aucune opération ni établir de relation d'affaires."
+    },
+    {
+      "id": "amf-m03-q41",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la LCB-FT, quel niveau de vigilance doit être appliqué à une Personne Politiquement Exposée (PPE) ?",
+      "o": [
+        "Une vigilance simplifiée",
+        "Une vigilance standard identique aux autres clients",
+        "Une vigilance renforcée, pouvant s'étendre au bénéficiaire effectif",
+        "Une interdiction absolue d'ouverture de compte"
+      ],
+      "a": 2,
+      "e": "Les PPE font l'objet d'une vigilance renforcée (qui peut s'étendre au bénéficiaire effectif), tandis que la vigilance simplifiée est réservée aux seuls produits à faible risque."
+    },
+    {
+      "id": "amf-m03-q42",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Un professionnel effectue de bonne foi une déclaration de soupçon à TRACFIN. Encourt-il des poursuites pour violation du secret professionnel ?",
+      "o": [
+        "Oui, sauf accord écrit du client",
+        "Non, la déclaration est confidentielle et effectuée de bonne foi n'entraîne aucune poursuite pour violation du secret professionnel",
+        "Oui, si TRACFIN classe finalement le dossier sans suite",
+        "Non, uniquement s'il s'agit de financement du terrorisme"
+      ],
+      "a": 1,
+      "e": "La déclaration de soupçon est strictement confidentielle et, faite de bonne foi, elle ne peut donner lieu à aucune poursuite pour violation du secret professionnel (y compris pour une opération déjà exécutée, à déclarer sans délai)."
+    },
+    {
+      "id": "amf-m03-q43",
+      "i": 1,
+      "cat": "A",
+      "num": true,
+      "q": "À partir de quel montant cumulé sur un mois calendaire les versements ou retraits en espèces font-ils l'objet d'une déclaration systématique à TRACFIN ?",
+      "o": [
+        "1 000 €",
+        "5 000 €",
+        "10 000 €",
+        "15 000 €"
+      ],
+      "a": 2,
+      "e": "Le seuil de déclaration systématique des opérations en espèces est fixé à 10 000 € sur un mois calendaire."
+    },
+    {
+      "id": "amf-m03-q44",
+      "i": 1,
+      "cat": "A",
+      "num": true,
+      "q": "Pendant combien de temps les documents d'identité et pièces relatifs aux opérations des clients doivent-ils être conservés au titre de la LCB-FT ?",
+      "o": [
+        "2 ans après l'opération",
+        "5 ans après la fin de la relation d'affaires",
+        "10 ans après l'ouverture du compte",
+        "1 an après la clôture du compte"
+      ],
+      "a": 1,
+      "e": "Les documents relatifs à l'identité des clients et aux opérations doivent être conservés pendant 5 ans après la fin de la relation d'affaires (même en cas d'externalisation, la SGP reste responsable)."
+    },
+    {
+      "id": "amf-m03-q45",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les documents relatifs à l'identité des clients habituels ou occasionnels doivent être conservés :",
+      "o": [
+        "Pendant cinq ans, à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux",
+        "Pendant dix ans, à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux",
+        "Pendant trois ans, à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q46",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quelles circonstances, une déclaration de soupçon doit-elle être adressée à TRACFIN ?",
+      "o": [
+        "En cas de doute sur toutes les opérations financières que doit exécuter l'établissement financier",
+        "Seulement en cas de soupçon sur des sommes liées au financement du terrorisme",
+        "En cas de soupçon sur des sommes ou des opérations pouvant avoir une origine criminelle ou être liées au financement du terrorisme"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q47",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle obligation s'impose en matière de lutte contre le blanchiment de capitaux ?",
+      "o": [
+        "Connaître le client à l'entrée en relation et tout au long de la relation d'affaires",
+        "Connaître le client à l'entrée en relation uniquement",
+        "Diminuer les obligations de vigilance pour les clients de longue date"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q48",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de lutte contre le blanchiment de capitaux et le financement du terrorisme, lorsque le client est une personne politiquement exposée :",
+      "o": [
+        "Il y a un allègement des contrôles",
+        "Il doit faire l'objet de mesures de vigilance complémentaires",
+        "Il doit faire l'objet d'un signalement auprès de l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q49",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Après la cessation de la relation d'affaires, quelle est la durée de conservation et d'archivage des documents relatifs aux opérations d'un client ?",
+      "o": [
+        "Trois ans",
+        "Cinq ans",
+        "Un an"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q50",
+      "i": 1,
+      "cat": "A",
+      "num": true,
+      "q": "A partir de quel montant les opérations en espèces effectuées sur un compte dépôt doivent-elles être déclarées à TRACFIN ?",
+      "o": [
+        "10 000 € sur un mois calendaire",
+        "100 000 € sur un mois calendaire",
+        "100 000 € sur une année calendaire"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q51",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "TRACFIN (Traitement du Renseignement et Action contre les Circuits Financiers clandestins) doit remplir plusieurs missions. Lesquelles ?",
+      "o": [
+        "Collecter les déclarations d'ouverture de compte et les analyser",
+        "Collecter les déclarations de soupçon, les analyser et enquêter",
+        "Collecter des informations, les analyser, enquêter et infliger des sanctions pénales"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q52",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'une opération qui aurait dû faire l'objet d'une déclaration de soupçon auprès de TRACFIN a été réalisée :",
+      "o": [
+        "Le professionnel risque une interdiction d'exercer son activité pendant au moins cinq années",
+        "Celle-ci sera automatiquement annulée par les tribunaux",
+        "Les services de TRACFIN doivent en être informés sans délai"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q53",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le client bénéficiaire de la relation d'affaires :",
+      "o": [
+        "N'a pas besoin d'être connu du PSI",
+        "Ne peut être qu'une personne morale",
+        "Doit être identifié dès l'entrée en relation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q54",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de lutte contre le blanchiment, que doit faire le prestataire de services d'investissement (PSI) s'il n'est pas en mesure d'identifier son client ou d'obtenir des informations sur l'objet et la nature de la relation d'affaires ?",
+      "o": [
+        "Le prestataire de services d'investissement exécute les opérations prévues puis réclame à son client les justificatifs nécessaires",
+        "Le prestataire de services d'investissement n'exécute aucune opération, quelles qu'en soient les modalités",
+        "Le prestataire de services d'investissement exécute les opérations prévues mais déclare ses opérations auprès de l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q55",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "L'identification du client et la vérification de son identité :",
+      "o": [
+        "Sont des obligations prévues par la loi qui concernent uniquement les clients particuliers",
+        "Sont des obligations prévues par la loi qui ne peuvent s'appliquer qu'une fois seulement : lors de l'entrée en relation",
+        "Sont des obligations prévues par la loi lors de l'entrée en relation qui peuvent également s'accompagner de la vérification du bénéficiaire effectif de la relation d'affaires"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q56",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En cas de suspicion de fraude fiscale, une déclaration de soupçon doit-elle être envoyée à Tracfin ?",
+      "o": [
+        "Non, une déclaration de soupçon concerne uniquement des opérations de blanchiment d'argent",
+        "Oui, car la fraude fiscale est punie d'un an d'emprisonnement",
+        "Oui, à condition de préciser les raisons de soupçons de fraude fiscale"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q57",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le déclarant d'un soupçon de financement de terrorisme :",
+      "o": [
+        "Peut être poursuivi s'il déclare des secrets professionnels",
+        "Ne peut être poursuivi pour violation du secret professionnel, en aucun cas",
+        "Ne peut être poursuivi pour violation du secret professionnel, à condition que sa déclaration de soupçon soit faite de bonne foi"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q58",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La réglementation FATCA (foreign account tax compliance act) que les PSI appliquent en France à leurs clients personnes physiques :",
+      "o": [
+        "Permet d'identifier et de déclarer les contribuables américains auprès de l’administration fiscale américaine",
+        "Permet d'exonérer les contribuables d'américain d'impôt sur le revenu",
+        "Permet d'identifier tous les contribuables américains détenant une assurance-vie en France"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q59",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "À quels clients les PSI doivent-ils appliquer des mesures de vigilance complémentaires ?",
+      "o": [
+        "A tous les clients non-résidents",
+        "Aux clients \"Personnes Politiquement Exposées (PPE)\"",
+        "Aux sociétés cotées sur un marché règlementé situées dans l'Union Européenne"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q60",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la lutte contre le financement du terrorisme, les déclarations de soupçon sont adressées :",
+      "o": [
+        "A l'AMF",
+        "A TRACFIN",
+        "Au GAFI"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q61",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de lutte anti-blanchiment, le bénéficiaire effectif de la relation d'affaires :",
+      "o": [
+        "Correspond obligatoirement au représentant légal de l'entreprise",
+        "Désigne la ou les personnes physiques qui contrôlent en dernier lieu directement ou indirectement le client, ou pour laquelle ou lesquelles l'opération ou l'activité est réalisée",
+        "Est une donnée confidentielle qui n'est pas fournie au banquier lors de l'ouverture de compte"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q62",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Avant l'entrée en relation, puis pendant la durée de la relation, dans quel cas y-a-t-il obligation de vigilance renforcée ?",
+      "o": [
+        "Le client est un élu local",
+        "Le client est un chef d'entreprise",
+        "Le client est une personne politiquement exposée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q63",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre du devoir de vigilance durant la relation d'affaires prévu par la réglementation sur la lutte contre le blanchiment d'argent, à qui s'applique la vigilance complémentaire ?",
+      "o": [
+        "Aux bénéficiaires effectifs",
+        "Aux sociétés cotées sur un marché réglementé situées dans l'Union Européenne",
+        "Aux clients \"Personnes Politiquement Exposées (PPE)\""
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q64",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Avant d'entrer en relation d'affaires avec une personne physique présente physiquement, quelles sont les pièces que l'établissement doit recueillir pour identifier le futur client ?",
+      "o": [
+        "Une attestation de la Banque de France de non-inscription sur le fichier de surendettement",
+        "Un acte de naissance attestant de la nationalité française",
+        "Une pièce d'identité officielle originale en cours de validité comportant sa photographie"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q65",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la mission de TRACFIN ?",
+      "o": [
+        "Contrôler le dispositif LCB/FT des organismes financiers et non financiers",
+        "Sanctionner les organismes financiers et non financiers",
+        "Recueillir et analyser les déclarations de soupçon transmises par les organismes financiers et non financiers"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q66",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les règles qu'un professionnel assujetti doit respecter en matière de lutte contre le blanchiment des capitaux s'il n'est pas en mesure d'identifier son client ou d'obtenir des informations sur l'objet et la nature de la relation d'affaires ?",
+      "o": [
+        "Il peut poursuivre la relation d'affaires sous réserve de pouvoir démontrer qu'il a accompli toutes les diligences possibles pour recueillir ces informations",
+        "Il ne doit poursuivre aucune relation d'affaires avec ce client",
+        "Il peut exécuter les opérations du client sous réserve d'effectuer une déclaration de soupçon auprès de TRACFIN"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q67",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La qualification de personne exposée politiquement peut s'étendre :",
+      "o": [
+        "Au bénéficiaire indirect",
+        "A aucun bénéficiaire",
+        "Au bénéficiaire effectif"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q68",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Qui est le destinataire exclusif des déclarations adressées par les professionnels ayant identifié des montants qu'ils soupçonnent d'être liés au financement du terrorisme ?",
+      "o": [
+        "La Direction générale des finances publiques (DGFIP)",
+        "La Direction générale du Trésor",
+        "TRACFIN"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q69",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Avant d'entrer en relation d'affaires avec une personne physique à distance, quelles sont les pièces que l'établissement doit recueillir pour vérifier l'identité du futur client ?",
+      "o": [
+        "Une copie de la pièce d'identité officielle originale en cours de validité",
+        "Un original de justificatif de domicile en cours de validité",
+        "Une copie d’un document d’identité officiel en cours de validité, et une signature électronique reposant sur un certificat comportant l’identité du signataire"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q70",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la connaissance de sa relation d'affaires, est-ce qu'un PSAN (Prestataire de Services sur Actifs Numériques) est tenu d'effectuer une identification de son client ?",
+      "o": [
+        "Oui, car l'obligation d'identification du client est applicable aux PSAN",
+        "Non, car les crypto-actifs autorisent l'anonymat",
+        "Non, car les crypto-actifs sont absents de la législation française relative à la lutte contre le blanchiment d'argent et le financement du terrorisme"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q71",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un professionnel assujetti aux dispositions relatives à la LCBFT n'est pas en mesure d'identifier son client ou d'obtenir des informations sur l'objet et la nature de la relation d'affaires :",
+      "o": [
+        "Il peut exécuter les opérations du client sous réserve d'effectuer une déclaration de soupçon auprès de l'AMF",
+        "Il peut poursuivre la relation d'affaire sous réserve de pouvoir démontrer qu'il a accompli toutes les diligences possibles pour recueillir ces informations",
+        "Il ne poursuit aucune relation d'affaires avec ce client"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q72",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Avant d'entrer en relation d'affaires avec son client ou de l'assister dans la préparation ou la réalisation d'une transaction, la société de gestion de portefeuille identifie et vérifie l'identité :",
+      "o": [
+        "Du client uniquement",
+        "Du client et, le cas échéant, du bénéficiaire effectif uniquement",
+        "Du client et des personnes agissant pour le compte du client et, le cas échéant, du bénéficiaire effectif"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q73",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le bénéficiaire effectif :",
+      "o": [
+        "Est nécessairement une ou des personnes physiques",
+        "Peut être une construction juridique",
+        "Peut être une personne morale"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q74",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lors d’un transfert de cryptoactifs, l’établissement en charge de l’opération :",
+      "o": [
+        "Doit s’informer sur l’origine et la destination de ce transfert",
+        "Ne doit rien faire car les diligences LCB-FT ne concernant pas le marché des cryptoactifs",
+        "Ne doit rien faire car la transaction sera déclarée au régulateur"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q75",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Quels sont les deux seuils cumulatifs qui soumettent une entreprise aux obligations de prévention de la corruption de la loi Sapin 2 ?",
+      "o": [
+        "Plus de 100 salariés et plus de 20 M€ de chiffre d'affaires",
+        "Plus de 500 salariés et plus de 100 M€ de chiffre d'affaires",
+        "Plus de 250 salariés et plus de 50 M€ de chiffre d'affaires",
+        "Plus de 1 000 salariés et plus de 500 M€ de bilan"
+      ],
+      "a": 1,
+      "e": "La loi Sapin 2 (cartographie des risques et dispositif anticorruption) s'applique aux entreprises de plus de 500 salariés réalisant plus de 100 M€ de chiffre d'affaires."
+    },
+    {
+      "id": "amf-m03-q76",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Qui décide en France d'une mesure nationale de gel des avoirs et quels prestataires sont concernés ?",
+      "o": [
+        "L'AMF ; uniquement les sociétés de gestion",
+        "Le ministre des Finances ; tous les prestataires, y compris les courtiers en assurance et les PSAN",
+        "TRACFIN ; uniquement les banques de dépôt",
+        "L'ORIAS ; uniquement les CIF"
+      ],
+      "a": 1,
+      "e": "Le gel des avoirs (qui bloque toutes les ressources économiques et opérations) est décidé par le ministre des Finances et concerne tous les prestataires, y compris tous les courtiers en assurance et les PSAN."
+    },
+    {
+      "id": "amf-m03-q77",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le domaine des crypto-actifs, en quoi consiste la « Travel rule » (règlement TFR / MiCA) ?",
+      "o": [
+        "L'interdiction d'acheter des crypto-actifs à l'étranger",
+        "L'obligation de collecter, vérifier et transmettre les informations relatives à l'origine et à la destination de chaque transfert",
+        "Le plafonnement des transferts de crypto-actifs à 10 000 € par mois",
+        "L'exonération de KYC pour les opérations occasionnelles en crypto"
+      ],
+      "a": 1,
+      "e": "La « Travel rule » impose aux prestataires sur crypto-actifs de collecter, vérifier et transmettre les informations identifiant l'origine et la destination de chaque transfert (la monnaie électronique anonyme n'est jamais acceptée)."
+    },
+    {
+      "id": "amf-m03-q78",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "La loi SAPIN 2 impose une cartographie des risques de corruption :",
+      "o": [
+        "Aux sociétés employant au moins 500 salariés et dont le chiffre d'affaires dépasse 100 millions d'euros",
+        "A l'ensemble des sociétés quelle que soit leur taille",
+        "Uniquement aux sociétés dont les dirigeants ont été déjà condamnés pour des faits de corruption"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q79",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "L'échange automatique d'informations (EAI) est une norme de l'OCDE visant pour les Etats signataires :",
+      "o": [
+        "Un échange systématique d'informations relatives aux comptes financiers ouverts dans ces Etats",
+        "Un échange systématique d'informations relatives à l'ensemble des données personnelles des personnes physiques",
+        "Un échange systématique de tout type d'information en cas de force majeure"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q80",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'est-ce que FATCA (Foreign Account Tax Compliance Act) ?",
+      "o": [
+        "Un traité international permettant de lutter contre la double imposition",
+        "Un accord permettant l'échange d'informations entre pays européens sur les ouvertures de comptes",
+        "Une loi américaine visant à lutter contre l'évasion fiscale des contribuables américains sur les revenus de leurs comptes détenus à l'étranger"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q81",
+      "i": 2,
+      "cat": "A",
+      "num": true,
+      "q": "Quelles sont les entreprises tenues de prendre des mesures destinées à prévenir et à détecter la commission de faits de corruption ou de trafic d'influence ?",
+      "o": [
+        "Les entreprises de plus de 500 salariés et dont le chiffre d'affaires est supérieur à 100 millions d'euros",
+        "Les entreprises de plus de 50 salariés et dont le chiffre d'affaires est supérieur à 10 millions d'euros",
+        "Les entreprises de plus de 1000 salariés et dont le chiffre d'affaires est supérieur à 100 millions d'euros"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q82",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "L'un des principaux objectifs des mesures de gel des avoirs vis-à-vis des personnes incriminées consiste à geler :",
+      "o": [
+        "Leur patrimoine immobilier uniquement",
+        "L'ensemble de leurs ressources économiques",
+        "L'ensemble de leurs comptes titres uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q83",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la caractéristique qui rend l'usage des actifs numériques attractif pour les opérations frauduleuses ?",
+      "o": [
+        "Ils se basent sur le protocole écrit dans un code open source",
+        "Ils permettent des transactions à haute fréquence",
+        "Ils permettent des transactions sous pseudonyme ou sous couvert d'anonymat"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q84",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Que doivent faire des autorités compétentes en cas de soupçon d'utilisation des crypto-actifs pour le financement du terrorisme ?",
+      "o": [
+        "Ouvrir sans délai une enquête auprès des services de renseignement",
+        "Mener sans délai le contrôle de protocoles de ces actifs numériques",
+        "Geler sans délai l'ensemble des fonds ou autres avoirs du propriétaire de ces crypto-actifs"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q85",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Les prestataires de services sur actifs numériques doivent identifier leurs clients préalablement :",
+      "o": [
+        "Si la transaction est supérieure à 10 000€",
+        "Si la transaction est supérieure à 1 000€",
+        "A toute transaction occasionnelle"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q86",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Les mesures nationales de gel des avoirs :",
+      "o": [
+        "Ne s'appliquent qu'aux établissements de crédit et aux prestataires de service d'investissement",
+        "Sont à mettre en œuvre par toute personne physique ou morale prestataire de services",
+        "Sont à mettre en œuvre uniquement par les personnes assujetties aux obligations de lutte contre le blanchiment de capitaux et le financement du terrorisme (LCB-FT) et qui détiennent des fonds ou des ressources économiques pour le compte d’un client"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q87",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les propositions suivantes relatives au recours à la monnaie électronique anonyme pour l'achat d'actifs numériques, laquelle de ces informations est juste ?",
+      "o": [
+        "La monnaie électronique anonyme peut être utilisée pour l'achat d'actifs numériques dans la limite de 10 000 euros",
+        "La monnaie électronique anonyme ne peut jamais être utilisée pour l'achat d'actifs numériques",
+        "La monnaie électronique anonyme peut être utilisée dans tous les cas pour l'achat d'actifs numériques"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q88",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les propositions suivantes relatives aux mesures de gel des avoirs par les courtiers en assurance, laquelle de ces informations est juste ?",
+      "o": [
+        "Tous les courtiers d'assurance sont tenus de mettre en place un dispositif pour détecter les opérations ayant pour effet de contourner les mesures de gel des avoirs",
+        "Seuls les courtiers recevant des fonds de la clientèle sont tenus de mettre en place un dispositif permettant de détecter les opérations ayant pour effet de contourner les mesures de gel de avoirs",
+        "Les courtiers d'assurance ne rentrent pas dans le champ d'application des personnes visées par les mesures de gel des avoirs"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q89",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "En cas de mesure de gel des avoirs à l'encontre d'un client décidée par le Ministre des Finances, que doit faire un organisme financier en priorité ?",
+      "o": [
+        "Geler les avoirs du client faisant l'objet d'une mesure de gel ainsi que toutes les opérations au débit et au crédit du compte du client",
+        "Demander l'autorisation à la Direction Générale du Trésor pour suspendre toutes les opérations au débit et au crédit du compte du client",
+        "Demander l'autorisation à l'AMF de suspendre toutes les opérations au débit et au crédit du compte du client"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q90",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Que doit vérifier l’AMF avant d’enregistrer en France un prestataire de services sur actifs numériques quant à ses activités de conservation d’actifs pour le compte de tiers, ou de ses services d'achats ou de ventes d'actifs numériques en monnaie ayant cours légal ?",
+      "o": [
+        "L'AMF doit vérifier qu’il est en mesure de se conformer à ses obligations en matière de lutte contre le blanchiment des capitaux et le financement du terrorisme, et en matière de gel des avoirs",
+        "L'AMF doit vérifier qu’il a validé son statut de prestataire de service d’investissement en amont",
+        "L'AMF doit vérifier qu’il détient en permanence un niveau de fonds propres au moins égal à 5 000 000 €"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q91",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La liste des Etats et territoires ayant l'obligation de mettre à la disposition de la France les renseignements requis dans le cadre de \"l'Echange Automatique d'Informations relatives aux comptes financiers à des fins fiscales\" est :",
+      "o": [
+        "Une liste immuable depuis l’entrée en vigueur de la réglementation",
+        "Une liste qui évolue dans le temps pour tenir compte des accords conclus entre la France ou l’Union européenne et un Etat ou territoire partenaire",
+        "Une liste qui évolue dans le temps pour tenir compte des progrès des Etats et territoires partenaires dans la lutte contre le blanchiment des capitaux et le financement du terrorisme"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q92",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Au regard de la réglementation encadrant \"l'Echange Automatique d'Informations relatives aux comptes financiers à des fins fiscales\", les parts d’OPC constituent :",
+      "o": [
+        "Des « comptes financiers déclarables » sans aucune condition",
+        "Ne sont pas compris dans le périmètre des « comptes financiers déclarables »",
+        "Des « comptes financiers déclarables » sous certaines conditions"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q93",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "La réglementation encadrant l'échange automatique de renseignements relatifs aux comptes financiers prévoit que les administrations fiscales collectent auprès des institutions financières un large éventail d'informations concernant les comptes de leurs clients et les transmettent automatiquement :",
+      "o": [
+        "Aux autorités fiscales de leur État de résidence",
+        "Au superviseur bancaire de leur Etat de résidence",
+        "A l’autorité en charge de la lutte contre le blanchiment de capitaux de leur Etat de résidence"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q94",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'est-ce que la \"travel rule\" qui doit s'appliquer dorénavant au domaine des crypto-actifs ?",
+      "o": [
+        "Une règle veillant à assurer la collecte, la vérification et la transmission des informations requises pour chaque transfert de cryptoactifs",
+        "Une règle veillant à identifier les comptes de conservation des cryptoactifs",
+        "Une règle liée à l'enregistrement ISIN des cryptoactifs"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m03-q95",
+      "i": 2,
+      "cat": "A",
+      "num": false,
+      "q": "Les transactions sur les marchés des crypto-actifs :",
+      "o": [
+        "Ne sont pas concernées par la règlementation LCB-FT en raison de la nature de ces actifs",
+        "Ne sont concernées qu’au-delà de 1 million d’euros par transaction",
+        "Sont concernées par des obligations de vigilance, de traçabilité et de déclaration"
+      ],
+      "a": 2,
+      "e": ""
+    }
+  ],
+  "formulas": []
+}

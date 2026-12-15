@@ -1,0 +1,437 @@
+{
+  "id": "t05-corpfin",
+  "index": 4,
+  "number": 5,
+  "name": "Corporate Finance",
+  "session": 1,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "map",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Gouvernance d'entreprise, décisions d'investissement et de financement, coût du capital (WACC), structure financière (Modigliani-Miller) et gestion du besoin en fonds de roulement.",
+  "los": [
+    "Comparer les formes juridiques d'entreprise et analyser les conflits d'agence ainsi que les mécanismes de gouvernance (ESG inclus).",
+    "Calculer le coût moyen pondéré du capital (WACC) en intégrant le bouclier fiscal de la dette.",
+    "Analyser les théories de structure du capital (Modigliani-Miller, trade-off, pecking order).",
+    "Évaluer la liquidité court terme via le cycle de conversion de trésorerie (Cash Conversion Cycle)."
+  ],
+  "maps": [
+    {
+      "t": "Gouvernance, WACC & Structure du capital",
+      "r": [
+        "Corporate Finance",
+        [
+          [
+            "Gouvernance & ESG",
+            [
+              [
+                "Conflit principal-agent (actionnaires vs dirigeants)"
+              ],
+              [
+                "Conseil d'administration (indépendance, comités audit/rémunération)"
+              ],
+              [
+                "Facteurs ESG matériels (risques climatiques, sociaux, gouvernance)"
+              ]
+            ]
+          ],
+          [
+            "Coût du capital",
+            [
+              [
+                "WACC = w_d·r_d(1−t) + w_p·r_p + w_e·r_e"
+              ],
+              [
+                "Pondérations toujours en VALEURS DE MARCHÉ (ou cibles)"
+              ],
+              [
+                "Coût des fonds propres via CAPM"
+              ]
+            ]
+          ],
+          [
+            "Structure du capital",
+            [
+              [
+                "MM sans impôts : valeur indépendante du levier"
+              ],
+              [
+                "MM avec impôts : V_L = V_U + t·D (bouclier fiscal)"
+              ],
+              [
+                "Static Trade-Off : arbitrage bouclier fiscal vs détresse financière"
+              ],
+              [
+                "Pecking Order : autofinancement > dette > actions"
+              ]
+            ]
+          ],
+          [
+            "Working Capital",
+            [
+              [
+                "CCC = DIO + DSO − DPO"
+              ],
+              [
+                "Sources primaires (cash, lignes de crédit) vs secondaires (cessions)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "cfa-t05-calc1",
+      "category": "Coût du capital",
+      "title": "Calcul du WACC avec bouclier fiscal",
+      "prompt": "Une entreprise cible une structure financière composée de 60 % de fonds propres (coût r_e = 10 %) et 40 % de dette (coût avant impôt r_d = 5 %). Le taux marginal d'imposition est de 25 %. Quel est son WACC ?",
+      "inputs": [
+        {
+          "label": "w_e / r_e",
+          "value": "60 % / 10 %"
+        },
+        {
+          "label": "w_d / r_d",
+          "value": "40 % / 5 %"
+        },
+        {
+          "label": "Taux d'impôt t",
+          "value": "25 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Coût de la dette après impôt",
+          "detail": "r_d × (1 − t) = 5 % × (1 − 0,25) = 3,75 %.",
+          "latex": "r_d(1 - t) = 5\\% \\times 0{,}75 = 3{,}75\\%"
+        },
+        {
+          "title": "Moyenne pondérée (WACC)",
+          "detail": "WACC = 0,60 × 10 % + 0,40 × 3,75 % = 6,00 % + 1,50 % = 7,50 %.",
+          "latex": "\\text{WACC} = 0{,}60(10\\%) + 0{,}40(3{,}75\\%) = 7{,}50\\%"
+        }
+      ],
+      "answer": "WACC = 7,50 %",
+      "trap": "Les dividendes sur actions préférentielles ou ordinaires ne sont PAS déductibles fiscalement : seul r_d est multiplié par (1 − t)."
+    },
+    {
+      "id": "cfa-t05-calc2",
+      "category": "Working Capital",
+      "title": "Cycle de conversion de trésorerie (Cash Conversion Cycle)",
+      "prompt": "Une société détient ses stocks en moyenne 45 jours (DIO), encaisse ses clients en 35 jours (DSO) et règle ses fournisseurs en 30 jours (DPO). Calculez son CCC.",
+      "inputs": [
+        {
+          "label": "DIO",
+          "value": "45 jours"
+        },
+        {
+          "label": "DSO",
+          "value": "35 jours"
+        },
+        {
+          "label": "DPO",
+          "value": "30 jours"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Formule du CCC",
+          "detail": "CCC = DIO + DSO − DPO = 45 + 35 − 30 = 50 jours.",
+          "latex": "\\text{CCC} = 45 + 35 - 30 = 50\\text{ jours}"
+        }
+      ],
+      "answer": "50 jours (un CCC plus court réduit le besoin de financement court terme)",
+      "trap": "Un CCC négatif (ex. grande distribution encaissant comptant avant de payer ses fournisseurs) est un avantage de trésorerie, pas une erreur."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t05-fc1",
+      "question": "Quelles pondérations utiliser dans la formule du WACC ?",
+      "expectation": "Valeur comptable vs valeur de marché / cible",
+      "clues": [
+        "Toujours regarder le coût marginal futur"
+      ],
+      "bullets": [
+        {
+          "text": "Les pondérations cibles en valeur de marché (target market value weights), jamais les valeurs comptables historiques.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc2",
+      "question": "Dans la théorie du Pecking Order, quel est l'ordre de préférence des sources de financement ?",
+      "expectation": "Ordre justifié par l'asymétrie d'information",
+      "clues": [
+        "Interne → Dette → Actions"
+      ],
+      "bullets": [
+        {
+          "text": "1. Financement interne (bénéfices mis en réserve) · 2. Dette · 3. Émission d'actions nouvelles en dernier recours (signal négatif perçu par le marché).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc3",
+      "question": "Que dit la proposition I de Modigliani-Miller AVEC impôts sur les sociétés (sans coûts de faillite) ?",
+      "expectation": "Relation entre V_L et V_U",
+      "clues": [
+        "Bouclier fiscal de la dette"
+      ],
+      "bullets": [
+        {
+          "text": "V_L = V_U + t × D : la valeur de l'entreprise endettée augmente de la valeur actuelle du bouclier fiscal.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc4",
+      "question": "Quelle différence entre source primaire et source secondaire de liquidité ?",
+      "expectation": "Impact sur l'activité normale",
+      "clues": [
+        "Cash/crédit vs cession d'actifs"
+      ],
+      "bullets": [
+        {
+          "text": "Primaire : liquidités, flux d'exploitation, lignes de crédit bancaires (sans perturber l'activité).",
+          "depth": 0
+        },
+        {
+          "text": "Secondaire : renégociation de dette, cession d'actifs, dépôt de bilan (coût élevé ou signal de tension).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc5",
+      "question": "Pourquoi les coûts irrécupérables (sunk costs) sont-ils exclus de l'analyse NPV d'un projet ?",
+      "expectation": "Principe des flux incrémentaux",
+      "clues": [
+        "Déjà dépensés quelle que soit la décision"
+      ],
+      "bullets": [
+        {
+          "text": "Seuls les flux futurs incrémentaux après impôt comptent ; les coûts déjà engagés ne varient pas selon qu'on accepte ou rejette le projet (en revanche, les coûts d'opportunité et externalités/cannibalisations sont inclus).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc6",
+      "question": "Qu'est-ce qu'une structure à double catégorie d'actions (dual-class shares) en gouvernance ?",
+      "expectation": "Effet sur les droits de vote et le risque d'agence",
+      "clues": [
+        "Fondateurs vs minoritaires"
+      ],
+      "bullets": [
+        {
+          "text": "Accorde des droits de vote multiples à une catégorie (souvent fondateurs), créant un écart entre contrôle et détention économique (risque pour les actionnaires minoritaires).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "cfa-t05-q1",
+      "num": true,
+      "q": "Une entreprise vise 60 % de fonds propres (r_e = 10 %) et 40 % de dette (r_d = 5 %), avec un taux d'impôt de 25 %. Quel est son WACC ?",
+      "o": [
+        "7,50 %",
+        "8,00 %",
+        "8,50 %"
+      ],
+      "a": 0,
+      "e": "WACC = 0,60 × 10 % + 0,40 × 5 % × (1 − 0,25) = 6,00 % + 1,50 % = 7,50 %."
+    },
+    {
+      "id": "cfa-t05-q2",
+      "num": true,
+      "q": "Avec DIO = 45 jours, DSO = 35 jours et DPO = 30 jours, quel est le Cash Conversion Cycle (CCC) ?",
+      "o": [
+        "40 jours",
+        "50 jours",
+        "110 jours"
+      ],
+      "a": 1,
+      "e": "CCC = DIO + DSO − DPO = 45 + 35 − 30 = 50 jours."
+    },
+    {
+      "id": "cfa-t05-q3",
+      "num": false,
+      "q": "Dans la décision d'investissement (capital allocation), lequel de ces éléments doit être EXCLU des flux de trésorerie du projet ?",
+      "o": [
+        "Un coût d'opportunité lié à l'utilisation d'un terrain déjà détenu",
+        "Une étude de marché payée l'année précédente (sunk cost)",
+        "La cannibalisation des ventes d'un produit existant"
+      ],
+      "a": 1,
+      "e": "Les coûts irrécupérables (sunk costs) sont exclus ; les coûts d'opportunité et la cannibalisation sont des effets incrémentaux à inclure."
+    },
+    {
+      "id": "cfa-t05-q4",
+      "num": false,
+      "q": "Selon la Static Trade-Off Theory, la structure financière optimale maximise la valeur de la firme lorsque :",
+      "o": [
+        "L'endettement est égal à 100 % pour maximiser le bouclier fiscal",
+        "Le gain marginal du bouclier fiscal égale le coût marginal de détresse financière",
+        "L'entreprise n'a aucune dette"
+      ],
+      "a": 1,
+      "e": "La théorie du compromis (Static Trade-Off) équilibre l'avantage fiscal marginal de la dette et les coûts croissants de détresse financière."
+    },
+    {
+      "id": "cfa-t05-q5",
+      "num": false,
+      "q": "Selon la Pecking Order Theory, pourquoi les dirigeants préfèrent-ils émettre de la dette plutôt que des actions nouvelles ?",
+      "o": [
+        "Parce qu'une émission d'actions peut signaler au marché que le titre est surévalué",
+        "Parce que la dette n'a jamais d'échéance",
+        "Parce que les actionnaires n'ont pas de droit de vote"
+      ],
+      "a": 0,
+      "e": "En raison de l'asymétrie d'information, émettre des actions est souvent interprété comme un signal que la direction juge le cours élevé."
+    },
+    {
+      "id": "cfa-t05-q6",
+      "num": false,
+      "q": "Laquelle de ces ressources constitue une source SECONDAIRE de liquidité pour une entreprise ?",
+      "o": [
+        "Les lignes de crédit bancaires confirmées",
+        "La cession d'actifs opérationnels ou la renégociation de dette",
+        "La trésorerie disponible en banque"
+      ],
+      "a": 1,
+      "e": "Les sources secondaires (cession d'actifs, restructuration) altèrent la structure financière ou opérationnelle et signalent souvent une tension de trésorerie."
+    },
+    {
+      "id": "cfa-t05-q7",
+      "num": false,
+      "q": "Une société dispose de deux projets mutuellement exclusifs de tailles différentes : le projet A a une NPV plus élevée mais un IRR inférieur au projet B. Quel projet choisir ?",
+      "o": [
+        "Le projet A (NPV la plus élevée)",
+        "Le projet B (IRR le plus élevé)",
+        "Les deux projets simultanément"
+      ],
+      "a": 0,
+      "e": "La NPV mesure directement la création de richesse absolue pour les actionnaires et suppose un réinvestissement au coût du capital (plus réaliste que l'IRR)."
+    },
+    {
+      "id": "cfa-t05-q8",
+      "num": false,
+      "q": "Quelle caractéristique renforce l'indépendance du contrôle exercé par le conseil d'administration ?",
+      "o": [
+        "La séparation des fonctions de président du conseil (Chair) et de directeur général (CEO)",
+        "La présence exclusive de cadres internes au comité d'audit",
+        "Des mandats échelonnés (staggered board) empêchant tout renouvellement"
+      ],
+      "a": 0,
+      "e": "Séparer CEO et Chair, ainsi qu'un comité d'audit composé d'administrateurs indépendants, réduit les conflits d'agence."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "cfa-fm-wacc",
+      "name": "Coût Moyen Pondéré du Capital (WACC)",
+      "tag": "Coût du capital",
+      "summary": "Taux d'actualisation de référence reflétant le coût marginal pondéré de la dette (après bouclier fiscal) et des fonds propres.",
+      "latex": "\\text{WACC} = w_d \\, r_d (1 - t) + w_p \\, r_p + w_e \\, r_e",
+      "vars": [
+        {
+          "sym": "w_d, w_p, w_e",
+          "desc": "Pondérations cibles en valeur de marché (dette, préf., actions)"
+        },
+        {
+          "sym": "r_d(1-t)",
+          "desc": "Coût de la dette après économie d'impôt"
+        },
+        {
+          "sym": "r_e",
+          "desc": "Coût des fonds propres ordinaires (CAPM ou DDM)"
+        }
+      ],
+      "example": {
+        "given": "60 % equity (r_e = 10 %), 40 % dette (r_d = 5 %), taux d'impôt t = 25 %.",
+        "calcLatex": "\\text{WACC} = 0{,}60(10\\%) + 0{,}40(5\\%)(0{,}75) = 7{,}50\\%",
+        "result": "WACC = 7,50 %."
+      },
+      "qcmIds": [
+        "cfa-t05-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-mm",
+      "name": "Modigliani-Miller Proposition I (avec impôts)",
+      "tag": "Structure du capital",
+      "summary": "En présence d'impôts sur les sociétés (sans coûts de détresse), la dette crée de la valeur à hauteur du bouclier fiscal.",
+      "latex": "V_L = V_U + t \\cdot D",
+      "vars": [
+        {
+          "sym": "V_L",
+          "desc": "Valeur de l'entreprise endettée (Levered)"
+        },
+        {
+          "sym": "V_U",
+          "desc": "Valeur de l'entreprise non endettée (Unlevered)"
+        },
+        {
+          "sym": "t \\cdot D",
+          "desc": "Valeur actuelle du bouclier fiscal d'une dette perpétuelle D"
+        }
+      ],
+      "example": {
+        "given": "Entreprise sans dette V_U = 500 M€, émission de dette permanente D = 100 M€, t = 25 %.",
+        "calcLatex": "V_L = 500 + 0{,}25(100) = 525\\text{ M€}",
+        "result": "V_L = 525 M€ (+25 M€ de bouclier fiscal)."
+      },
+      "qcmIds": [
+        "cfa-t05-q4"
+      ]
+    },
+    {
+      "id": "cfa-fm-ccc",
+      "name": "Cycle de Conversion de Trésorerie (Cash Conversion Cycle)",
+      "tag": "Working Capital",
+      "summary": "Nombre de jours pendant lesquels la trésorerie est immobilisée entre le paiement des fournisseurs et l'encaissement des clients.",
+      "latex": "\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}",
+      "vars": [
+        {
+          "sym": "\\text{DIO}",
+          "desc": "Days of Inventory on Hand (durée de stockage)"
+        },
+        {
+          "sym": "\\text{DSO}",
+          "desc": "Days of Sales Outstanding (délai clients)"
+        },
+        {
+          "sym": "\\text{DPO}",
+          "desc": "Days of Payables Outstanding (délai fournisseurs)"
+        }
+      ],
+      "example": {
+        "given": "DIO = 45 jours, DSO = 35 jours, DPO = 30 jours.",
+        "calcLatex": "\\text{CCC} = 45 + 35 - 30 = 50\\text{ jours}",
+        "result": "50 jours à financer en besoin en fonds de roulement."
+      },
+      "qcmIds": [
+        "cfa-t05-q2"
+      ]
+    }
+  ]
+}

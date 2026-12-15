@@ -1,0 +1,1497 @@
+{
+  "id": "m04",
+  "index": 3,
+  "number": 4,
+  "name": "Abus de marché",
+  "weights": {
+    "catA": 2,
+    "catC": 0
+  },
+  "sumatra": "Cadre institutionnel",
+  "maps": [
+    {
+      "t": "Abus de marché",
+      "r": [
+        "Abus de marché (MAR)",
+        [
+          [
+            "Objectif",
+            [
+              [
+                "Intégrité des marchés de l'UE",
+                []
+              ],
+              [
+                "Protection et confiance des investisseurs",
+                []
+              ],
+              [
+                "S'applique dans tout l'Espace économique européen",
+                []
+              ]
+            ]
+          ],
+          [
+            "Deux familles d'abus",
+            [
+              [
+                "Opération d'initié",
+                [
+                  [
+                    "Utiliser une information privilégiée pour acheter ou vendre",
+                    []
+                  ],
+                  [
+                    "Recommander sur la base d'une information privilégiée",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Manipulation de marché",
+                [
+                  [
+                    "Diffuser de fausses informations",
+                    []
+                  ],
+                  [
+                    "Passer des ordres qui faussent l'offre ou la demande",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Tentative",
+            [
+              [
+                "Même une tentative ratée est sanctionnable",
+                []
+              ],
+              [
+                "Doit être déclarée à l'AMF",
+                []
+              ]
+            ]
+          ],
+          [
+            "Information privilégiée",
+            [
+              [
+                "Précise",
+                []
+              ],
+              [
+                "Non publique",
+                []
+              ],
+              [
+                "Capable d'influencer sensiblement le cours",
+                []
+              ],
+              [
+                "Publication",
+                [
+                  [
+                    "Restée en ligne au moins 5 ans sur le site de l'émetteur",
+                    []
+                  ],
+                  [
+                    "Report possible",
+                    [
+                      [
+                        "Pour protéger un intérêt légitime",
+                        []
+                      ],
+                      [
+                        "Si une publication immédiate fausserait le résultat (ex. restructuration)",
+                        []
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "Sondage de marché",
+                [
+                  [
+                    "Pas un abus s'il respecte des règles strictes",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Initié",
+            [
+              [
+                "Toute personne qui détient une information privilégiée dans le cadre de ses fonctions",
+                []
+              ],
+              [
+                "Salariée ou non",
+                []
+              ]
+            ]
+          ],
+          [
+            "Listes",
+            [
+              [
+                "Liste d'initiés (émetteur)",
+                [
+                  [
+                    "Toutes les personnes qui ont accès à l'information privilégiée",
+                    []
+                  ],
+                  [
+                    "Maîtriser les flux d'information et faciliter les enquêtes",
+                    []
+                  ],
+                  [
+                    "Conservée au moins 5 ans",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Liste de surveillance (PSI)",
+                [
+                  [
+                    "Émetteurs sur lesquels le PSI a une information privilégiée",
+                    []
+                  ],
+                  [
+                    "Conservée 5 ans",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Liste d'interdiction (PSI)",
+                [
+                  [
+                    "Émetteurs pour lesquels l'activité est restreinte",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Déclaration de soupçon",
+            [
+              [
+                "À l'AMF",
+                []
+              ],
+              [
+                "Obligatoire et sans retard",
+                []
+              ],
+              [
+                "En cas de raisons sérieuses de soupçonner un délit d'initié ou une manipulation",
+                []
+              ],
+              [
+                "Signal type : opérations inhabituelles juste avant une annonce publique",
+                []
+              ],
+              [
+                "Salarié de bonne foi non sanctionné",
+                []
+              ]
+            ]
+          ],
+          [
+            "Pratiques répréhensibles",
+            [
+              [
+                "Front running",
+                [
+                  [
+                    "Passer avant des ordres clients en attente",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Late trading",
+                [
+                  [
+                    "Ordre accepté après l'heure limite de centralisation de l'OPC",
+                    []
+                  ],
+                  [
+                    "Contrôlé par le centralisateur",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Market timing",
+                [
+                  [
+                    "Arbitrage sur la valeur liquidative d'un fonds",
+                    []
+                  ],
+                  [
+                    "Exploite l'écart entre la VL et la valeur de marché",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "3-0-0-0",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Objectif",
+      "question": "Quel est l'objectif principal d'Abus de marché ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Intégrité des [ … ]",
+        "Protection et [ … ]",
+        "S'applique dans [ … ]"
+      ],
+      "context": "Abus de marché (MAR)",
+      "bullets": [
+        {
+          "text": "Intégrité des marchés de l'UE",
+          "depth": 0
+        },
+        {
+          "text": "Protection et confiance des investisseurs",
+          "depth": 0
+        },
+        {
+          "text": "S'applique dans tout l'Espace économique européen",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-1-0",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-1-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Opération d'initié",
+      "question": "Dans « Deux familles d'abus », que faut-il retenir sur « Opération d'initié » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Utiliser une [ … ]",
+        "Recommander sur [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Deux familles d'abus",
+      "bullets": [
+        {
+          "text": "Utiliser une information privilégiée pour acheter ou vendre",
+          "depth": 0
+        },
+        {
+          "text": "Recommander sur la base d'une information privilégiée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-1-1",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-1-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Manipulation de marché",
+      "question": "Dans « Deux familles d'abus », que faut-il retenir sur « Manipulation de marché » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Diffuser de [ … ]",
+        "Passer des ordres [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Deux familles d'abus",
+      "bullets": [
+        {
+          "text": "Diffuser de fausses informations",
+          "depth": 0
+        },
+        {
+          "text": "Passer des ordres qui faussent l'offre ou la demande",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-2",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Tentative",
+      "question": "Quels sont les points essentiels à retenir sur « Tentative » (Abus de marché) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Même une [ … ]",
+        "Doit être [ … ]"
+      ],
+      "context": "Abus de marché (MAR)",
+      "bullets": [
+        {
+          "text": "Même une tentative ratée est sanctionnable",
+          "depth": 0
+        },
+        {
+          "text": "Doit être déclarée à l'AMF",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-3",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Information privilégiée",
+      "question": "Quels sont les points essentiels à retenir sur « Information privilégiée » (Abus de marché) ?",
+      "expectation": "5 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "P…",
+        "N… p…",
+        "Capable d'influencer [ … ]",
+        "P…",
+        "S… de m…"
+      ],
+      "context": "Abus de marché (MAR)",
+      "bullets": [
+        {
+          "text": "Précise",
+          "depth": 0
+        },
+        {
+          "text": "Non publique",
+          "depth": 0
+        },
+        {
+          "text": "Capable d'influencer sensiblement le cours",
+          "depth": 0
+        },
+        {
+          "text": "Publication",
+          "depth": 0
+        },
+        {
+          "text": "Restée en ligne au moins 5 ans sur le site de l'émetteur",
+          "depth": 1
+        },
+        {
+          "text": "Report possible",
+          "depth": 1
+        },
+        {
+          "text": "Sondage de marché",
+          "depth": 0
+        },
+        {
+          "text": "Pas un abus s'il respecte des règles strictes",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-3-3",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-3-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Publication",
+      "question": "Dans « Information privilégiée », que faut-il retenir sur « Publication » ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Restée en ligne au moins [ ___ ] sur le site de l'émetteur",
+        "R… p…"
+      ],
+      "context": "Abus de marché (MAR) › Information privilégiée",
+      "bullets": [
+        {
+          "text": "Restée en ligne au moins 5 ans sur le site de l'émetteur",
+          "depth": 0
+        },
+        {
+          "text": "Report possible",
+          "depth": 0
+        },
+        {
+          "text": "Pour protéger un intérêt légitime",
+          "depth": 1
+        },
+        {
+          "text": "Si une publication immédiate fausserait le résultat (ex. restructuration)",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-3-3-1",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-3-3-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Report possible",
+      "question": "Dans « Publication », que faut-il retenir sur « Report possible » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Pour protéger [ … ]",
+        "Si une publication [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Information privilégiée › Publication",
+      "bullets": [
+        {
+          "text": "Pour protéger un intérêt légitime",
+          "depth": 0
+        },
+        {
+          "text": "Si une publication immédiate fausserait le résultat (ex. restructuration)",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-3-4",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-3-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Sondage de marché",
+      "question": "Dans « Information privilégiée », que faut-il retenir sur « Sondage de marché » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Pas un [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Information privilégiée",
+      "bullets": [
+        {
+          "text": "Pas un abus s'il respecte des règles strictes",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-4",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Initié",
+      "question": "Quels sont les points essentiels à retenir sur « Initié » (Abus de marché) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Toute personne qui [ … ]",
+        "S… ou n…"
+      ],
+      "context": "Abus de marché (MAR)",
+      "bullets": [
+        {
+          "text": "Toute personne qui détient une information privilégiée dans le cadre de ses fonctions",
+          "depth": 0
+        },
+        {
+          "text": "Salariée ou non",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-5-0",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-5-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Liste d'initiés (émetteur)",
+      "question": "Dans « Listes », que faut-il retenir sur « Liste d'initiés (émetteur) » ?",
+      "expectation": "3 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Toutes les personnes [ … ]",
+        "Maîtriser les [ … ]",
+        "Conservée au moins [ ___ ]"
+      ],
+      "context": "Abus de marché (MAR) › Listes",
+      "bullets": [
+        {
+          "text": "Toutes les personnes qui ont accès à l'information privilégiée",
+          "depth": 0
+        },
+        {
+          "text": "Maîtriser les flux d'information et faciliter les enquêtes",
+          "depth": 0
+        },
+        {
+          "text": "Conservée au moins 5 ans",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-5-1",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-5-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Liste de surveillance (PSI)",
+      "question": "Dans « Listes », que faut-il retenir sur « Liste de surveillance (PSI) » ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Émetteurs sur lesquels [ … ]",
+        "Conservée [ ___ ]"
+      ],
+      "context": "Abus de marché (MAR) › Listes",
+      "bullets": [
+        {
+          "text": "Émetteurs sur lesquels le PSI a une information privilégiée",
+          "depth": 0
+        },
+        {
+          "text": "Conservée 5 ans",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-5-2",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-5-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Liste d'interdiction (PSI)",
+      "question": "Dans « Listes », que faut-il retenir sur « Liste d'interdiction (PSI) » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Émetteurs pour [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Listes",
+      "bullets": [
+        {
+          "text": "Émetteurs pour lesquels l'activité est restreinte",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-6",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-6",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Déclaration de soupçon",
+      "question": "Quels sont les points essentiels à retenir sur « Déclaration de soupçon » (Abus de marché) ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "À l…",
+        "Obligatoire et [ … ]",
+        "En cas de [ … ]",
+        "Signal type : opérations [ … (7 mots) ]",
+        "Salarié de [ … ]"
+      ],
+      "context": "Abus de marché (MAR)",
+      "bullets": [
+        {
+          "text": "À l'AMF",
+          "depth": 0
+        },
+        {
+          "text": "Obligatoire et sans retard",
+          "depth": 0
+        },
+        {
+          "text": "En cas de raisons sérieuses de soupçonner un délit d'initié ou une manipulation",
+          "depth": 0
+        },
+        {
+          "text": "Signal type : opérations inhabituelles juste avant une annonce publique",
+          "depth": 0
+        },
+        {
+          "text": "Salarié de bonne foi non sanctionné",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-3-0-0-6-3",
+      "kind": "precise",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-6-3",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Signal type",
+      "question": "Dans « Déclaration de soupçon », que faut-il retenir sur : « Signal type » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Signal type : opérations [ … (7 mots) ]"
+      ],
+      "context": "Abus de marché (MAR) › Déclaration de soupçon",
+      "bullets": [
+        {
+          "text": "opérations inhabituelles juste avant une annonce publique",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-7-0",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-7-0",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Front running",
+      "question": "Dans « Pratiques répréhensibles », que faut-il retenir sur « Front running » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Passer avant [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Pratiques répréhensibles",
+      "bullets": [
+        {
+          "text": "Passer avant des ordres clients en attente",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-7-1",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-7-1",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Late trading",
+      "question": "Dans « Pratiques répréhensibles », que faut-il retenir sur « Late trading » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Ordre accepté après [ … ]",
+        "Contrôlé par [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Pratiques répréhensibles",
+      "bullets": [
+        {
+          "text": "Ordre accepté après l'heure limite de centralisation de l'OPC",
+          "depth": 0
+        },
+        {
+          "text": "Contrôlé par le centralisateur",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "3-0-0-7-2",
+      "kind": "synth",
+      "m": 3,
+      "i": 0,
+      "modName": "Abus de marché",
+      "mapTitle": "Abus de marché",
+      "nodeId": "0-7-2",
+      "catA": true,
+      "catC": false,
+      "catCOnly": false,
+      "prompt": "Market timing",
+      "question": "Dans « Pratiques répréhensibles », que faut-il retenir sur « Market timing » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Arbitrage sur [ … ]",
+        "Exploite l'écart entre [ … ]"
+      ],
+      "context": "Abus de marché (MAR) › Pratiques répréhensibles",
+      "bullets": [
+        {
+          "text": "Arbitrage sur la valeur liquidative d'un fonds",
+          "depth": 0
+        },
+        {
+          "text": "Exploite l'écart entre la VL et la valeur de marché",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m04-q1",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quels sont les trois critères cumulatifs qui définissent une « information privilégiée » au sens du règlement MAR sur les abus de marché ?",
+      "o": [
+        "Elle est publique, estimative et ancienne",
+        "Elle est précise, non publique et susceptible d'influencer de façon sensible le cours d'un instrument financier",
+        "Elle provient exclusivement d'un dirigeant salarié et concerne une action du CAC 40",
+        "Elle est confidentielle, chiffrée et vieille de moins de 48 heures"
+      ],
+      "a": 1,
+      "e": "Au sens du règlement MAR (applicable dans tout l'Espace économique européen), une information privilégiée est une information précise, non publique et capable d'influencer sensiblement le cours."
+    },
+    {
+      "id": "amf-m04-q2",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les deux grandes familles d'abus de marché encadrées par le règlement européen MAR ?",
+      "o": [
+        "Le blanchiment et le financement du terrorisme",
+        "Les opérations d'initiés (et divulgation illicite) et les manipulations de marché",
+        "Le démarchage abusif et le défaut de conseil",
+        "La fraude fiscale et la corruption"
+      ],
+      "a": 1,
+      "e": "Le règlement MAR vise deux familles d'abus de marché : les opérations d'initiés (utiliser ou recommander sur la base d'une information privilégiée) et les manipulations de marché (diffuser de fausses informations ou passer des ordres faussant l'offre/la demande)."
+    },
+    {
+      "id": "amf-m04-q3",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une simple tentative d'opération d'initié ou de manipulation de marché qui échoue est-elle sanctionnable ?",
+      "o": [
+        "Non, seul un abus effectivement réalisé et profitable est sanctionné",
+        "Oui, même une tentative ratée est sanctionnable et doit être déclarée à l'AMF",
+        "Non, si aucun ordre n'a été exécuté sur le marché",
+        "Oui, uniquement si le gain potentiel dépassait 100 000 €"
+      ],
+      "a": 1,
+      "e": "Au titre de MAR, même une tentative d'abus de marché qui échoue est sanctionnable et soumise à l'obligation de déclaration de soupçon à l'AMF."
+    },
+    {
+      "id": "amf-m04-q4",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Combien de temps une information privilégiée publiée par un émetteur doit-elle rester accessible en ligne sur son site internet ?",
+      "o": [
+        "Au moins 1 an",
+        "Au moins 3 ans",
+        "Au moins 5 ans",
+        "Au moins 10 ans"
+      ],
+      "a": 2,
+      "e": "L'émetteur doit publier l'information privilégiée (sauf report justifié par un intérêt légitime, ex. restructuration en cours) et la maintenir en ligne au moins 5 ans sur son site internet."
+    },
+    {
+      "id": "amf-m04-q5",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Pendant quelle durée minimale un émetteur doit-il conserver sa « liste d'initiés » recensant toutes les personnes ayant accès à une information privilégiée ?",
+      "o": [
+        "2 ans",
+        "3 ans",
+        "5 ans",
+        "10 ans"
+      ],
+      "a": 2,
+      "e": "La liste d'initiés tenue par l'émetteur (pour maîtriser les flux d'information et faciliter les enquêtes) doit être conservée au moins 5 ans."
+    },
+    {
+      "id": "amf-m04-q6",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "À quelle autorité doit être adressée une déclaration de soupçon d'opération d'initié ou de manipulation de marché ?",
+      "o": [
+        "À TRACFIN",
+        "À l'AMF, obligatoirement et sans retard",
+        "À l'ACPR sous 10 jours ouvrables",
+        "À la CNIL sous 72 heures"
+      ],
+      "a": 1,
+      "e": "Les soupçons d'abus de marché (ex. opérations inhabituelles juste avant une annonce publique) doivent être déclarés obligatoirement et sans retard à l'AMF (et non à TRACFIN, qui traite la LCB-FT). Un salarié de bonne foi n'est pas sanctionné."
+    },
+    {
+      "id": "amf-m04-q7",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En quoi consiste la pratique répréhensible appelée « front running » ?",
+      "o": [
+        "Accepter un ordre de souscription d'OPC après l'heure limite de centralisation",
+        "Passer un ordre pour son propre compte avant d'exécuter des ordres clients en attente dont on connaît l'impact sur le cours",
+        "Arbitrer un fonds en profitant du décalage entre sa valeur liquidative et la valeur de marché",
+        "Diffuser une rumeur infondée sur les réseaux sociaux"
+      ],
+      "a": 1,
+      "e": "Le front running consiste à passer devant des ordres clients en attente pour tirer profit de leur impact anticipé sur le marché."
+    },
+    {
+      "id": "amf-m04-q8",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle pratique répréhensible consiste à accepter un ordre sur un OPC après l'heure limite de centralisation afin de profiter d'une valeur liquidative déjà connue ou prévisible ?",
+      "o": [
+        "Le front running",
+        "Le late trading (contrôlé par le centralisateur)",
+        "Le market timing",
+        "Le sondage de marché"
+      ],
+      "a": 1,
+      "e": "Le late trading consiste à accepter un ordre après l'heure limite de centralisation de l'OPC (pratique contrôlée par le centralisateur), tandis que le market timing exploite l'écart entre la VL et la valeur de marché."
+    },
+    {
+      "id": "amf-m04-q9",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Un sondage de marché réalisé auprès d'investisseurs avant une opération financière constitue-t-il un abus de marché ?",
+      "o": [
+        "Oui, dans tous les cas",
+        "Non, s'il respecte des règles strictes encadrées par le règlement MAR (notamment accord préalable et traçabilité)",
+        "Oui, sauf s'il porte sur des obligations d'État",
+        "Non, car les informations communiquées ne sont jamais privilégiées"
+      ],
+      "a": 1,
+      "e": "Un sondage de marché ne constitue pas un abus de marché lorsqu'il respecte le cadre strict de MAR (accord préalable des investisseurs sondés et enregistrement)."
+    },
+    {
+      "id": "amf-m04-q10",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est l'objectif principal des listes d'initiés ?",
+      "o": [
+        "Répertorier les personnes les plus compétentes dans le domaine",
+        "Fournir des fichiers de clients potentiels aux émetteurs",
+        "Apporter une meilleure maîtrise des flux d'information privilégiées et faciliter d'éventuelles enquêtes du régulateur"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q11",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qui doit figurer sur la liste d’initiés d’un émetteur, parmi les personnes agissant pour son compte ?",
+      "o": [
+        "Tous les collaborateurs",
+        "Toutes les personnes disposant d'informations privilégiées",
+        "Uniquement les analystes financiers actions"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q12",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Pendant combien de temps les listes d'initiés doivent-elles être conservées par les émetteurs ou toute personne agissant en leur nom ou pour leur compte?",
+      "o": [
+        "Pendant au moins trois ans après leur établissement ou leur mise à jour",
+        "Pendant au moins dix ans après leur établissement ou leur mise à jour",
+        "Pendant au moins cinq ans après leur établissement ou leur mise à jour"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q13",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Que risque un salarié qui alerte l'AMF lorsqu'il soupçonne une opération potentiellement constitutive d'un abus de marché ?",
+      "o": [
+        "Aucune sanction s'il agit de bonne foi",
+        "Un blâme prononcé par l'AMF si les faits ne sont pas avérés",
+        "Des poursuites pénales pour complicité"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q14",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'est-ce qu'une liste d'initiés ?",
+      "o": [
+        "Une liste de toutes les personnes ayant accès à des informations privilégiées sur des émetteurs",
+        "La liste globale du personnel du prestataire de services d'investissement",
+        "La liste de personnes expertes en marchés financiers"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q15",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Auprès de quelle autorité compétente est effectuée la déclaration de soupçon d'abus de marché ?",
+      "o": [
+        "La Banque de France",
+        "Le Groupe d'Action Financière (GAFI)",
+        "L'Autorité des Marchés Financiers (AMF)"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q16",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Toutes tentatives d'opérations d'initiés :",
+      "o": [
+        "Doivent être déclarées sans retard à la Banque de France",
+        "Ne doivent pas être déclarées tant que la transaction n'a pas eu lieu",
+        "Doivent être déclarées sans retard à l'AMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q17",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les émetteurs doivent conserver la liste d'initiés pour une période d'au moins :",
+      "o": [
+        "Cinq ans après son établissement ou sa mise à jour.",
+        "Dix ans après son établissement ou sa mise à jour.",
+        "Un an après son établissement ou sa mise à jour."
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q18",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la bonne définition du late trading ?",
+      "o": [
+        "Une opération de souscription ou de rachat transmise et acceptée au delà de l'heure limite mentionnée sur le prospectus de l'OPC",
+        "Une opération d'arbitrage entre un OPCVM actions et l'achat direct des titres le composant sur le marché des actions",
+        "Une opération de souscription effectuée par un investisseur étranger avec un fort décalage horaire"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q19",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le market timing correspond :",
+      "o": [
+        "A une opération d'arbitrage sur la valeur liquidative d'un fonds d'investissement",
+        "Au traitement des ordres collectés sur les parts d'un fonds d'investissement",
+        "Au processus de valorisation de parts de fonds d'investissement"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q20",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quelle situation se produit une opération d'initié lorsqu'une personne détient une information privilégiée ?",
+      "o": [
+        "Lorsque cette personne déclare à l'AMF détenir une information privilégiée qui pourrait impacter la cotation des instruments financiers de l'émetteur concerné",
+        "Lorsque cette personne fait usage de cette information en acquérant ou en cédant des instruments financiers auxquels cette information se rapporte",
+        "Lorsque cette personne s'abstient de toute transaction sur instruments financiers pendant trois mois"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q21",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Combien de temps, au minimum, tout émetteur doit-il afficher et conserver sur son site internet toutes les informations privilégiées qu'il est tenu de publier?",
+      "o": [
+        "Cinq ans",
+        "Dix ans",
+        "Trois ans"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q22",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une personne qui vend ou achète des actions d'une société cotée, pour elle-même ou pour un tiers, car elle a eu connaissance d'une information encore confidentielle grâce à sa profession, réalise :",
+      "o": [
+        "Une diffusion de fausse information",
+        "Un délit d'initié",
+        "Une manipulation de cours"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q23",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "A quel moment le PSI doit-il effectuer une déclaration de transaction suspecte à l'AMF ?",
+      "o": [
+        "Dans un délai de trois mois maximum après la découverte de l´opération suspecte",
+        "Uniquement si une procédure judiciaire est entamée",
+        "Dès lors qu'il a des raisons manifestes de soupçonner un délit d'initié ou une manipulation de cours"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q24",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La communication d'informations, avant l'annonce d'une transaction, par un émetteur coté à des investisseurs éventuels est-elle systématiquement constitutive d'un abus de marché ?",
+      "o": [
+        "Oui, il s'agit d'un manquement d'initié",
+        "Non, s'il s'agit d'un sondage de marché dans le respect de règles contraignantes",
+        "Oui, il s'agit d'une manipulation de cours"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q25",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Pour parer les risques de late trading, quel acteur doit s'assurer du respect de la date et de l'heure limite de centralisation des ordres de souscription et de rachat mentionnées dans le prospectus ?",
+      "o": [
+        "L'Autorité des Marchés Financiers (AMF)",
+        "L'Autorité de Contrôle Prudentiel et de Résolution (ACPR)",
+        "Le centralisateur"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q26",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle opération réalisée par un client pourrait constituer une opération suspecte en matière d'abus de marché ?",
+      "o": [
+        "Plusieurs transactions inhabituelles pour le client sur un instrument financier, avant la diffusion d'une information au public, sur les titres d'une société cotée",
+        "Le client a ouvert un livret A pour y placer une somme d'argent résultant de la vente d'instruments financiers",
+        "Après avoir suivi les conseils de sa banque, le client a investi une somme d'argent dans différents instruments financiers"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q27",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas une recommandation relève-t-elle du délit d'initié ?",
+      "o": [
+        "Dans le cas d'une recommandation publiée dans des journaux spécialisés de faible diffusion",
+        "Dans le cas d'une publication dans une lettre de recommandation boursière réservée à ses abonnés",
+        "Dans le cas d'une recommandation fondée sur une information privilégiée"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q28",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une déclaration à l'AMF sur une potentielle opération d'abus de marché doit être réalisée dès lors :",
+      "o": [
+        "Qu'il y a suspicion de délit d'initié ou de manipulation de cours",
+        "Qu'elle implique des clients qui ne sont pas ressortissants de l'UE",
+        "Qu'elle implique des clients dont la valeur du portefeuille-titres dépasse 1 000 000 euros"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q29",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le market timing est l'opération qui consiste à :",
+      "o": [
+        "Fermer le marché à la clôture",
+        "Tirer profit d'un décalage entre la valeur comptable et la valeur de marché d'un fonds",
+        "Transmettre un ordre après l'heure limite inscrite sur le prospectus"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q30",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'il existe un soupçon d'abus de marché, une déclaration doit être effectuée :",
+      "o": [
+        "Obligatoirement et sans retard",
+        "Obligatoirement dans les 45 jours qui suivent",
+        "Dès que le client soupçonné est averti"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q31",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Au sein d'une société émettrice, qui peut être considéré comme une personne \"initiée\" au sens de la règlementation applicable aux abus de marché ?",
+      "o": [
+        "Uniquement le dirigeant de la société",
+        "Uniquement le dirigeant et le commissaire aux comptes de la société",
+        "Toute personne disposant dans l'exercice de sa profession ou de ses fonctions d'une information privilégiée, qu'elle soit salariée ou non"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q32",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel objectif poursuit, notamment, la règlementation \"abus de marché\" ?",
+      "o": [
+        "Préserver l'intégrité des marchés",
+        "Augmenter la volatilité des marchés",
+        "Assurer la liquidité des marchés"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q33",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L'AMF considère le market timing et le late trading comme des pratiques :",
+      "o": [
+        "Saines",
+        "Répréhensibles",
+        "Neutres"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q34",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le front running consiste pour un membre de marché :",
+      "o": [
+        "A transmettre des ordres à haute fréquence sur les marchés financiers",
+        "A exploiter abusivement des informations ayant trait aux ordres de clients en attente d'exécution",
+        "A transmettre des informations trompeuses sur les émetteurs pour agir sur le cours des actions émises"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q35",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle proposition, parmi les suivantes, est une manipulation de marché?",
+      "o": [
+        "La mise en place d'une convention de liquidité conclue avec un prestataire",
+        "Les opérations d'initiés",
+        "La diffusion de fausses informations"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q36",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le périmètre géographique dans lequel s'applique la réglementation \"Abus de marché\" ?",
+      "o": [
+        "Les pays membres de l'OCDE (Organisation de coopération et de développement économique)",
+        "Les pays du G20",
+        "Les pays membres de l'Espace économique européen"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q37",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les abus de marché peuvent être :",
+      "o": [
+        "Des opérations de blanchiment",
+        "Des manipulations de marché et des opérations d'initiés",
+        "Des fraudes fiscales"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q38",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "L'opération d'arbitrage qui consiste à tirer profit d'un écart entre la valeur comptable d'un fonds et sa valeur de marché est dénommée :",
+      "o": [
+        "Du \"gap financing\"",
+        "Du \"gap trading\"",
+        "Du \"market timing\""
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q39",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les définitions suivantes, laquelle correspond à celle d'une information privilégiée ?",
+      "o": [
+        "Une information concernant un émetteur, détenue par les membres de ses organes délibérants et de ses organes exécutifs",
+        "Une information précise qui n'a pas été rendue publique, et qui, si elle était rendue publique, serait susceptible d'avoir une influence sensible sur le cours des instruments financiers qui lui sont liés",
+        "Une information publique susceptible d'avoir une influence sensible sur le cours d'un instrument financier"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q40",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les opérations suivantes laquelle peut être considérée comme une manipulation de cours ?",
+      "o": [
+        "Diffuser sur son site une recommandation à la vente issue d'un cabinet de recherche financière tout en vendant à découvert le titre",
+        "Utiliser des informations privilégiées pour prendre une position sur un titre avant que son cours n'augmente",
+        "Emettre des ordres donnant des indications fausses sur l'offre ou la demande d'un instrument financier"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q41",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel agissement parmi les suivants est susceptible d'être sanctionné dans le cadre de la règlementation sur les abus de marchés ?",
+      "o": [
+        "L'utilisation de transactions de gré à gré à des fins de blanchiment",
+        "Faire paraitre un avis personnel sur l'opportunité d 'acheter ou de vendre une valeur publiée sur un blog d'investisseurs",
+        "Une tentative échouée d'abus de marché"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q42",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La liste d'interdiction, établie par le PSI dans le cadre de la réglementation \"Abus de marché\", recense :",
+      "o": [
+        "Les délits boursiers",
+        "Les émetteurs ou les instruments financiers pour lesquels le PSI doit restreindre ses activités",
+        "Les manquements sanctionnés par l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q43",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La Règlementation \"Abus de marché\" vise à prévenir les abus de marché afin de :",
+      "o": [
+        "Limiter le volume d'achat d'actions sur un marché règlementé",
+        "Protéger les investisseurs uniquement sur les marchés règlementés",
+        "Garantir l’intégrité des marchés financiers de l’Union Européenne et d’accroître la protection des investisseurs et leur confiance dans ces marchés"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q44",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans quel cas un établissement de crédit peut-il différer la publication d'une information privilégiée ?",
+      "o": [
+        "Pour se protéger d'une OPA",
+        "Pour ne pas faire chuter son cours de bourse",
+        "En évoquant un intérêt légitime pour ne pas être lésé"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m04-q45",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Un établissement de crédit menant des négociations de restructuration importante doit-il sans en attendre la conclusion publier cette information privilégiée?",
+      "o": [
+        "Il peut différer la publication pendant les deux premiers mois de la négociation",
+        "Il doit publier dès le début des négociations en application de la directive abus de marché",
+        "Il peut différer la publication si le résultat de l'opération risque de s'en trouver faussé"
+      ],
+      "a": 2,
+      "e": ""
+    }
+  ],
+  "formulas": []
+}

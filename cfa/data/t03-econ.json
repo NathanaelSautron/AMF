@@ -1,0 +1,448 @@
+{
+  "id": "t03-econ",
+  "index": 2,
+  "number": 3,
+  "name": "Economics",
+  "session": 1,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "map",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Structures de marché, cycles économiques, politiques monétaire et budgétaire, commerce international, balance des paiements et taux de change (parité des taux d'intérêt).",
+  "los": [
+    "Distinguer les 4 structures de marché (concurrence parfaite, concurrence monopolistique, oligopole, monopole) et leurs équilibres.",
+    "Analyser les phases du cycle économique et classer les indicateurs avancés, coïncidents et retardés.",
+    "Comparer les outils et limites de la politique monétaire (banque centrale) et de la politique budgétaire (multiplicateur fiscal).",
+    "Calculer les taux de change croisés et les cours à terme (forward exchange rates) via la parité couverte des taux d'intérêt."
+  ],
+  "maps": [
+    {
+      "t": "Cycles économiques, Politiques & Devises",
+      "r": [
+        "Macroéconomie & Devises",
+        [
+          [
+            "Structures de marché",
+            [
+              [
+                "Concurrence parfaite (P = MC, profit économique nul à LT)"
+              ],
+              [
+                "Concurrence monopolistique (différenciation, pub)"
+              ],
+              [
+                "Oligopole (interdépendance, Nash, Cournot)"
+              ],
+              [
+                "Monopole (barrières fortes, MR = MC, P > MC)"
+              ]
+            ]
+          ],
+          [
+            "Cycle économique",
+            [
+              [
+                "Expansion → Pic → Contraction → Creux"
+              ],
+              [
+                "Indicateurs avancés (permis de construire, actions, courbe des taux)"
+              ],
+              [
+                "Coïncidents (production industrielle, revenu personnel)"
+              ],
+              [
+                "Retardés (taux de chômage, durée du chômage, IPC services)"
+              ]
+            ]
+          ],
+          [
+            "Politiques économiques",
+            [
+              [
+                "Monétaire (taux directeurs, open market, réserves obligatoires)"
+              ],
+              [
+                "Limites monétaires : trappe à liquidité, déflation"
+              ],
+              [
+                "Budgétaire (dépenses publiques G, impôts T, multiplicateur)"
+              ],
+              [
+                "Effet d'éviction (crowding out) si taux montent"
+              ]
+            ]
+          ],
+          [
+            "Taux de change (FX)",
+            [
+              [
+                "Cotation Price/Base (ex. USD/EUR)"
+              ],
+              [
+                "Parité couverte : F/S = (1+r_price)/(1+r_base)"
+              ],
+              [
+                "Condition de Marshall-Lerner (élasticités commerce)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "cfa-t03-calc1",
+      "category": "Taux de change (FX)",
+      "title": "Calcul du cours de change à terme (Forward FX) à 1 an",
+      "prompt": "Le taux au comptant est S = 1,1000 USD/EUR. Le taux sans risque à 1 an est de 4,5 % en USD et de 3,0 % en EUR. Calculez le taux à terme sans arbitrage (F) à 1 an.",
+      "inputs": [
+        {
+          "label": "Spot S (USD/EUR)",
+          "value": "1,1000"
+        },
+        {
+          "label": "r_USD (devise prix)",
+          "value": "4,5 %"
+        },
+        {
+          "label": "r_EUR (devise base)",
+          "value": "3,0 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Identifier devise prix et devise base",
+          "detail": "Dans USD/EUR, USD est la devise de cotation (price currency, au numérateur) et EUR la devise de base (base currency, au dénominateur).",
+          "latex": "F = S \\times \\frac{1 + r_{\\text{USD}}}{1 + r_{\\text{EUR}}}"
+        },
+        {
+          "title": "Application numérique",
+          "detail": "F = 1,1000 × (1,045 / 1,030) = 1,1160 USD/EUR.",
+          "latex": "F = 1{,}1000 \\times \\frac{1{,}045}{1{,}030} = 1{,}1160\\text{ USD/EUR}"
+        }
+      ],
+      "answer": "1,1160 USD/EUR (l'EUR cote en report / forward premium de +160 pips)",
+      "trap": "La devise ayant le taux d'intérêt le plus ÉLEVÉ (ici USD) cote toujours en déport (forward discount) à terme."
+    },
+    {
+      "id": "cfa-t03-calc2",
+      "category": "Politique budgétaire",
+      "title": "Multiplicateur budgétaire avec impôt proportionnel",
+      "prompt": "Dans une économie où la propension marginale à consommer (MPC) est de 0,80 et le taux marginal d'imposition t de 25 %, quel est le multiplicateur des dépenses publiques ?",
+      "inputs": [
+        {
+          "label": "MPC (c)",
+          "value": "0,80"
+        },
+        {
+          "label": "Taux d'imposition t",
+          "value": "25 % (0,25)"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Propension marginale à consommer le revenu global",
+          "detail": "Chaque euro de revenu génère (1 − t) = 0,75 € de revenu disponible, dont 80 % est consommé : 0,80 × 0,75 = 0,60.",
+          "latex": "c(1 - t) = 0{,}80 \\times 0{,}75 = 0{,}60"
+        },
+        {
+          "title": "Multiplicateur budgétaire",
+          "detail": "k = 1 / (1 − 0,60) = 1 / 0,40 = 2,50.",
+          "latex": "k = \\frac{1}{1 - c(1 - t)} = \\frac{1}{0{,}40} = 2{,}50"
+        }
+      ],
+      "answer": "Multiplicateur = 2,50 (1 Md€ de dépenses publiques augmente le PIB d'équilibre de 2,5 Md€)",
+      "trap": "Oublier le facteur (1 − t) donnerait 1/(1−0,8)=5, ce qui surestimerait largement le multiplicateur."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t03-fc1",
+      "question": "Quand une entreprise en concurrence parfaite doit-elle cesser sa production (shutdown point) à court terme vs long terme ?",
+      "expectation": "Seuils de prix par rapport aux coûts moyens",
+      "clues": [
+        "Court terme : AVC · Long terme : ATC"
+      ],
+      "bullets": [
+        {
+          "text": "Court terme : si P < AVC (Average Variable Cost), fermer immédiatement car même les coûts variables ne sont pas couverts.",
+          "depth": 0
+        },
+        {
+          "text": "Long terme : si P < ATC (Average Total Cost), sortir du marché.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc2",
+      "question": "Citez 3 indicateurs avancés (leading indicators) du cycle économique.",
+      "expectation": "Indicateurs qui se retournent avant le PIB",
+      "clues": [
+        "Bourse · Immobilier · Taux"
+      ],
+      "bullets": [
+        {
+          "text": "Indice boursier (S&P 500), écart de taux (10 ans − taux court), permis de construire, nouvelles commandes industrielles, heures hebdomadaires manufacturières.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc3",
+      "question": "Pourquoi le taux de chômage est-il un indicateur retardé (lagging indicator) ?",
+      "expectation": "Comportement d'embauche des entreprises",
+      "clues": [
+        "Hésitation à embaucher dès le début de reprise"
+      ],
+      "bullets": [
+        {
+          "text": "En début de reprise, les entreprises commencent par augmenter les heures travaillées avant de recruter durablement ; le chômage ne recule donc qu'après le retournement du PIB.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc4",
+      "question": "Comment s'écrit l'identité macroéconomique reliant solde extérieur, épargne privée et déficit public ?",
+      "expectation": "Relation (X − M) = ...",
+      "clues": [
+        "(S − I) + (T − G)"
+      ],
+      "bullets": [
+        {
+          "text": "X − M = (S − I) + (T − G).",
+          "depth": 0
+        },
+        {
+          "text": "Un déficit commercial (X − M < 0) reflète un excès d'investissement sur l'épargne privée ou un déficit budgétaire (T − G < 0).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc5",
+      "question": "Qu'est-ce que l'effet d'éviction (crowding-out effect) en politique budgétaire ?",
+      "expectation": "Mécanisme via les taux d'intérêt",
+      "clues": [
+        "Emprunt public → hausse des taux → investissement privé"
+      ],
+      "bullets": [
+        {
+          "text": "Une relance financée par emprunt public accroît la demande de capitaux, fait monter les taux d'intérêt réels et réduit l'investissement privé.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc6",
+      "question": "En parité couverte des taux d'intérêt, une devise offrant un taux d'intérêt plus élevé cote-t-elle en report ou en déport à terme ?",
+      "expectation": "Sens du forward premium / discount",
+      "clues": [
+        "Absence d'arbitrage"
+      ],
+      "bullets": [
+        {
+          "text": "Elle cote en DÉPORT (forward discount) : l'écart de change à terme compense exactement le supplément d'intérêt.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "cfa-t03-q1",
+      "num": true,
+      "q": "Si le taux spot USD/EUR est de 1,1000, r_USD = 4,5 % et r_EUR = 3,0 % (1 an), quel est le taux à terme sans arbitrage à 1 an ?",
+      "o": [
+        "1,0842 USD/EUR",
+        "1,1160 USD/EUR",
+        "1,1330 USD/EUR"
+      ],
+      "a": 1,
+      "e": "F = 1,1000 × (1,045 / 1,030) = 1,1160 USD/EUR. Le dollar (taux plus élevé) se déprécie à terme face à l'euro."
+    },
+    {
+      "id": "cfa-t03-q2",
+      "num": true,
+      "q": "Avec une MPC de 0,80 et un taux marginal d'imposition de 25 %, quel est le multiplicateur budgétaire ?",
+      "o": [
+        "1,67",
+        "2,50",
+        "5,00"
+      ],
+      "a": 1,
+      "e": "k = 1 / [1 − 0,80 × (1 − 0,25)] = 1 / (1 − 0,60) = 2,50."
+    },
+    {
+      "id": "cfa-t03-q3",
+      "num": false,
+      "q": "À court terme, une firme en concurrence parfaite couvre ses coûts variables moyens (AVC) mais pas ses coûts totaux moyens (ATC). Quelle décision est rationnelle ?",
+      "o": [
+        "Poursuivre la production à court terme pour couvrir une partie des coûts fixes",
+        "Fermer immédiatement son usine",
+        "Augmenter son prix au-dessus du prix de marché"
+      ],
+      "a": 0,
+      "e": "Tant que P > AVC, chaque unité vendue contribue positivement à couvrir les coûts fixes engagés à court terme."
+    },
+    {
+      "id": "cfa-t03-q4",
+      "num": false,
+      "q": "Lequel de ces indicateurs est classé comme indicateur avancé (leading indicator) du cycle économique ?",
+      "o": [
+        "La durée moyenne du chômage",
+        "L'écart entre le taux souverain à 10 ans et le taux monétaire court (yield spread)",
+        "L'indice des prix à la consommation des services"
+      ],
+      "a": 1,
+      "e": "La pente de la courbe des taux (yield spread) anticipe les retournements du cycle ; la durée du chômage et l'IPC services sont des indicateurs retardés."
+    },
+    {
+      "id": "cfa-t03-q5",
+      "num": false,
+      "q": "Une situation de stagflation (inflation élevée + ralentissement du PIB) résulte typiquement d'un déplacement vers la gauche de :",
+      "o": [
+        "La courbe de demande agrégée (AD)",
+        "La courbe d'offre agrégée de court terme (SRAS)",
+        "La courbe d'offre agrégée de long terme vers la droite"
+      ],
+      "a": 1,
+      "e": "Un choc d'offre négatif (hausse brutale de l'énergie ou des salaires) déplace la SRAS vers la gauche : le niveau des prix monte tandis que le PIB réel recule."
+    },
+    {
+      "id": "cfa-t03-q6",
+      "num": false,
+      "q": "Lorsque les taux nominaux atteignent plancher proche de zéro et que les agents thésaurisent toute liquidité additionnelle, comment appelle-t-on cette limite de la politique monétaire ?",
+      "o": [
+        "L'effet d'éviction",
+        "La trappe à liquidité (liquidity trap)",
+        "La règle de Taylor"
+      ],
+      "a": 1,
+      "e": "Dans une trappe à liquidité, la demande de monnaie devient infiniment élastique : injecter de la monnaie ne fait plus baisser les taux ni repartir le crédit."
+    },
+    {
+      "id": "cfa-t03-q7",
+      "num": false,
+      "q": "Dans un régime de changes flottants avec forte mobilité des capitaux, une politique monétaire restrictive provoque généralement :",
+      "o": [
+        "Une appréciation de la devise nationale",
+        "Une dépréciation immédiate de la devise nationale",
+        "Aucun effet sur les flux de capitaux"
+      ],
+      "a": 0,
+      "e": "La hausse des taux d'intérêt attire les capitaux étrangers, accroît la demande de monnaie domestique et provoque son appréciation."
+    },
+    {
+      "id": "cfa-t03-q8",
+      "num": false,
+      "q": "Quelle structure de marché se caractérise par un petit nombre d'acteurs interdépendants dont les décisions stratégiques s'analysent en théorie des jeux ?",
+      "o": [
+        "La concurrence monopolistique",
+        "L'oligopole",
+        "La concurrence parfaite"
+      ],
+      "a": 1,
+      "e": "En oligopole, les barrières à l'entrée sont élevées et chaque acteur tient compte des réactions probables de ses concurrents (équilibre de Nash, Cournot)."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "cfa-fm-cirp",
+      "name": "Parité couverte des taux d'intérêt (Forward FX Rate)",
+      "tag": "Devises · FX",
+      "summary": "Détermine le taux de change à terme sans arbitrage à partir du cours spot et du différentiel de taux.",
+      "latex": "F_{P/B} = S_{P/B} \\times \\frac{1 + r_P}{1 + r_B}",
+      "vars": [
+        {
+          "sym": "S_{P/B}",
+          "desc": "Taux de change au comptant (Price / Base)"
+        },
+        {
+          "sym": "r_P",
+          "desc": "Taux d'intérêt de la devise de cotation (numérateur)"
+        },
+        {
+          "sym": "r_B",
+          "desc": "Taux d'intérêt de la devise de base (dénominateur)"
+        }
+      ],
+      "example": {
+        "given": "S = 1,1000 USD/EUR, r_USD = 4,5 %, r_EUR = 3,0 % (1 an).",
+        "calcLatex": "F = 1{,}1000 \\times \\frac{1{,}045}{1{,}030} = 1{,}1160\\text{ USD/EUR}",
+        "result": "1,1160 USD/EUR (l'EUR cote en report de +160 pips)."
+      },
+      "qcmIds": [
+        "cfa-t03-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-fmult",
+      "name": "Multiplicateur budgétaire (Fiscal Multiplier)",
+      "tag": "Politique budgétaire",
+      "summary": "Impact amplifié d'une variation de dépenses publiques G sur le PIB d'équilibre en présence d'impôt proportionnel.",
+      "latex": "k = \\frac{1}{1 - c(1 - t)}",
+      "vars": [
+        {
+          "sym": "c",
+          "desc": "Propension marginale à consommer (MPC)"
+        },
+        {
+          "sym": "t",
+          "desc": "Taux marginal d'imposition sur le revenu"
+        }
+      ],
+      "example": {
+        "given": "MPC c = 0,80 et taux d'imposition t = 25 %.",
+        "calcLatex": "k = \\frac{1}{1 - 0{,}80(1 - 0{,}25)} = \\frac{1}{0{,}40} = 2{,}50",
+        "result": "Multiplicateur = 2,50×."
+      },
+      "qcmIds": [
+        "cfa-t03-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-bop",
+      "name": "Identité macroéconomique épargne – investissement – solde extérieur",
+      "tag": "Macroéconomie",
+      "summary": "Relie directement le solde commercial aux déséquilibres d'épargne privée et de finances publiques.",
+      "latex": "X - M = (S - I) + (T - G)",
+      "vars": [
+        {
+          "sym": "X - M",
+          "desc": "Solde commercial (exportations nettes)"
+        },
+        {
+          "sym": "S - I",
+          "desc": "Capacité ou besoin de financement du secteur privé"
+        },
+        {
+          "sym": "T - G",
+          "desc": "Solde budgétaire public (impôts − dépenses)"
+        }
+      ],
+      "example": {
+        "given": "Épargne privée S = 22 %, Investissement I = 20 %, Déficit public T − G = −5 % du PIB.",
+        "calcLatex": "X - M = (22\\% - 20\\%) + (-5\\%) = -3\\%\\text{ du PIB}",
+        "result": "Déficit extérieur de −3 % du PIB (déficits jumeaux)."
+      },
+      "qcmIds": [
+        "cfa-t03-q5",
+        "cfa-t03-q7"
+      ]
+    }
+  ]
+}

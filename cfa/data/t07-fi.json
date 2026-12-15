@@ -1,0 +1,502 @@
+{
+  "id": "t07-fi",
+  "index": 6,
+  "number": 7,
+  "name": "Fixed Income",
+  "session": 2,
+  "weightLabel": "11–14 %",
+  "weightMid": 12.5,
+  "tabs": [
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Caractéristiques des obligations, valorisation (prix pied de coupon / coupon couru), courbe des taux (spot & forward), risque de taux (Duration & Convexity), titrisation (ABS/MBS) et risque de crédit.",
+  "los": [
+    "Valoriser une obligation, distinguer prix pied de coupon (flat price) et prix plein (full price) avec coupon couru.",
+    "Calculer les rendements (YTM, current yield, YTC) et extraire des taux forward à partir des taux spot.",
+    "Mesurer la sensibilité au risque de taux via Macaulay Duration, Modified Duration, Effective Duration et Convexity.",
+    "Analyser le risque de crédit (PD, LGD, spreads) et les structures de titrisation (tranchage, prepayment risk)."
+  ],
+  "maps": [],
+  "calculations": [
+    {
+      "id": "cfa-t07-calc1",
+      "category": "Valorisation obligataire",
+      "title": "Prix pied de coupon (Flat), Coupon couru et Prix plein (Full)",
+      "prompt": "Une obligation de nominal 1 000 € paie un coupon annuel de 6 % versé semestriellement (30 € par semestre). 60 jours se sont écoulés sur la période de 180 jours (base 30/360) et le prix coté pied de coupon (flat price) est de 980 €. Calculez le coupon couru et le prix plein.",
+      "inputs": [
+        {
+          "label": "Coupon semestriel",
+          "value": "30 €"
+        },
+        {
+          "label": "Fraction écoulée (t/T)",
+          "value": "60 / 180 jours"
+        },
+        {
+          "label": "Flat price",
+          "value": "980 €"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Calcul du coupon couru (Accrued Interest)",
+          "detail": "AI = 30 × (60 / 180) = 10,00 €.",
+          "latex": "\\text{AI} = 30 \\times \\frac{60}{180} = 10{,}00\\text{ €}"
+        },
+        {
+          "title": "Prix plein (Full / Dirty Price)",
+          "detail": "Full Price = Flat Price + AI = 980 + 10 = 990,00 €.",
+          "latex": "\\text{Full Price} = 980 + 10 = 990{,}00\\text{ €}"
+        }
+      ],
+      "answer": "Coupon couru = 10 € · Full Price = 990 € (montant réellement payé par l'acheteur)",
+      "trap": "Les marchés cotent le Flat Price (clean) pour éviter un saut artificiel du prix le jour du détachement du coupon, mais l'acheteur règle le Full Price."
+    },
+    {
+      "id": "cfa-t07-calc2",
+      "category": "Risque de taux",
+      "title": "Variation de prix estimée par Modified Duration & Convexity",
+      "prompt": "Une obligation a une Modified Duration de 6,5 et une Convexity annuelle de 50. Si son YTM augmente brutalement de +100 bps (+1 %), quelle est la variation de prix estimée ?",
+      "inputs": [
+        {
+          "label": "Modified Duration",
+          "value": "6,5"
+        },
+        {
+          "label": "Convexity",
+          "value": "50"
+        },
+        {
+          "label": "Δy",
+          "value": "+0,01 (+100 bps)"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Effet premier ordre (Duration)",
+          "detail": "−ModDur × Δy = −6,5 × 0,01 = −6,50 %.",
+          "latex": "-\\text{ModDur} \\times \\Delta y = -6{,}5 \\times 0{,}01 = -6{,}50\\%"
+        },
+        {
+          "title": "Correction second ordre (Convexity)",
+          "detail": "+½ × Convexity × (Δy)² = 0,5 × 50 × 0,0001 = +0,25 %.",
+          "latex": "+\\frac{1}{2}(50)(0{,}01)^2 = +0{,}25\\%"
+        },
+        {
+          "title": "Variation totale estimée",
+          "detail": "−6,50 % + 0,25 % = −6,25 %.",
+          "latex": "\\Delta P / P \\approx -6{,}50\\% + 0{,}25\\% = -6{,}25\\%"
+        }
+      ],
+      "answer": "−6,25 %",
+      "trap": "Pour une obligation classique sans option, la convexité est toujours POSITIVE : elle amortit la baisse quand les taux montent et amplifie la hausse quand les taux baissent."
+    },
+    {
+      "id": "cfa-t07-calc3",
+      "category": "Courbe des taux",
+      "title": "Taux forward 1y1y à partir des taux spot",
+      "prompt": "Le taux zéro-coupon (spot) à 1 an est S1 = 3,00 % et le taux spot à 2 ans est S2 = 4,00 %. Calculez le taux forward 1 an dans 1 an (1y1y).",
+      "inputs": [
+        {
+          "label": "Spot 1 an (S1)",
+          "value": "3,00 %"
+        },
+        {
+          "label": "Spot 2 ans (S2)",
+          "value": "4,00 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Condition d'absence d'arbitrage",
+          "detail": "(1 + S2)² = (1 + S1)(1 + f_1,1).",
+          "latex": "(1{,}04)^2 = (1{,}03)(1 + f_{1,1})"
+        },
+        {
+          "title": "Résolution",
+          "detail": "f_1,1 = (1,0816 / 1,03) − 1 = 5,01 %.",
+          "latex": "f_{1,1} = \\frac{1{,}04^2}{1{,}03} - 1 = 5{,}01\\%"
+        }
+      ],
+      "answer": "f(1,1) = 5,01 %",
+      "trap": "Quand la courbe spot est croissante (S2 > S1), la courbe forward se situe toujours AU-DESSUS de la courbe spot (f_1,1 > S2)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t07-fc1",
+      "question": "Comment varie la Duration d'une obligation lorsque (1) le coupon baisse, (2) la maturité augmente, (3) le YTM baisse ?",
+      "expectation": "Sens de variation dans les 3 cas",
+      "clues": [
+        "Plus les flux sont lointains, plus la duration monte"
+      ],
+      "bullets": [
+        {
+          "text": "Coupon plus faible → Duration PLUS ÉLEVÉE (un zéro-coupon a MacDur = Maturité).",
+          "depth": 0
+        },
+        {
+          "text": "Maturité plus longue → Duration généralement plus élevée.",
+          "depth": 0
+        },
+        {
+          "text": "YTM plus faible → Duration plus élevée (poids relatif plus fort des flux lointains).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc2",
+      "question": "Pourquoi utiliser l'Effective Duration plutôt que la Modified Duration pour une obligation callable (remboursable par anticipation) ?",
+      "expectation": "Dépendance des flux futurs aux taux",
+      "clues": [
+        "Les flux changent quand les taux baissent"
+      ],
+      "bullets": [
+        {
+          "text": "La Modified Duration suppose des flux fixes ; pour une obligation callable/putable ou un MBS, les flux dépendent des taux → il faut l'Effective Duration (calculée sur la courbe benchmark).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc3",
+      "question": "Qu'est-ce que la convexité négative (negative convexity) sur une obligation callable ?",
+      "expectation": "Comportement du prix quand les taux baissent",
+      "clues": [
+        "Plafonnement au prix de rappel (call price)"
+      ],
+      "bullets": [
+        {
+          "text": "Quand les taux baissent fortement, l'émetteur a intérêt à exercer son option de rappel : la hausse du prix de l'obligation est plafonnée près du call price (convexité négative).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc4",
+      "question": "Qu'est-ce que le Duration Gap et comment relie-t-il risque de prix et risque de réinvestissement ?",
+      "expectation": "Formule Macaulay Duration − Horizon d'investissement",
+      "clues": [
+        "Gap > 0 : risque de hausse des taux domine"
+      ],
+      "bullets": [
+        {
+          "text": "Duration Gap = Macaulay Duration − Horizon d'investissement.",
+          "depth": 0
+        },
+        {
+          "text": "Si Gap > 0 (horizon < MacDur) : risque de prix domine (sensible à une hausse des taux). Si Gap < 0 : risque de réinvestissement domine (sensible à une baisse des taux).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc5",
+      "question": "Quelle est la relation entre Expected Loss, Probability of Default (PD) et Loss Given Default (LGD) ?",
+      "expectation": "Équation crédit fondamentale",
+      "clues": [
+        "LGD = 1 − Recovery Rate"
+      ],
+      "bullets": [
+        {
+          "text": "Expected Loss = PD × LGD = PD × (1 − Recovery Rate).",
+          "depth": 0
+        },
+        {
+          "text": "En approximation de premier ordre, Credit Spread ≈ PD × LGD.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc6",
+      "question": "À quel prix cote une obligation lorsque son taux de coupon est inférieur à son YTM ?",
+      "expectation": "Pair / Décote / Prime",
+      "clues": [
+        "Coupon < YTM"
+      ],
+      "bullets": [
+        {
+          "text": "Sous le pair (at a discount) : le rendement actuariel est complété par le gain en capital jusqu'au remboursement au pair.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc7",
+      "question": "Quelle différence entre G-spread, I-spread et Z-spread ?",
+      "expectation": "Référence utilisée par chaque spread",
+      "clues": [
+        "Souverain · Swap · Courbe zéro-coupon complète"
+      ],
+      "bullets": [
+        {
+          "text": "G-spread : écart de YTM vs obligation souveraine de même maturité.",
+          "depth": 0
+        },
+        {
+          "text": "I-spread : écart de YTM vs taux swap.",
+          "depth": 0
+        },
+        {
+          "text": "Z-spread : écart constant ajouté à chaque taux spot de la courbe zéro-coupon pour retrouver le prix de marché.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t07-fc8",
+      "question": "Comment fonctionne la subordination (credit tranching) dans une titrisation (ABS) ?",
+      "expectation": "Absorption des pertes",
+      "clues": [
+        "Equity tranche en première ligne"
+      ],
+      "bullets": [
+        {
+          "text": "Les pertes de crédit sont absorbées d'abord par la tranche subordonnée / equity, puis mezzanine, protégeant ainsi la tranche senior (rehaussement de crédit interne).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "cfa-t07-q1",
+      "num": true,
+      "q": "Une obligation de Modified Duration 6,5 et Convexity 50 subit une hausse de son YTM de +100 bps. Quelle est sa variation de prix estimée ?",
+      "o": [
+        "−6,75 %",
+        "−6,50 %",
+        "−6,25 %"
+      ],
+      "a": 2,
+      "e": "ΔP/P ≈ −6,5(0,01) + 0,5(50)(0,01²) = −6,50 % + 0,25 % = −6,25 %."
+    },
+    {
+      "id": "cfa-t07-q2",
+      "num": true,
+      "q": "Si le taux spot à 1 an est de 3,00 % et le taux spot à 2 ans de 4,00 %, quel est le taux forward 1y1y sans arbitrage ?",
+      "o": [
+        "3,50 %",
+        "4,50 %",
+        "5,01 %"
+      ],
+      "a": 2,
+      "e": "f(1,1) = (1,04² / 1,03) − 1 = 5,01 %."
+    },
+    {
+      "id": "cfa-t07-q3",
+      "num": true,
+      "q": "Une obligation (coupon 6 % semestriel, nominal 1 000 €) cote 980 € pied de coupon après 60 jours écoulés sur une période de 180 jours. Quel prix plein paie l'acheteur ?",
+      "o": [
+        "980 €",
+        "990 €",
+        "1 010 €"
+      ],
+      "a": 1,
+      "e": "Coupon semestriel = 30 € ; coupon couru = 30 × (60/180) = 10 € ; prix plein = 980 + 10 = 990 €."
+    },
+    {
+      "id": "cfa-t07-q4",
+      "num": false,
+      "q": "Pour mesurer la sensibilité aux taux d'une obligation callable, quelle mesure est la plus appropriée ?",
+      "o": [
+        "Macaulay Duration",
+        "Modified Duration",
+        "Effective Duration"
+      ],
+      "a": 2,
+      "e": "L'Effective Duration intègre le fait que les flux futurs changent lorsque les taux varient (exercice de l'option de rappel)."
+    },
+    {
+      "id": "cfa-t07-q5",
+      "num": false,
+      "q": "Un investisseur a un horizon de 4 ans et détient une obligation de Macaulay Duration égale à 7 ans. Quel risque domine si les taux bougent immédiatement ?",
+      "o": [
+        "Le risque de prix (en cas de hausse des taux)",
+        "Le risque de réinvestissement (en cas de baisse des taux)",
+        "Les deux risques s'annulent exactement"
+      ],
+      "a": 0,
+      "e": "Duration Gap = 7 − 4 = +3 > 0 : l'horizon est inférieur à la Macaulay Duration, le risque de baisse de prix en cas de hausse des taux domine."
+    },
+    {
+      "id": "cfa-t07-q6",
+      "num": false,
+      "q": "Parmi trois obligations de même maturité et même YTM, laquelle a la Macaulay Duration la plus élevée ?",
+      "o": [
+        "L'obligation à coupon de 8 %",
+        "L'obligation à coupon de 4 %",
+        "L'obligation zéro-coupon"
+      ],
+      "a": 2,
+      "e": "Un zéro-coupon concentre 100 % de ses flux à l'échéance finale : sa Macaulay Duration égale exactement sa maturité (maximum possible)."
+    },
+    {
+      "id": "cfa-t07-q7",
+      "num": false,
+      "q": "Que reflète l'Option-Adjusted Spread (OAS) comparé au Z-spread pour une obligation callable ?",
+      "o": [
+        "OAS < Z-spread (car on retire la valeur de l'option de rappel vendue à l'émetteur)",
+        "OAS > Z-spread",
+        "OAS = Z-spread toujours"
+      ],
+      "a": 0,
+      "e": "Z-spread = OAS + coût de l'option de rappel pour l'investisseur. Retirer l'option donne un OAS inférieur au Z-spread."
+    },
+    {
+      "id": "cfa-t07-q8",
+      "num": true,
+      "q": "Une obligation corporate a une probabilité de défaut annuelle de 2 % et un taux de recouvrement (Recovery Rate) de 40 %. Quelle est sa perte attendue (Expected Loss) ?",
+      "o": [
+        "0,80 %",
+        "1,20 %",
+        "2,00 %"
+      ],
+      "a": 1,
+      "e": "LGD = 1 − 40 % = 60 % ; Expected Loss = PD × LGD = 2 % × 60 % = 1,20 %."
+    },
+    {
+      "id": "cfa-t07-q9",
+      "num": false,
+      "q": "Lors d'une baisse rapide des taux hypothécaires, quel risque pèse sur les détenteurs de Mortgage-Backed Securities (MBS) ?",
+      "o": [
+        "Le risque de remboursement anticipé (contraction risk)",
+        "Le risque d'allongement de durée (extension risk)",
+        "La disparition du coupon"
+      ],
+      "a": 0,
+      "e": "Quand les taux baissent, les emprunteurs refinancent leurs prêts immobiliers : le capital est remboursé plus tôt et doit être réinvesti à des taux plus bas (contraction risk)."
+    },
+    {
+      "id": "cfa-t07-q10",
+      "num": false,
+      "q": "Comment une hausse de la fréquence des coupons affecte-t-elle le prix d'une obligation cotant au pair à taux nominal identique ?",
+      "o": [
+        "Elle n'affecte jamais l'EAR",
+        "À taux de coupon supérieur au YTM, une obligation cote toujours au-dessus du pair (at a premium)",
+        "Elle rend la convexité négative"
+      ],
+      "a": 1,
+      "e": "Dès que le taux de coupon excède le YTM exigé par le marché, l'obligation se négocie avec une prime au-dessus du pair."
+    }
+  ],
+  "formulas": [
+    {
+      "id": "cfa-fm-durconv",
+      "name": "Variation de prix obligataire (Modified Duration + Convexity)",
+      "tag": "Risque de taux · Clé",
+      "summary": "Approxime la variation en pourcentage du prix d'une obligation face à un choc parallèle de rendement Δy.",
+      "latex": "\\frac{\\Delta P}{P} \\approx -\\text{ModDur} \\cdot \\Delta y + \\frac{1}{2} \\cdot \\text{Convexity} \\cdot (\\Delta y)^2 \\qquad\\text{avec}\\quad \\text{ModDur} = \\frac{\\text{MacDur}}{1 + y/m}",
+      "vars": [
+        {
+          "sym": "\\text{ModDur}",
+          "desc": "Modified Duration annuelle"
+        },
+        {
+          "sym": "\\text{Convexity}",
+          "desc": "Convexité annuelle (courbure prix/rendement)"
+        },
+        {
+          "sym": "\\Delta y",
+          "desc": "Variation du YTM en décimal (ex. +100 bps = +0,01)"
+        }
+      ],
+      "example": {
+        "given": "ModDur = 6,5, Convexity = 50, hausse de taux Δy = +100 bps (+0,01).",
+        "calcLatex": "\\frac{\\Delta P}{P} \\approx -6{,}5(0{,}01) + 0{,}5(50)(0{,}01)^2 = -6{,}50\\% + 0{,}25\\% = -6{,}25\\%",
+        "result": "Baisse de prix estimée à −6,25 %."
+      },
+      "qcmIds": [
+        "cfa-t07-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-ai",
+      "name": "Prix plein (Full Price) et Coupon couru (Accrued Interest)",
+      "tag": "Valorisation",
+      "summary": "Relie le prix coté pied de coupon (Flat Price) au montant effectivement payé par l'acheteur entre deux coupons.",
+      "latex": "\\text{Full Price} = \\text{Flat Price} + \\text{AI} \\qquad;\\qquad \\text{AI} = C_{\\text{période}} \\times \\frac{t}{T}",
+      "vars": [
+        {
+          "sym": "C_{\\text{période}}",
+          "desc": "Montant du coupon de la période en cours"
+        },
+        {
+          "sym": "t / T",
+          "desc": "Jours écoulés depuis le dernier coupon / durée de la période"
+        }
+      ],
+      "example": {
+        "given": "Coupon semestriel 30 €, 60/180 jours écoulés, Flat Price = 980 €.",
+        "calcLatex": "\\text{AI} = 30 \\times \\frac{60}{180} = 10\\text{ €} \\Rightarrow \\text{Full Price} = 980 + 10 = 990\\text{ €}",
+        "result": "Full Price = 990 €."
+      },
+      "qcmIds": [
+        "cfa-t07-q3"
+      ]
+    },
+    {
+      "id": "cfa-fm-fwd",
+      "name": "Extraction d'un taux Forward à partir des taux Spot",
+      "tag": "Courbe des taux",
+      "summary": "Relation d'absence d'arbitrage entre un placement long au taux spot et une succession de placements courts + forward.",
+      "latex": "(1 + S_2)^2 = (1 + S_1)(1 + f_{1,1}) \\implies f_{1,1} = \\frac{(1 + S_2)^2}{1 + S_1} - 1",
+      "vars": [
+        {
+          "sym": "S_1, S_2",
+          "desc": "Taux zéro-coupon (spot) à 1 an et à 2 ans"
+        },
+        {
+          "sym": "f_{1,1}",
+          "desc": "Taux forward à 1 an commençant dans 1 an (1y1y)"
+        }
+      ],
+      "example": {
+        "given": "S1 = 3,00 %, S2 = 4,00 %.",
+        "calcLatex": "f_{1,1} = \\frac{1{,}04^2}{1{,}03} - 1 = 5{,}01\\%",
+        "result": "Taux forward 1y1y = 5,01 %."
+      },
+      "qcmIds": [
+        "cfa-t07-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-credit",
+      "name": "Perte attendue de crédit (Expected Loss)",
+      "tag": "Risque de crédit",
+      "summary": "Estime la perte moyenne annuelle liée au défaut et constitue l'approximation de premier ordre du spread de crédit.",
+      "latex": "\\text{EL} = \\text{PD} \\times \\text{LGD} = \\text{PD} \\times (1 - \\text{Recovery Rate})",
+      "vars": [
+        {
+          "sym": "\\text{PD}",
+          "desc": "Probability of Default (probabilité de défaut)"
+        },
+        {
+          "sym": "\\text{LGD}",
+          "desc": "Loss Given Default (perte en cas de défaut = 1 − taux de recouvrement)"
+        }
+      ],
+      "example": {
+        "given": "PD = 2 %, Recovery Rate = 40 % (donc LGD = 60 %).",
+        "calcLatex": "\\text{EL} = 2\\% \\times (1 - 0{,}40) = 1{,}20\\%",
+        "result": "Perte attendue = 1,20 % (≈ 120 bps)."
+      },
+      "qcmIds": [
+        "cfa-t07-q8"
+      ]
+    }
+  ]
+}
