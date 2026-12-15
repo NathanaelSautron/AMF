@@ -879,58 +879,57 @@ html.fp-fx-off .fp-cursor-dot {
 }
 
 .fp-cursor-dot.fp-cursor-hand {
-  width: 32px;
-  height: 32px;
-  margin-left: -16px;
-  margin-top: -3px;
+  width: 26px;
+  height: 33px;
+  margin-left: -13px;
+  margin-top: -1px;
   background: transparent;
   box-shadow: none;
-  --cursor-fill: var(--card);
-  --cursor-stroke: var(--fg);
-  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.24));
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.28));
 }
 
 .fp-cursor-dot.fp-cursor-hand svg {
   display: block;
-  transform-origin: 50% 10%;
-  transition: transform 170ms cubic-bezier(.22,1,.36,1), filter 170ms ease;
+  image-rendering: pixelated;
+  transform-origin: 50% 4%;
+  transition: transform 150ms cubic-bezier(.22,1,.36,1), filter 150ms ease;
 }
 
 .fp-cursor-dot.fp-cursor-hand.is-hover svg {
-  transform: scale(1.18) rotate(-8deg);
-  filter: drop-shadow(0 4px 10px color-mix(in srgb, var(--primary) 42%, transparent));
+  transform: scale(1.14) rotate(-6deg);
+  filter: drop-shadow(0 3px 8px color-mix(in srgb, var(--primary) 35%, transparent));
 }
 
 .fp-cursor-dot.fp-cursor-hand.is-down svg {
-  transform: scale(0.86) rotate(4deg);
+  transform: scale(0.88) rotate(3deg);
 }
 
 .fp-cursor-reticle {
-  width: 24px;
-  height: 24px;
-  margin-left: -12px;
-  margin-top: -12px;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+  margin-top: -10px;
   border-radius: 50%;
-  border: 1.5px solid color-mix(in srgb, var(--primary) 42%, transparent);
-  background: color-mix(in srgb, var(--primary) 6%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--primary) 26%, transparent);
+  background: transparent;
   transition: opacity 180ms ease, width 180ms cubic-bezier(.22,1,.36,1), height 180ms cubic-bezier(.22,1,.36,1), margin 180ms cubic-bezier(.22,1,.36,1), border-color 180ms ease, background 180ms ease;
 }
 
 .fp-cursor-reticle.is-hover {
-  width: 38px;
-  height: 38px;
-  margin-left: -19px;
-  margin-top: -19px;
-  border-color: var(--primary);
-  background: color-mix(in srgb, var(--primary) 13%, transparent);
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  margin-top: -17px;
+  border-color: color-mix(in srgb, var(--primary) 70%, transparent);
+  background: color-mix(in srgb, var(--primary) 9%, transparent);
 }
 
 .fp-cursor-reticle.is-down {
-  width: 18px;
-  height: 18px;
-  margin-left: -9px;
-  margin-top: -9px;
-  border-color: var(--accent-2, var(--primary));
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  margin-top: -8px;
+  border-color: var(--primary);
 }
 
 /* Click ripple */
@@ -1011,9 +1010,100 @@ html.fp-fx-off .fp-cursor-dot {
   to { opacity: 1; transform: translateY(0); }
 }
 
-html.fp-fx-off .fp-fade-in { animation: none; }
+/* ============================================================
+   CASINO SLOT-MACHINE SCORE REVEAL (Quiz Finish Screen)
+   ============================================================ */
+.qz-casino-card {
+  position: relative;
+  overflow: hidden;
+  transition: border-color 300ms ease, box-shadow 300ms ease;
+}
+.qz-casino-card.is-jackpot {
+  border-color: var(--success);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--success) 35%, transparent), 0 12px 32px color-mix(in srgb, var(--success) 16%, transparent);
+}
+.qz-casino-card.is-miss {
+  border-color: color-mix(in srgb, var(--error) 55%, var(--border));
+}
+
+.qz-slot-machine {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  margin: 12px auto 6px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.qz-casino-card.is-jackpot .qz-slot-machine {
+  border-color: color-mix(in srgb, var(--success) 60%, var(--border));
+  background: color-mix(in srgb, var(--success) 6%, var(--bg));
+}
+
+.qz-slot-reel {
+  width: 42px;
+  height: 58px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  position: relative;
+  box-shadow: inset 0 6px 8px rgba(0, 0, 0, 0.08), inset 0 -6px 8px rgba(0, 0, 0, 0.08);
+}
+
+.qz-slot-strip {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  transform: translateY(0);
+}
+
+.qz-slot-digit {
+  height: 58px;
+  line-height: 58px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.qz-casino-card.is-jackpot .qz-slot-digit { color: var(--success); }
+.qz-casino-card.is-miss .qz-slot-digit { color: var(--error); }
+
+.qz-slot-unit {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-left: 2px;
+}
+
+.qz-casino-sub {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+@keyframes qz-jackpot-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+.qz-slot-machine.is-pop {
+  animation: qz-jackpot-pop 380ms cubic-bezier(.22,1,.36,1);
+}
+
+html.fp-fx-off .fp-fade-in,
+html.fp-fx-off .qz-slot-machine.is-pop { animation: none; }
 @media (prefers-reduced-motion: reduce) {
   .fp-cursor-reticle, .fp-cursor-dot, .fp-ripple, .fp-spark { display: none !important; }
-  .fp-fade-in { animation: none !important; }
+  .fp-fade-in, .qz-slot-machine.is-pop { animation: none !important; }
 }
 

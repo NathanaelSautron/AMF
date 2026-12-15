@@ -1,10 +1,10 @@
 # finance-prep
 
 Plateforme web gratuite, open-source et sans compte pour réviser les certifications financières :
-- **Certification AMF** — 12 modules, plan 15 jours, 38 cartes mentales interactives (SVG + Active Recall), 584 flashcards guidées (Cat. A & Cat. C), 1 336 QCM vérifiés, examen blanc officiel 120 QCM (2 h), 8 fiches formules KaTeX et simulateur double seuil (`≥ 27/33` A & `≥ 70/87` C).
-- **CFA® Level I** *(programme officiel 2027)* — 10 topics répartis en Session 1 & Session 2 avec onglets adaptés par matière (**108 fiches Synthèse FR**, cartes mentales, études de cas d'éthique, comparatif IFRS vs US GAAP, 21 exercices de calcul pas à pas), 72 flashcards, **9 220 QCM** (Easy / Medium / Hard) avec indices progressifs (`H`) + Examen blanc 180 QCM (4 h 30), 32 fiches formules KaTeX imprimables en PDF et simulateur pondéré `/180`.
+- **Certification AMF** — 12 modules, 38 cartes mentales interactives (SVG + Active Recall), **Banque Excel complète (1 830 QCM & réponses par module)** + 1 336 QCM vérifiés, examen blanc officiel 120 QCM (2 h), 8 fiches formules KaTeX et simulateur double seuil (`≥ 27/33` A & `≥ 70/87` C).
+- **CFA® Level I** *(programme officiel 2027)* — 10 topics en grille épurée avec onglets adaptés par matière (**108 fiches Synthèse FR**, cartes mentales, études de cas d'éthique, comparatif IFRS vs US GAAP, 21 exercices de calcul pas à pas), 72 flashcards, **9 220 QCM** (Easy / Medium / Hard) avec indices progressifs (`H`) + Examen blanc 180 QCM (4 h 30), 32 fiches formules KaTeX imprimables en PDF et simulateur pondéré `/180`.
 - **FRM® Part I & II** *(programme 2026 GARP)* — 9 domaines (4 Part I + 5 Part II), **48 fiches formules KaTeX 2026** imprimables en PDF, 18 synthèses FR, 45 flashcards, 45 QCM à 4 choix et simulateur pondéré Part I (`/100`) & Part II (`/80`).
-- **Expérience interactive unifiée** — Curseur personnalisé original, effets spéciaux légers au clic et aux réussites (désactivables via `✦`), QCM universel (pilules `1–4`, rayure `X`, doute `⚐`, 1-clic/2-clics) et mode clair/sombre synchronisé.
+- **Expérience interactive unifiée** — Curseur pixel-art personnalisé, effet score façon casino (rouleaux mécaniques + étincelles) en fin de QCM, effets légers au clic (désactivables via `✦`), QCM universel (pilules `1–4`, rayure `X`, doute `⚐`, 1-clic/2-clics) et mode clair/sombre synchronisé.
 
 Site publié sur GitHub Pages : `https://nathanaelsautron.github.io/finance-prep/`
 
@@ -16,12 +16,12 @@ Le code applicatif (`shared/`) est totalement séparé des données pédagogique
 
 ```text
 finance-prep/
-├── index.html                  # Hub d'accueil : choix AMF, CFA® Level I, FRM® Part I & II
+├── index.html                  # Hub d'accueil épuré : AMF, CFA® Level I, FRM® Part I & II
 ├── README.md                   # Documentation du projet
 ├── TODO-review.md              # Points de programme / formules / QCM à relire
 ├── shared/
 │   ├── css/
-│   │   ├── base.css            # Layout responsive, composants, KaTeX, curseur personnalisé & FX, @media print
+│   │   ├── base.css            # Layout responsive, composants, KaTeX, curseur pixel-art, score casino & FX, @media print
 │   │   ├── theme-hub.css       # Identité éditoriale du Hub d'accueil
 │   │   ├── theme-amf.css       # Identité AMF (Bleu cobalt institutionnel, pilules arrondies)
 │   │   ├── theme-cfa.css       # Identité CFA® (Institutional Forest & Gold, géométrie nette)
@@ -31,9 +31,9 @@ finance-prep/
 │       ├── calc-engine.js      # Exercices de calcul pas à pas, cas d'éthique, tableaux comparatifs
 │       ├── flashcard-engine.js # Moteur flashcards (indices H, flip Espace, notation 1/2/3)
 │       ├── formula-engine.js   # Rendu KaTeX, variables, exemples, QCM associés, récap PDF
-│       ├── fx.js               # Curseur personnalisé, ondes de clic, étincelles de réussite, halo cartes
+│       ├── fx.js               # Curseur pixel-art personnalisé, ondes de clic, étincelles de réussite, halo cartes
 │       ├── mindmap-engine.js   # Cartes mentales SVG (pan/zoom, pliage, Active Recall, arbre mobile)
-│       ├── quiz-engine.js      # Moteur QCM universel (1–4, rayure X, indices H, mocks chronométrés)
+│       ├── quiz-engine.js      # Moteur QCM universel + score casino animé + compartiments personnalisés
 │       ├── simulator-engine.js # Simulateurs pondérés (AMF 33A/87C, CFA® 180 Q, FRM® P1/P2) + JSON
 │       ├── storage.js          # localStorage isolé par certification (fp_amf_v2, fp_cfa_v1, fp_frm_v1)
 │       ├── theme.js            # Mode clair/sombre synchronisé entre plateformes
@@ -41,7 +41,8 @@ finance-prep/
 ├── amf/
 │   ├── index.html, config.js, app.js
 │   └── data/
-│       └── m01.json … m12.json # 12 modules AMF (intacts)
+│       ├── m01.json … m12.json # 12 modules AMF (cartes mentales, QCM vérifiés, formules)
+│       └── excel-bank.json     # Banque Excel complète (1 830 QCM & réponses par module)
 ├── cfa/
 │   ├── index.html, config.js, app.js
 │   └── data/

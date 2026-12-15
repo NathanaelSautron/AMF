@@ -131,15 +131,9 @@ export function initFx() {
     dotEl.className = "fp-cursor-dot fp-cursor-hand";
     dotEl.setAttribute("aria-hidden", "true");
     dotEl.innerHTML = `
-      <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M15.2 14.5V4.8C15.2 3.3 16.4 2.1 17.9 2.1C19.4 2.1 20.6 3.3 20.6 4.8V14.5" fill="var(--cursor-fill, #ffffff)" stroke="var(--cursor-stroke, #14171a)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M10.4 16.2V12.4C10.4 11.1 11.4 10.1 12.7 10.1C14 10.1 15 11.1 15 12.4V15.8" fill="var(--cursor-fill, #ffffff)" stroke="var(--cursor-stroke, #14171a)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M20.8 15.8V12.4C20.8 11.1 21.8 10.1 23.1 10.1C24.4 10.1 25.4 11.1 25.4 12.4V16.4" fill="var(--cursor-fill, #ffffff)" stroke="var(--cursor-stroke, #14171a)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M25.4 15.8V14.1C25.4 12.9 26.3 12 27.5 12C28.7 12 29.6 12.9 29.6 14.1V21.5C29.6 27.3 25.2 32 19.2 32H16.6C12.3 32 9.1 29.3 7.6 25.3L5.4 19.6C4.9 18.3 5.5 16.9 6.8 16.4C8 15.9 9.3 16.5 9.9 17.6L10.4 18.6" fill="var(--cursor-fill, #ffffff)" stroke="var(--cursor-stroke, #14171a)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M10.4 14.8C10.4 14.8 13.2 15.2 15.2 14.8M20.6 14.8C22.4 15.2 25.4 15.2 25.4 15.2" stroke="var(--cursor-stroke, #14171a)" stroke-width="1.6" stroke-linecap="round"/>
-        <path d="M15.2 14.5H20.6V23.5C20.6 26.5 15.2 26.5 15.2 23.5V14.5Z" fill="var(--cursor-fill, #ffffff)"/>
-        <path d="M15.2 4.8C15.2 3.3 16.4 2.1 17.9 2.1C19.4 2.1 20.6 3.3 20.6 4.8V15.5M15.2 4.8V15.5" stroke="var(--cursor-stroke, #14171a)" stroke-width="2" stroke-linecap="round"/>
-        <path d="M16.7 5.2H19.1" stroke="var(--primary)" stroke-width="1.8" stroke-linecap="round"/>
+      <svg viewBox="0 0 17 22" width="26" height="33" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#ffffff" d="M8 1h2v1h-2zM8 2h2v1h-2zM8 3h2v1h-2zM8 4h2v1h-2zM8 5h2v1h-2zM8 6h2v1h-2zM5 7h2v1h-2zM8 7h2v1h-2zM11 7h2v1h-2zM5 8h2v1h-2zM8 8h2v1h-2zM11 8h2v1h-2zM14 8h1v1h-1zM5 9h2v1h-2zM8 9h2v1h-2zM11 9h2v1h-2zM14 9h2v1h-2zM1 10h2v1h-2zM5 10h8v1h-8zM14 10h2v1h-2zM1 11h3v1h-3zM5 11h11v1h-11zM2 12h2v1h-2zM5 12h11v1h-11zM3 13h13v1h-13zM3 14h13v1h-13zM4 15h12v1h-12zM4 16h11v1h-11zM5 17h10v1h-10zM5 18h10v1h-10zM6 19h8v1h-8zM6 20h8v1h-8z"/>
+        <path fill="#111111" d="M8 0h2v1h-2zM7 1h1v1h-1zM10 1h1v1h-1zM7 2h1v1h-1zM10 2h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM7 4h1v1h-1zM10 4h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM5 6h3v1h-3zM10 6h3v1h-3zM4 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM13 7h2v1h-2zM4 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM1 9h2v1h-2zM4 9h1v1h-1zM7 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM0 10h1v1h-1zM3 10h2v1h-2zM13 10h1v1h-1zM16 10h1v1h-1zM0 11h1v1h-1zM4 11h1v1h-1zM16 11h1v1h-1zM1 12h1v1h-1zM4 12h1v1h-1zM16 12h1v1h-1zM2 13h1v1h-1zM16 13h1v1h-1zM2 14h1v1h-1zM16 14h1v1h-1zM3 15h1v1h-1zM16 15h1v1h-1zM3 16h1v1h-1zM15 16h1v1h-1zM4 17h1v1h-1zM15 17h1v1h-1zM4 18h1v1h-1zM15 18h1v1h-1zM5 19h1v1h-1zM14 19h1v1h-1zM5 20h1v1h-1zM14 20h1v1h-1zM5 21h10v1h-10z"/>
       </svg>
     `;
 

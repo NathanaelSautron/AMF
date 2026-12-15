@@ -120,21 +120,18 @@ async function bootstrap() {
     if (bFm) bFm.textContent = `${totalFormulas}`;
   }
 
-  // View 1: Overview & Study Roadmap (Session 1 + Session 2)
+  // View 1: Clean unified 10-topic Overview (no Session 1/2 headers, title-only cards)
   function renderOverview(containerEl) {
     const state = store.get();
-    const s1 = modules.filter(m => m.session === 1);
-    const s2 = modules.filter(m => m.session === 2);
 
     const renderTopicCard = mod => {
       const mIdx = mod.index;
       const stat = state.qcmByMod[mIdx];
       const pct = stat && stat.total > 0 ? Math.round((stat.ok / stat.total) * 100) : null;
       const fcDone = (mod.flashcards || []).filter(c => state.fcRating[c.id] === 3).length;
-      const tabsText = (mod.tabs || []).map(t => CFA_CONFIG.tabLabels[t] || t).join(" · ");
       const qCnt = mod.qcmCount || 0;
       return `
-        <article class="fp-card fp-card-sm cfa-topic-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px">
+        <article class="fp-card fp-card-sm cfa-topic-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px">
           <div class="fp-stack-sm">
             <div class="fp-row-between">
               <span class="fp-badge fp-badge-primary">${esc(mod.shortCode)} · ${esc(mod.weightLabel)}</span>
@@ -142,11 +139,7 @@ async function bootstrap() {
                 ? `<span class="fp-badge tabular-nums ${pct >= 70 ? "fp-badge-success" : "fp-badge-warning"}">${pct} % QCM</span>`
                 : `<span class="fp-xs fp-muted tabular-nums">${qCnt.toLocaleString("fr-FR")} QCM</span>`}
             </div>
-            <div>
-              <h3 class="fp-h3">${esc(mod.name)}</h3>
-              <p class="fp-xs fp-muted" style="margin-top:3px">${esc(mod.summary)}</p>
-            </div>
-            <div class="fp-xs fp-muted" style="line-height:1.45"><strong>Onglets :</strong> ${esc(tabsText)}</div>
+            <h3 class="fp-h3" style="margin-top:2px">${esc(mod.name)}</h3>
           </div>
           <div class="fp-row-between fp-xs" style="padding-top:10px;border-top:1px solid var(--border)">
             <span class="fp-muted tabular-nums">${fcDone}/${(mod.flashcards || []).length} FC · ${(mod.formulas || []).length} formules</span>
@@ -159,53 +152,36 @@ async function bootstrap() {
     containerEl.innerHTML = `
       <div class="fp-page-head">
         <div>
-          <div class="fp-kicker">Programme officiel 2027 · 180 QCM · 2 sessions × 135 min</div>
-          <h1 class="fp-h1" style="margin-top:3px">CFA® Level I — Parcours de révision</h1>
-          <p class="fp-sub">10 topics adaptés à chaque matière (synthèses FR, calculs pas à pas, comparatif IFRS/US GAAP, études de cas d'éthique, cartes mentales, flashcards et formules KaTeX).</p>
+          <div class="fp-kicker">Programme 2027 · 10 topics · 180 QCM</div>
+          <h1 class="fp-h1" style="margin-top:3px">CFA® Level I</h1>
         </div>
         <div class="fp-row fp-wrap" style="gap:8px">
-          <button type="button" id="ov-mock-btn" class="fp-btn fp-btn-primary fp-btn-sm">Mini-Mock pondéré (30 Q)</button>
+          <button type="button" id="ov-mock-btn" class="fp-btn fp-btn-primary fp-btn-sm">Mini-Mock (30 Q)</button>
           <button type="button" id="ov-formulas-btn" class="fp-btn fp-btn-sm">Formules (PDF)</button>
         </div>
       </div>
 
       <div class="fp-grid fp-grid-4">
         <div class="fp-card fp-card-sm">
-          <div class="fp-xs fp-muted">Format officiel</div>
+          <div class="fp-xs fp-muted">Examen</div>
           <div class="fp-h2 tabular-nums" style="margin-top:4px">180 QCM</div>
-          <div class="fp-xs fp-muted">3 choix · 90 s / question</div>
         </div>
         <div class="fp-card fp-card-sm">
-          <div class="fp-xs fp-muted">Banque originale</div>
-          <div class="fp-h2 tabular-nums" style="margin-top:4px">${allQcm.length} QCM</div>
-          <div class="fp-xs fp-muted">${allFlashcards.length} flashcards · ${totalCalcs} calculs</div>
+          <div class="fp-xs fp-muted">Banque QCM</div>
+          <div class="fp-h2 tabular-nums" style="margin-top:4px">${allQcm.length.toLocaleString("fr-FR")}</div>
         </div>
         <div class="fp-card fp-card-sm">
-          <div class="fp-xs fp-muted">Fiches Formules</div>
+          <div class="fp-xs fp-muted">Formules KaTeX</div>
           <div class="fp-h2 tabular-nums" style="margin-top:4px">${totalFormulas}</div>
-          <div class="fp-xs fp-muted">Rendu KaTeX &amp; récap PDF</div>
         </div>
         <div class="fp-card fp-card-sm">
           <div class="fp-xs fp-muted">Synthèses FR</div>
-          <div class="fp-h2 tabular-nums" style="margin-top:4px">${totalSyntheses} fiches</div>
-          <div class="fp-xs fp-muted">Cours structurés + exemples</div>
+          <div class="fp-h2 tabular-nums" style="margin-top:4px">${totalSyntheses}</div>
         </div>
       </div>
 
-      <section class="fp-stack">
-        <div class="fp-row-between fp-wrap">
-          <h2 class="fp-h2">Session 1 · 90 questions (135 min)</h2>
-          <span class="fp-xs fp-muted">Ethics · Quant · Economics · FSA · Corporate Finance</span>
-        </div>
-        <div class="fp-grid fp-grid-3">${s1.map(renderTopicCard).join("")}</div>
-      </section>
-
-      <section class="fp-stack">
-        <div class="fp-row-between fp-wrap">
-          <h2 class="fp-h2">Session 2 · 90 questions (135 min)</h2>
-          <span class="fp-xs fp-muted">Equities · Fixed Income · Derivatives · Alternatives · Portfolio Construction</span>
-        </div>
-        <div class="fp-grid fp-grid-3">${s2.map(renderTopicCard).join("")}</div>
+      <section class="fp-grid fp-grid-3" aria-label="Les 10 topics CFA Level I">
+        ${modules.map(renderTopicCard).join("")}
       </section>
     `;
 
@@ -231,11 +207,9 @@ async function bootstrap() {
       <div class="fp-page-head">
         <div>
           <div class="fp-row fp-wrap" style="gap:8px;margin-bottom:4px">
-            <span class="fp-badge fp-badge-primary">Session ${mod.session}</span>
             <span class="fp-badge fp-badge-accent">Poids 2027 : ${esc(mod.weightLabel)}</span>
           </div>
           <h1 class="fp-h1">${esc(mod.shortCode)} · ${esc(mod.name)}</h1>
-          <p class="fp-sub">${esc(mod.summary)}</p>
         </div>
         <select id="cfa-topic-sel" class="fp-select">
           ${modules.map((m, idx) => `<option value="${idx}" ${idx === activeTopicIdx ? "selected" : ""}>${esc(m.shortCode)} · ${esc(m.name)} (${esc(m.weightLabel)})</option>`).join("")}
@@ -244,7 +218,7 @@ async function bootstrap() {
 
       ${mod.los && mod.los.length ? `
         <details class="fp-card fp-card-sm">
-          <summary style="cursor:pointer;font-size:13px;font-weight:700;user-select:none">Objectifs pédagogiques clés reformulés (${mod.los.length})</summary>
+          <summary style="cursor:pointer;font-size:13px;font-weight:700;user-select:none">Objectifs pédagogiques clés (${mod.los.length})</summary>
           <ul style="margin:10px 0 0;padding-left:18px" class="fp-xs fp-muted fp-stack-sm">
             ${mod.los.map(l => `<li>${esc(l)}</li>`).join("")}
           </ul>
@@ -275,7 +249,7 @@ async function bootstrap() {
       const list = mod.syntheses || [];
       panel.innerHTML = `
         <div class="fp-row-between fp-wrap" style="gap:8px">
-          <span class="fp-xs fp-muted"><strong>${list.length}</strong> fiches de synthèse en français · clique sur un chapitre pour développer les points clés et exemples.</span>
+          <span class="fp-xs fp-muted"><strong>${list.length}</strong> fiches Synthèse FR</span>
         </div>
         <div class="fp-stack-sm">
           ${list.map((ch, idx) => `
@@ -314,7 +288,7 @@ async function bootstrap() {
         <div class="fp-card fp-row-between fp-wrap" style="gap:14px">
           <div class="fp-stack-sm">
             <h2 class="fp-h3">QCM · ${esc(mod.name)}</h2>
-            <p class="fp-xs fp-muted">${qCnt.toLocaleString("fr-FR")} questions à 3 choix (Easy / Medium / Hard) avec indices (H) et explications détaillées.</p>
+            <p class="fp-xs fp-muted">${qCnt.toLocaleString("fr-FR")} questions à 3 choix (Easy / Medium / Hard)</p>
           </div>
           <div class="fp-row fp-wrap" style="gap:8px">
             <button type="button" id="topic-start-qcm20" class="fp-btn fp-btn-primary">Série 20 QCM →</button>
@@ -351,8 +325,6 @@ async function bootstrap() {
     defaultDeck: "all",
     decks: [
       { id: "review", label: "À revoir", filter: (cs, { state }) => cs.filter(c => state.fcRating[c.id] === 1) },
-      { id: "s1", label: "Session 1", filter: cs => cs.filter(c => c.session === 1) },
-      { id: "s2", label: "Session 2", filter: cs => cs.filter(c => c.session === 2) },
       { id: "ethics", label: "Ethics (T1)", filter: cs => cs.filter(c => c.m === 0) },
       { id: "nums", label: "Chiffres & formules", filter: cs => cs.filter(c => c.hasNum) },
       { id: "mod", label: "Par topic", filter: (cs, { modIdx }) => cs.filter(c => c.m === modIdx) },
@@ -367,15 +339,15 @@ async function bootstrap() {
     qcmBank: allQcm,
     store,
     heroExam: {
-      badge: "Format officiel 2027 · 9 220 QCM",
-      meta: "180 QCM · 2 sessions × 135 min · 3 choix · Easy / Medium / Hard",
-      title: "Examen blanc officiel CFA® Level I (180 QCM)",
-      descHtml: "Tire exactement la répartition officielle 2027 sur les 10 topics (<strong>Session 1</strong> : 90 Q · 135 min · <strong>Session 2</strong> : 90 Q · 135 min) avec chronomètre 90 s/question, indices (H) et bilan par topic.",
+      badge: "Examen blanc 2027 · 9 220 QCM",
+      meta: "180 QCM · 4 h 30 · 90 s / Q",
+      title: "Examen blanc officiel CFA® Level I",
+      descHtml: "Répartition pondérée officielle sur les 10 topics (complet 180 Q, demi-épreuve S1/S2 ou Mini-Mock 30 Q).",
       buttons: [
-        { mode: "mock180", label: "Examen complet (180 Q · 4 h 30)", primary: true },
-        { mode: "mockS1", label: "Session 1 (90 Q · 135 min)" },
-        { mode: "mockS2", label: "Session 2 (90 Q · 135 min)" },
-        { mode: "mock30", label: "Mini-Mock (30 Q · 45 min)" }
+        { mode: "mock180", label: "Complet (180 Q · 4 h 30)", primary: true },
+        { mode: "mock30", label: "Mini-Mock (30 Q · 45 min)" },
+        { mode: "mockS1", label: "Session 1 (90 Q)" },
+        { mode: "mockS2", label: "Session 2 (90 Q)" }
       ]
     },
     cardsConfig: ({ qcmBank }) => {
@@ -385,32 +357,35 @@ async function bootstrap() {
       const cNum = qcmBank.filter(x => x.num).length;
       return [
         {
-          badge: "Session 1 · 5 topics", badgeClass: "fp-badge-primary", countText: `${cS1.toLocaleString("fr-FR")} QCM`,
-          title: "Sprint Session 1", desc: "Ethics, Quantitative Methods, Economics, Financial Statement Analysis et Corporate Finance.",
-          buttons: [{ mode: "s1", label: "Lancer Session 1 (15 Q)", primary: true, flex: true }]
+          badge: "Libre · 10 topics", badgeClass: "fp-badge-primary", countText: `${qcmBank.length.toLocaleString("fr-FR")} QCM`,
+          title: "Sprint Mixte (20 Q)", desc: "Tirage équilibré sur les 10 topics — idéal pour un entraînement rapide sans chrono.",
+          buttons: [{ mode: "mix20", label: "Lancer 20 QCM", primary: true, flex: true }]
         },
         {
-          badge: "Session 2 · 5 topics", badgeClass: "fp-badge-accent", countText: `${cS2.toLocaleString("fr-FR")} QCM`,
-          title: "Sprint Session 2", desc: "Equities, Fixed Income, Derivatives & Risk Management, Alternative Investments et Portfolio Construction.",
-          buttons: [{ mode: "s2", label: "Lancer Session 2 (15 Q)", primary: true, flex: true }]
+          badge: "T1 à T5", badgeClass: "fp-badge-accent", countText: `${cS1.toLocaleString("fr-FR")} QCM`,
+          title: "Fondamentaux & Analyse", desc: "Ethics, Quant, Economics, FSA et Corporate Finance (équivalent Session 1).",
+          buttons: [
+            { mode: "s1", label: "15 Q libre", flex: true },
+            { mode: "s1Timed", label: "20 Q chrono", flex: true }
+          ]
+        },
+        {
+          badge: "T6 à T10", badgeClass: "fp-badge-accent", countText: `${cS2.toLocaleString("fr-FR")} QCM`,
+          title: "Actifs & Portefeuille", desc: "Equities, Fixed Income, Derivatives, Alternatives et Portfolio (équivalent Session 2).",
+          buttons: [
+            { mode: "s2", label: "15 Q libre", flex: true },
+            { mode: "s2Timed", label: "20 Q chrono", flex: true }
+          ]
         },
         {
           badge: "Standards I–VII", badgeClass: "fp-badge-success", countText: `${cEth.toLocaleString("fr-FR")} QCM`,
-          title: "Sprint Ethics", desc: "Scénarios sur le Code of Ethics et les 7 Standards (poids 10–15 %).",
+          title: "Sprint Ethics", desc: "Code of Ethics et 7 Standards (10–15 %).",
           buttons: [{ mode: "ethics", label: "Lancer Ethics (20 Q)", flex: true }]
         },
         {
           badge: "Quantitatif", badgeClass: "fp-badge-warning", countText: `${cNum.toLocaleString("fr-FR")} QCM`,
-          title: "Calculs & formules", desc: "Questions chiffrées : TVM, NPV/IRR, Duration, WACC, CAPM, Put-Call Parity, ratios FSA.",
+          title: "Calculs & formules", desc: "Questions chiffrées : TVM, NPV/IRR, Duration, WACC, CAPM, Put-Call Parity.",
           buttons: [{ mode: "nums", label: "Lancer Calculs (15 Q)", flex: true }]
-        },
-        {
-          badge: "Chronométré S1/S2", badgeClass: "fp-badge-muted", countText: "1,5 min / Q",
-          title: "Demi-session chronométrée", desc: "Travaillez le rythme réel d'examen (90 secondes par question) sur Session 1 ou Session 2.",
-          buttons: [
-            { mode: "s1Timed", label: "S1 chrono (20 Q)", flex: true },
-            { mode: "s2Timed", label: "S2 chrono (20 Q)", flex: true }
-          ]
         }
       ];
     },
@@ -447,15 +422,18 @@ async function bootstrap() {
       if (mode === "mock30") {
         return { indices: drawWeighted(modules, 30), label: "Mini-Mock CFA® pondéré (30 Q · 45 min)", timerMinutes: 45 };
       }
-      if (mode === "s1") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 1)).slice(0, 15), label: "Sprint Session 1 (15 Q)", timerMinutes: null };
-      if (mode === "s2") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 2)).slice(0, 15), label: "Sprint Session 2 (15 Q)", timerMinutes: null };
+      if (mode === "mix20") {
+        return { indices: drawWeighted(modules, 20), label: "Sprint Mixte 10 topics (20 Q)", timerMinutes: null };
+      }
+      if (mode === "s1") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 1)).slice(0, 15), label: "Fondamentaux & Analyse (15 Q)", timerMinutes: null };
+      if (mode === "s2") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 2)).slice(0, 15), label: "Actifs & Portefeuille (15 Q)", timerMinutes: null };
       if (mode === "s1Timed") {
         const p = prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 1)).slice(0, 20);
-        return { indices: p, label: `Session 1 chronométrée (${p.length} Q)`, timerMinutes: Math.round(p.length * 1.5) };
+        return { indices: p, label: `Fondamentaux chrono (${p.length} Q)`, timerMinutes: Math.round(p.length * 1.5) };
       }
       if (mode === "s2Timed") {
         const p = prioritizeIndices(allIdx.filter(i => qcmBank[i].session === 2)).slice(0, 20);
-        return { indices: p, label: `Session 2 chronométrée (${p.length} Q)`, timerMinutes: Math.round(p.length * 1.5) };
+        return { indices: p, label: `Actifs & Portefeuille chrono (${p.length} Q)`, timerMinutes: Math.round(p.length * 1.5) };
       }
       if (mode === "ethics") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].m === 0)).slice(0, 20), label: "Sprint Ethics (20 Q)", timerMinutes: null };
       if (mode === "nums") return { indices: prioritizeIndices(allIdx.filter(i => qcmBank[i].num)).slice(0, 15), label: "Calculs & formules CFA® (15 Q)", timerMinutes: null };

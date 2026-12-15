@@ -21,6 +21,7 @@ export function createQuizEngine({
   buildPool,
   evaluateResult,
   mockSaveSlots = [],
+  extraLauncherSection = null,
   onOpenContext,
   onProgressChange
 }) {
@@ -381,6 +382,8 @@ export function createQuizEngine({
           </div>
         </div>
 
+        <div id="qz-extra-slot"></div>
+
         ${state.quizHistory.length ? `
           <div class="fp-card fp-stack-sm">
             <h3 class="fp-h3">Dernières sessions QCM</h3>
@@ -409,10 +412,14 @@ export function createQuizEngine({
         const lim = b.dataset.limit === "all" ? "all" : (b.dataset.limit ? Number(b.dataset.limit) : undefined);
         start(b.dataset.mode, { modIdx: ui.modIdx, limit: lim });
       }));
+      if (typeof extraLauncherSection === "function") {
+        const slotEl = $("#qz-extra-slot", containerEl);
+        if (slotEl) extraLauncherSection(slotEl, { start });
+      }
       return;
     }
 
-    // 2. Results Screen
+    // 2. Results Screen (with Casino Slot-Machine Score Reveal)
     if (ui.idx >= ui.questions.length) {
       const total = ui.questions.length || 1;
       const pct = Math.round((ui.score / total) * 100);
@@ -431,12 +438,36 @@ export function createQuizEngine({
       });
 
       const activeSlots = mockSaveSlots.filter(s => s.matchesMode(ui.mode));
+      const pctDigits = String(pct).padStart(pct >= 100 ? 3 : 2, "0").split("").map(Number);
+      const reduceMotion = document.documentElement.classList.contains("fp-fx-off")
+        || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+      const reelsHtml = pctDigits.map((targetDigit, rIdx) => {
+        const spins = 2 + rIdx; // staggered spin lengths: 2, 3, 4 loops
+        const seq = [];
+        for (let s = 0; s < spins; s++) {
+          for (let d = 0; d < 10; d++) seq.push(d);
+        }
+        seq.push(targetDigit);
+        const finalIdx = seq.length - 1;
+        return `
+          <div class="qz-slot-reel" aria-hidden="true">
+            <div class="qz-slot-strip" data-target-idx="${finalIdx}" data-reel="${rIdx}">
+              ${seq.map(d => `<div class="qz-slot-digit">${d}</div>`).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
 
       containerEl.innerHTML = `
         <div style="max-width:780px;margin:0 auto;width:100%" class="fp-stack">
-          <div class="fp-card" style="text-align:center">
+          <div id="qz-casino-card" class="fp-card qz-casino-card ${reduceMotion ? (evaluation.pass ? "is-jackpot" : "is-miss") : ""}" style="text-align:center">
             <div class="fp-kicker">${esc(ui.modeLabel)}</div>
-            <div class="fp-serif tabular-nums" style="font-size:38px;font-weight:700;margin:8px 0;color:${evaluation.pass ? "var(--success)" : "var(--error)"}">${ui.score} / ${total} (${pct} %)</div>
+            <div id="qz-slot-machine" class="qz-slot-machine" role="status" aria-label="Score : ${ui.score} sur ${total}, soit ${pct} pour cent">
+              ${reelsHtml}
+              <span class="qz-slot-unit">%</span>
+            </div>
+            <div id="qz-casino-sub" class="qz-casino-sub tabular-nums">${reduceMotion ? `${ui.score} / ${total}` : `0 / ${total}`}</div>
             <p class="fp-sm fp-muted">${esc(evaluation.headline)}</p>
             ${evaluation.badges && evaluation.badges.length ? `
               <div class="fp-row fp-wrap" style="justify-content:center;margin-top:12px;gap:8px">
@@ -490,6 +521,58 @@ export function createQuizEngine({
           ` : ""}
         </div>
       `;
+
+      // Animate Casino reels + score counter
+      const strips = $$(".qz-slot-strip", containerEl);
+      const digitH = 58;
+      if (reduceMotion) {
+        strips.forEach(s => {
+          s.style.transform = `translateY(-${Number(s.dataset.targetIdx) * digitH}px)`;
+        });
+      } else {
+        const maxDur = 850 + (strips.length - 1) * 280;
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            strips.forEach((s, idx) => {
+              const dur = 850 + idx * 280;
+              s.style.transition = `transform ${dur}ms cubic-bezier(0.12, 0.92, 0.22, 1)`;
+              s.style.transform = `translateY(-${Number(s.dataset.targetIdx) * digitH}px)`;
+            });
+          });
+        });
+
+        // Smooth fraction roll-up
+        const subEl = $("#qz-casino-sub", containerEl);
+        const t0 = performance.now();
+        const tickScore = now => {
+          const p = Math.min(1, (now - t0) / maxDur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const cur = Math.round(eased * ui.score);
+          if (subEl) subEl.textContent = `${cur} / ${total}`;
+          if (p < 1) requestAnimationFrame(tickScore);
+        };
+        requestAnimationFrame(tickScore);
+
+        // Lock-in jackpot/miss reveal + celebratory sparks
+        setTimeout(() => {
+          const cardEl = $("#qz-casino-card", containerEl);
+          const machEl = $("#qz-slot-machine", containerEl);
+          if (!cardEl || !machEl) return;
+          cardEl.classList.add(evaluation.pass ? "is-jackpot" : "is-miss");
+          machEl.classList.add("is-pop");
+          if (evaluation.pass) {
+            const rect = machEl.getBoundingClientRect();
+            const cy = rect.top + rect.height / 2;
+            [0.2, 0.5, 0.8].forEach((ratio, bi) => {
+              setTimeout(() => {
+                window.dispatchEvent(new CustomEvent("fp:celebrate", {
+                  detail: { x: rect.left + rect.width * ratio, y: cy, variant: "success", count: 12 }
+                }));
+              }, bi * 130);
+            });
+          }
+        }, maxDur + 40);
+      }
 
       $("#qz-retry", containerEl).addEventListener("click", () => start(ui.mode, ui.lastOpts));
       $("#qz-back", containerEl).addEventListener("click", () => { ui.active = false; render(containerEl); });
