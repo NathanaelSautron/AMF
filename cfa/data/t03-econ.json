@@ -1,0 +1,607 @@
+{
+  "id": "t03-econ",
+  "index": 2,
+  "number": 3,
+  "name": "Economics",
+  "session": 1,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "synthesis",
+    "map",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Structures de marché, cycles économiques, politiques monétaire et budgétaire, commerce international, balance des paiements et taux de change (parité des taux d'intérêt).",
+  "los": [
+    "Distinguer les 4 structures de marché (concurrence parfaite, concurrence monopolistique, oligopole, monopole) et leurs équilibres.",
+    "Analyser les phases du cycle économique et classer les indicateurs avancés, coïncidents et retardés.",
+    "Comparer les outils et limites de la politique monétaire (banque centrale) et de la politique budgétaire (multiplicateur fiscal).",
+    "Calculer les taux de change croisés et les cours à terme (forward exchange rates) via la parité couverte des taux d'intérêt."
+  ],
+  "maps": [
+    {
+      "t": "Cycles économiques, Politiques & Devises",
+      "r": [
+        "Macroéconomie & Devises",
+        [
+          [
+            "Structures de marché",
+            [
+              [
+                "Concurrence parfaite (P = MC, profit économique nul à LT)"
+              ],
+              [
+                "Concurrence monopolistique (différenciation, pub)"
+              ],
+              [
+                "Oligopole (interdépendance, Nash, Cournot)"
+              ],
+              [
+                "Monopole (barrières fortes, MR = MC, P > MC)"
+              ]
+            ]
+          ],
+          [
+            "Cycle économique",
+            [
+              [
+                "Expansion → Pic → Contraction → Creux"
+              ],
+              [
+                "Indicateurs avancés (permis de construire, actions, courbe des taux)"
+              ],
+              [
+                "Coïncidents (production industrielle, revenu personnel)"
+              ],
+              [
+                "Retardés (taux de chômage, durée du chômage, IPC services)"
+              ]
+            ]
+          ],
+          [
+            "Politiques économiques",
+            [
+              [
+                "Monétaire (taux directeurs, open market, réserves obligatoires)"
+              ],
+              [
+                "Limites monétaires : trappe à liquidité, déflation"
+              ],
+              [
+                "Budgétaire (dépenses publiques G, impôts T, multiplicateur)"
+              ],
+              [
+                "Effet d'éviction (crowding out) si taux montent"
+              ]
+            ]
+          ],
+          [
+            "Taux de change (FX)",
+            [
+              [
+                "Cotation Price/Base (ex. USD/EUR)"
+              ],
+              [
+                "Parité couverte : F/S = (1+r_price)/(1+r_base)"
+              ],
+              [
+                "Condition de Marshall-Lerner (élasticités commerce)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "cfa-t03-calc1",
+      "category": "Taux de change (FX)",
+      "title": "Calcul du cours de change à terme (Forward FX) à 1 an",
+      "prompt": "Le taux au comptant est S = 1,1000 USD/EUR. Le taux sans risque à 1 an est de 4,5 % en USD et de 3,0 % en EUR. Calculez le taux à terme sans arbitrage (F) à 1 an.",
+      "inputs": [
+        {
+          "label": "Spot S (USD/EUR)",
+          "value": "1,1000"
+        },
+        {
+          "label": "r_USD (devise prix)",
+          "value": "4,5 %"
+        },
+        {
+          "label": "r_EUR (devise base)",
+          "value": "3,0 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Identifier devise prix et devise base",
+          "detail": "Dans USD/EUR, USD est la devise de cotation (price currency, au numérateur) et EUR la devise de base (base currency, au dénominateur).",
+          "latex": "F = S \\times \\frac{1 + r_{\\text{USD}}}{1 + r_{\\text{EUR}}}"
+        },
+        {
+          "title": "Application numérique",
+          "detail": "F = 1,1000 × (1,045 / 1,030) = 1,1160 USD/EUR.",
+          "latex": "F = 1{,}1000 \\times \\frac{1{,}045}{1{,}030} = 1{,}1160\\text{ USD/EUR}"
+        }
+      ],
+      "answer": "1,1160 USD/EUR (l'EUR cote en report / forward premium de +160 pips)",
+      "trap": "La devise ayant le taux d'intérêt le plus ÉLEVÉ (ici USD) cote toujours en déport (forward discount) à terme."
+    },
+    {
+      "id": "cfa-t03-calc2",
+      "category": "Politique budgétaire",
+      "title": "Multiplicateur budgétaire avec impôt proportionnel",
+      "prompt": "Dans une économie où la propension marginale à consommer (MPC) est de 0,80 et le taux marginal d'imposition t de 25 %, quel est le multiplicateur des dépenses publiques ?",
+      "inputs": [
+        {
+          "label": "MPC (c)",
+          "value": "0,80"
+        },
+        {
+          "label": "Taux d'imposition t",
+          "value": "25 % (0,25)"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Propension marginale à consommer le revenu global",
+          "detail": "Chaque euro de revenu génère (1 − t) = 0,75 € de revenu disponible, dont 80 % est consommé : 0,80 × 0,75 = 0,60.",
+          "latex": "c(1 - t) = 0{,}80 \\times 0{,}75 = 0{,}60"
+        },
+        {
+          "title": "Multiplicateur budgétaire",
+          "detail": "k = 1 / (1 − 0,60) = 1 / 0,40 = 2,50.",
+          "latex": "k = \\frac{1}{1 - c(1 - t)} = \\frac{1}{0{,}40} = 2{,}50"
+        }
+      ],
+      "answer": "Multiplicateur = 2,50 (1 Md€ de dépenses publiques augmente le PIB d'équilibre de 2,5 Md€)",
+      "trap": "Oublier le facteur (1 − t) donnerait 1/(1−0,8)=5, ce qui surestimerait largement le multiplicateur."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t03-fc1",
+      "question": "Quand une entreprise en concurrence parfaite doit-elle cesser sa production (shutdown point) à court terme vs long terme ?",
+      "expectation": "Seuils de prix par rapport aux coûts moyens",
+      "clues": [
+        "Court terme : AVC · Long terme : ATC"
+      ],
+      "bullets": [
+        {
+          "text": "Court terme : si P < AVC (Average Variable Cost), fermer immédiatement car même les coûts variables ne sont pas couverts.",
+          "depth": 0
+        },
+        {
+          "text": "Long terme : si P < ATC (Average Total Cost), sortir du marché.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc2",
+      "question": "Citez 3 indicateurs avancés (leading indicators) du cycle économique.",
+      "expectation": "Indicateurs qui se retournent avant le PIB",
+      "clues": [
+        "Bourse · Immobilier · Taux"
+      ],
+      "bullets": [
+        {
+          "text": "Indice boursier (S&P 500), écart de taux (10 ans − taux court), permis de construire, nouvelles commandes industrielles, heures hebdomadaires manufacturières.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc3",
+      "question": "Pourquoi le taux de chômage est-il un indicateur retardé (lagging indicator) ?",
+      "expectation": "Comportement d'embauche des entreprises",
+      "clues": [
+        "Hésitation à embaucher dès le début de reprise"
+      ],
+      "bullets": [
+        {
+          "text": "En début de reprise, les entreprises commencent par augmenter les heures travaillées avant de recruter durablement ; le chômage ne recule donc qu'après le retournement du PIB.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc4",
+      "question": "Comment s'écrit l'identité macroéconomique reliant solde extérieur, épargne privée et déficit public ?",
+      "expectation": "Relation (X − M) = ...",
+      "clues": [
+        "(S − I) + (T − G)"
+      ],
+      "bullets": [
+        {
+          "text": "X − M = (S − I) + (T − G).",
+          "depth": 0
+        },
+        {
+          "text": "Un déficit commercial (X − M < 0) reflète un excès d'investissement sur l'épargne privée ou un déficit budgétaire (T − G < 0).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc5",
+      "question": "Qu'est-ce que l'effet d'éviction (crowding-out effect) en politique budgétaire ?",
+      "expectation": "Mécanisme via les taux d'intérêt",
+      "clues": [
+        "Emprunt public → hausse des taux → investissement privé"
+      ],
+      "bullets": [
+        {
+          "text": "Une relance financée par emprunt public accroît la demande de capitaux, fait monter les taux d'intérêt réels et réduit l'investissement privé.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t03-fc6",
+      "question": "En parité couverte des taux d'intérêt, une devise offrant un taux d'intérêt plus élevé cote-t-elle en report ou en déport à terme ?",
+      "expectation": "Sens du forward premium / discount",
+      "clues": [
+        "Absence d'arbitrage"
+      ],
+      "bullets": [
+        {
+          "text": "Elle cote en DÉPORT (forward discount) : l'écart de change à terme compense exactement le supplément d'intérêt.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-cirp",
+      "name": "Parité couverte des taux d'intérêt (Forward FX Rate)",
+      "tag": "Devises · FX",
+      "summary": "Détermine le taux de change à terme sans arbitrage à partir du cours spot et du différentiel de taux.",
+      "latex": "F_{P/B} = S_{P/B} \\times \\frac{1 + r_P}{1 + r_B}",
+      "vars": [
+        {
+          "sym": "S_{P/B}",
+          "desc": "Taux de change au comptant (Price / Base)"
+        },
+        {
+          "sym": "r_P",
+          "desc": "Taux d'intérêt de la devise de cotation (numérateur)"
+        },
+        {
+          "sym": "r_B",
+          "desc": "Taux d'intérêt de la devise de base (dénominateur)"
+        }
+      ],
+      "example": {
+        "given": "S = 1,1000 USD/EUR, r_USD = 4,5 %, r_EUR = 3,0 % (1 an).",
+        "calcLatex": "F = 1{,}1000 \\times \\frac{1{,}045}{1{,}030} = 1{,}1160\\text{ USD/EUR}",
+        "result": "1,1160 USD/EUR (l'EUR cote en report de +160 pips)."
+      },
+      "qcmIds": [
+        "cfa-t03-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-fmult",
+      "name": "Multiplicateur budgétaire (Fiscal Multiplier)",
+      "tag": "Politique budgétaire",
+      "summary": "Impact amplifié d'une variation de dépenses publiques G sur le PIB d'équilibre en présence d'impôt proportionnel.",
+      "latex": "k = \\frac{1}{1 - c(1 - t)}",
+      "vars": [
+        {
+          "sym": "c",
+          "desc": "Propension marginale à consommer (MPC)"
+        },
+        {
+          "sym": "t",
+          "desc": "Taux marginal d'imposition sur le revenu"
+        }
+      ],
+      "example": {
+        "given": "MPC c = 0,80 et taux d'imposition t = 25 %.",
+        "calcLatex": "k = \\frac{1}{1 - 0{,}80(1 - 0{,}25)} = \\frac{1}{0{,}40} = 2{,}50",
+        "result": "Multiplicateur = 2,50×."
+      },
+      "qcmIds": [
+        "cfa-t03-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-bop",
+      "name": "Identité macroéconomique épargne – investissement – solde extérieur",
+      "tag": "Macroéconomie",
+      "summary": "Relie directement le solde commercial aux déséquilibres d'épargne privée et de finances publiques.",
+      "latex": "X - M = (S - I) + (T - G)",
+      "vars": [
+        {
+          "sym": "X - M",
+          "desc": "Solde commercial (exportations nettes)"
+        },
+        {
+          "sym": "S - I",
+          "desc": "Capacité ou besoin de financement du secteur privé"
+        },
+        {
+          "sym": "T - G",
+          "desc": "Solde budgétaire public (impôts − dépenses)"
+        }
+      ],
+      "example": {
+        "given": "Épargne privée S = 22 %, Investissement I = 20 %, Déficit public T − G = −5 % du PIB.",
+        "calcLatex": "X - M = (22\\% - 20\\%) + (-5\\%) = -3\\%\\text{ du PIB}",
+        "result": "Déficit extérieur de −3 % du PIB (déficits jumeaux)."
+      },
+      "qcmIds": [
+        "cfa-t03-q5",
+        "cfa-t03-q7"
+      ]
+    }
+  ],
+  "qcmCount": 727,
+  "syntheses": [
+    {
+      "title": "Production, seuil de rentabilité et arrêt",
+      "summary": "Une entreprise maximise son profit en produisant la quantité pour laquelle la recette marginale égale le coût marginal, sous réserve que produire soit préférable à l’arrêt. Le coût marginal mesure le coût d’une unité supplémentaire ; le coût moyen répartit le coût total sur chaque unité. Il faut distinguer les coûts fixes, engagés à court terme même sans production, des coûts variables.",
+      "points": [
+        "Illustration 14 — Rentabilité et arrêt : concurrence parfaite et monopole",
+        "En concurrence parfaite, l’entreprise accepte le prix de marché : sa recette marginale est égale au prix. Si le prix couvre le coût total moyen au niveau optimal, le profit économique est positif ou nul. S’il couvre le coût variable moyen sans couvrir le coût total moyen, continuer peut limiter la perte à court terme en contribuant aux coûts fixes.",
+        "Seuil d’arrêt à court terme : recette totale < coût variable total.",
+        "Court terme et long terme",
+        "En dessous du minimum du coût variable moyen, une entreprise concurrentielle cesse normalement de produire à court terme. À long terme, tous les coûts peuvent être évités ou ajustés : une activité qui ne couvre pas son coût total ne justifie pas le maintien des ressources dans cet usage. Le profit économique déduit aussi le coût d’opportunité des capitaux et du travail de l’entrepreneur.",
+        "Les économies d’échelle réduisent le coût moyen de long terme lorsque la production augmente, grâce à la spécialisation ou à la répartition de certains coûts. Les déséconomies apparaissent lorsque coordination, complexité et contrôle augmentent les coûts. Ce phénomène ne se confond pas avec les rendements marginaux décroissants d’un facteur à court terme.",
+        "Figures de la page 23 :"
+      ],
+      "example": "EXEMPLE 19 — Continuer malgré une perte — Le prix est 8, le coût variable moyen 6 et le coût total moyen 10 pour 1 000 unités. Produire génère une perte de 2 000, mais couvre 2 000 de coûts fixes. Arrêter ferait supporter les 4 000 de coûts fixes : produire minimise donc la perte à court terme."
+    },
+    {
+      "title": "Structures de marché et stratégies de prix",
+      "summary": "Les structures de marché se distinguent par le nombre d’acteurs, la différenciation, les barrières à l’entrée et la capacité de fixation des prix. En concurrence monopolistique, les entreprises sont nombreuses mais proposent des produits différenciés. Chacune affronte une demande décroissante, produit à recette marginale égale au coût marginal, puis lit son prix sur la courbe de demande.",
+      "points": [
+        "Illustration 15 — Prix et quantité en concurrence monopolistique à court terme",
+        "Prix",
+        "P1",
+        "C1",
+        "Quantité",
+        "Q1",
+        "L’entrée de concurrents tend à supprimer le profit économique à long terme, sans nécessairement conduire au coût moyen minimal. Dans un oligopole, quelques entreprises surveillent les décisions des autres. Le résultat dépend des réactions anticipées : coopération, concurrence par les prix, quantités ou différenciation.",
+        "L’équilibre de Nash désigne une combinaison de stratégies où aucun acteur n’a intérêt à modifier seul son choix, compte tenu de celui des autres. Il ne garantit pas le meilleur résultat collectif. Une entente peut accroître les profits conjoints tout en restant instable, car chaque participant peut gagner en déviant individuellement. La concentration se mesure notamment par la part des plus grands acteurs ou par l’indice Herfindahl-Hirschman, somme des parts de marché au carré. Les unités de parts doivent rester cohérentes. Ces indicateurs dépendent de la définition du marché et ne captent pas seuls la menace d’entrée, les substituts ou la puissance des clients.",
+        "Structure Caractéristiques et implication",
+        "Concurrence parfaite Produit homogène, nombreux acteurs ; prix accepté.",
+        "Concurrence monopolistique Différenciation, entrée relativement libre ; pouvoir de prix limité.",
+        "Oligopole Peu d’acteurs, interdépendance stratégique, barrières importantes.",
+        "Monopole Un offreur dominant, barrières fortes ; demande du marché décroissante.",
+        "Figures de la page 24 :"
+      ],
+      "example": "EXEMPLE 20 — Concentration — Avec des parts de 40 %, 30 %, 20 % et 10 %, le HHI exprimé sur une échelle de 10 000 vaut 40² + 30² + 20² + 10² = 3 000. Ce résultat décrit une concentration, mais ne suffit pas à prouver un comportement anticoncurrentiel."
+    },
+    {
+      "title": "Cycles économiques, crédit et indicateurs",
+      "summary": "Le cycle économique décrit les fluctuations de l’activité autour de sa tendance. L’expansion augmente production, emploi et utilisation des capacités ; un sommet précède la contraction, puis un creux marque le passage vers une reprise. Ces phases n’ont ni durée fixe ni amplitude constante. Les décisions d’investissement doivent distinguer la tendance de fond de la position dans le cycle.",
+      "points": [
+        "Illustration 16 — Cycles financiers et zones de récession dans deux économies",
+        "Graphique 1 Les cycles financiers culminent avant les récessions",
+        "États-Unis Royaume-Uni",
+        "Les zones grisées indiquent les récessions.",
+        "Le cycle du crédit peut être plus long et plus ample que celui de la production. Une hausse des prix d’actifs améliore les garanties, facilite l’emprunt et alimente encore les achats. Le retournement peut inverser cette boucle : garanties en baisse, financement restreint, ventes forcées et contraction des dépenses. Le levier amplifie alors le choc initial.",
+        "Les ménages reportent plus facilement l’achat de biens durables que certaines dépenses essentielles. Les entreprises ajustent souvent d’abord les heures, les stocks et l’utilisation des capacités, puis l’emploi et l’investissement. Le logement et les biens d’équipement réagissent notamment au crédit et aux taux d’intérêt.",
+        "Indicateur Lecture habituelle",
+        "Avancé Tend à tourner avant l’activité : commandes, permis, anticipations.",
+        "Coïncident Évolue avec l’activité : production, revenus ou emploi selon les séries.",
+        "Retardé Confirme un mouvement déjà engagé ; certaines mesures du chômage ou des coûts.",
+        "Lire un faisceau de signaux",
+        "Un indicateur isolé peut être révisé, bruité ou influencé par un événement exceptionnel. Un indice composite cherche à agréger plusieurs informations, mais sa composition et sa performance historique doivent être comprises. Le nowcasting estime l’activité en cours à partir de données rapidement disponibles ; il ne supprime pas les incertitudes de mesure.",
+        "Figures de la page 25 :"
+      ],
+      "example": "EXEMPLE 21 — Stocks involontaires — Des ventes qui ralentissent alors que la production reste élevée font monter les stocks. La hausse des stocks peut temporairement soutenir la production mesurée, puis entraîner des réductions de commandes et d’activité. Le même chiffre de stock n’a donc pas le même sens selon qu’il résulte d’une anticipation de demande ou d’invendus."
+    },
+    {
+      "title": "Politique budgétaire et multiplicateur",
+      "summary": "La politique budgétaire utilise dépenses publiques et prélèvements pour influencer l’activité et financer les fonctions de l’État. Une politique expansionniste augmente la demande par davantage de dépenses ou moins d’impôts ; une politique restrictive fait l’inverse. Il faut distinguer une décision discrétionnaire des stabilisateurs automatiques, comme la baisse des recettes fiscales lorsque l’activité ralentit. Le multiplicateur traduit les dépenses induites par un premier changement de demande. Dans un modèle simplifié fermé sans impôt proportionnel, il vaut 1/(1 − c), où c est la propension marginale à consommer. Avec un taux d’impôt proportionnel t, il devient 1/[1 − c(1 − t)]. Importations, contraintes d’offre, anticipations et réactions monétaires peuvent modifier fortement le résultat effectif.",
+      "points": [
+        "Instrument Avantage et limite",
+        "Investissement public Peut soutenir demande et capacité productive ; délais de préparation.",
+        "Transferts Ciblage possible ; une part peut être épargnée.",
+        "Baisse d’impôts Incite consommation ou investissement ; effet selon les bénéficiaires.",
+        "Impôts et dépenses automatiques",
+        "Réaction sans nouvelle décision ; amplitude parfois insuffisante.",
+        "Dépenses et impôts n’agissent pas identiquement",
+        "Une dépense publique entre directement dans la demande. Une baisse d’impôt n’y entre que pour la fraction consommée ; son multiplicateur a donc une valeur absolue inférieure dans le modèle simple. Dans le cas très simplifié d’impôts forfaitaires, une hausse égale des dépenses et des impôts produit un multiplicateur de budget équilibré égal à un. Le délai de reconnaissance du problème, le délai de décision et le délai de mise en œuvre peuvent rendre une mesure procyclique si elle intervient trop tard. Évaluer une politique exige également de considérer sa qualité, son financement et ses effets sur l’investissement privé, plutôt que le seul montant annoncé."
+      ],
+      "example": "EXEMPLE 22 — Dépenses publiques — Avec c = 0,80 et t = 25 %, le multiplicateur simplifié vaut 1/[1 − 0,80 × 0,75] = 2,5. Une dépense autonome supplémentaire de 10 pourrait ainsi augmenter le revenu d’équilibre de 25 dans ce modèle. Ce calcul suppose notamment des capacités disponibles et l’absence de mécanismes compensateurs non modélisés."
+    },
+    {
+      "title": "Déficit, dette publique et orientation budgétaire",
+      "summary": "Le déficit est un flux sur une période ; la dette est un stock à une date. Un déficit accru ne prouve pas, à lui seul, qu’un gouvernement a décidé une relance : une récession réduit automatiquement les impôts et augmente certaines prestations. Le solde corrigé du cycle cherche à isoler l’orientation sous-jacente de la politique. La soutenabilité dépend notamment du coût d’emprunt, de la croissance nominale, du solde primaire, de la devise de financement et de la confiance des prêteurs. Une dette élevée peut limiter la marge de réaction à un choc et mobiliser davantage de recettes pour les intérêts. Elle peut aussi financer des investissements utiles dont les bénéfices futurs dépassent le coût.",
+      "points": [
+        "Argument Mécanisme à expliquer",
+        "Éviction de l’investissement Les besoins publics peuvent relever les taux ou mobiliser l’épargne disponible.",
+        "Redistribution intergénérationnelle",
+        "Des contribuables futurs supporteront certains paiements.",
+        "Dette détenue nationalement Les intérêts constituent aussi un revenu pour les résidents détenteurs.",
+        "Financement extérieur Expose à des transferts vers l’étranger et à un éventuel risque de change.",
+        "Équivalence ricardienne et limites",
+        "Selon l’idée d’équivalence ricardienne, des ménages anticipant les impôts futurs peuvent épargner une baisse d’impôt financée par dette. L’effet de relance serait alors réduit. Ce raisonnement dépend d’hypothèses fortes : anticipation de long terme, accès au crédit et attention aux générations futures. Des ménages contraints en liquidité peuvent au contraire dépenser une grande partie du revenu reçu.",
+        "L’efficacité d’une mesure dépend aussi de son caractère temporaire ou durable. Une baisse d’impôt perçue comme permanente peut davantage modifier la consommation ; un investissement public mal choisi peut accroître la dette sans améliorer suffisamment la capacité productive. À l’examen, distinguer le sens immédiat de la politique de ses effets possibles à long terme."
+      ],
+      "example": "EXEMPLE 23 — Distinguer cycle et décision — Le déficit passe de 3 % à 5 % du PIB pendant une contraction, sans changement des barèmes ni des programmes. Une part de la dégradation peut être automatique. Pour juger d’une relance discrétionnaire, comparer les mesures adoptées et le solde structurel plutôt que conclure à partir des deux points de déficit."
+    },
+    {
+      "title": "Banque centrale et transmission monétaire",
+      "summary": "La banque centrale contribue à la stabilité monétaire et au fonctionnement du système de paiement ; elle agit aussi comme banque des banques et, dans certaines circonstances, prêteur en dernier ressort. Ses objectifs précis dépendent de son mandat. Sa crédibilité influence les anticipations et donc la transmission de ses décisions. Une opération d’open market achète ou vend des titres pour agir sur les conditions de liquidité. Les taux directeurs influencent les taux courts et, par les anticipations, d’autres maturités. Les réserves obligatoires modifient les besoins de liquidité des établissements. Le cadre opérationnel effectif doit être distingué du schéma pédagogique simplifié.",
+      "points": [
+        "Illustration 17 — Les canaux de transmission de la politique monétaire",
+        "Source: Bank of England, https://​www​.bankofengland​.co​.uk/​.",
+        "Un resserrement monétaire tend à relever les taux de financement, freiner certains crédits, réduire la valeur actualisée des actifs et modérer la demande. Il peut également soutenir la devise, ce qui réduit les prix d’importation et affecte les exportations nettes. L’effet de change dépend toutefois des anticipations et des politiques étrangères ; il n’est pas mécanique.",
+        "Canal Transmission vers l’économie",
+        "Taux Consommation et investissement sensibles au coût du crédit.",
+        "Actifs Effets de richesse et modification des garanties.",
+        "Change Compétitivité extérieure et inflation importée.",
+        "Anticipations Prix, salaires et décisions de financement.",
+        "Les effets monétaires s’exercent avec des délais variables. Une banque centrale agit donc sur la base de perspectives, avec un risque d’erreur de diagnostic. La stabilité des anticipations et la confiance dans son engagement peuvent réduire le coût économique d’une désinflation.",
+        "Figures de la page 28 :"
+      ],
+      "example": "EXEMPLE 24 — Valorisation et taux — Un flux certain de 105 dans un an vaut 100 avec un taux de 5 %. Avec un taux de 7 %, sa valeur passe à 98,13. Cette mécanique d’actualisation aide à comprendre un canal des taux vers les actifs ; les cours réels réagissent aussi aux nouvelles perspectives de bénéfices et aux primes de risque."
+    },
+    {
+      "title": "Objectifs monétaires, limites et combinaison des politiques",
+      "summary": "Une banque centrale efficace est généralement indépendante dans la conduite de son action, crédible dans ses engagements et transparente sur ses objectifs. L’indépendance ne supprime pas la responsabilité institutionnelle. La communication aide les agents à comprendre la réaction attendue de la banque face à l’inflation et à l’activité. Le ciblage de l’inflation cherche à ancrer les anticipations autour d’un objectif. Le ciblage du taux de change impose une contrainte différente : stabiliser une parité peut nécessiter d’adapter les taux ou d’intervenir sur le marché des devises, même si la situation intérieure appellerait une autre politique.",
+      "points": [
+        "Une hausse du prix de l’énergie peut réduire le revenu réel tout en augmentant l’inflation. Freiner l’ensemble de la demande peut limiter les effets de second tour, mais aussi accentuer le ralentissement. Il faut distinguer le choc initial de sa propagation aux salaires, marges et anticipations.",
+        "Situation Difficulté de politique monétaire",
+        "Choc de demande Inflation et activité peuvent évoluer dans le même sens.",
+        "Choc d’offre négatif Inflation plus élevée et activité plus faible créent un arbitrage.",
+        "Taux très bas La réduction supplémentaire des taux conventionnels est limitée.",
+        "Crédit bloqué La liquidité disponible ne se transforme pas nécessairement en prêts et dépenses.",
+        "Monnaie et budget interagissent",
+        "Une relance budgétaire accompagnée d’un assouplissement monétaire soutient davantage la demande à court terme, sous les conditions usuelles. Une relance combinée à un resserrement monétaire peut déplacer la demande entre secteurs et relever les taux. L’effet net dépend de l’ampleur, des délais et des anticipations suscitées par chaque décision.",
+        "Les achats d’actifs et autres instruments non conventionnels visent notamment à agir sur les conditions financières lorsque les outils classiques sont contraints. Leur efficacité ne signifie pas que toute création de réserves devient immédiatement une dépense privée : la demande de crédit, les bilans bancaires et la confiance restent déterminants."
+      ],
+      "example": "EXEMPLE 25 — Même inflation, diagnostic différent — Une inflation causée par une demande excessive n’appelle pas exactement la même réponse qu’une hausse temporaire des coûts d’importation. Le niveau observé doit être complété par l’analyse des salaires, des capacités, du crédit et des anticipations."
+    },
+    {
+      "title": "Géopolitique, coopération et mondialisation",
+      "summary": "La géopolitique étudie la manière dont la géographie, les ressources, les institutions et les rapports de puissance influencent les décisions des acteurs. La coopération et la compétition coexistent : deux États peuvent commercer tout en s’opposant sur la sécurité ou la technologie. Les entreprises, organisations internationales et autres acteurs non étatiques participent aussi à ces relations. Les intérêts de sécurité fondamentaux occupent souvent une place supérieure aux bénéfices économiques immédiats. L’accès aux ressources, la confiance, l’harmonisation des règles et les institutions peuvent faciliter la coopération. La politique intérieure, le cycle électoral ou les intérêts d’un dirigeant peuvent au contraire modifier rapidement sa direction.",
+      "points": [
+        "Institution Fonction centrale dans le cadre étudié",
+        "FMI Coopération monétaire, surveillance et aide face à des difficultés de balance des paiements.",
+        "Banque mondiale Financement et appui au développement de long terme.",
+        "OMC Cadre des échanges, règles commerciales et règlement des différends.",
+        "Les bénéfices et fragilités de l’intégration",
+        "La mondialisation rapproche les marchés de biens, services, capitaux et informations. Elle permet spécialisation, économies d’échelle et diffusion technologique. Les chaînes de valeur peuvent toutefois concentrer des dépendances : un intrant produit dans un seul pays peut devenir un risque important malgré un faible poids dans le coût total. Les pertes de certains groupes, les préoccupations de souveraineté et les tensions distributives peuvent alimenter un mouvement de recul de l’intégration. Relocalisation, diversification des fournisseurs et stocks de sécurité modifient alors les marges, les investissements et les besoins en fonds de roulement.",
+        "La coopération politique s’évalue par les engagements, leur mise en œuvre et les incitations à les respecter. Un accord annoncé peut réduire une prime de risque sans éliminer les différends sous-jacents. Pour l’investisseur, le sujet n’est pas seulement de prévoir une décision diplomatique, mais d’identifier ses canaux de transmission vers les flux et les taux d’actualisation."
+      ],
+      "example": "EXEMPLE 26 — Une dépendance stratégique — Un constructeur réalise ses ventes dans plusieurs régions mais dépend d’un composant unique fabriqué dans une zone exposée. La diversification de ses clients ne suffit pas à diversifier son risque d’approvisionnement. L’analyse doit suivre le composant jusqu’à ses producteurs et à leurs contraintes."
+    },
+    {
+      "title": "Risque géopolitique et processus d’investissement",
+      "summary": "Le risque géopolitique peut être événementiel, exogène ou thématique. Une élection planifiée possède une date connue mais un résultat incertain ; une catastrophe ou une rupture soudaine peut créer un choc exogène ; une rivalité technologique constitue un thème durable. Ces risques n’ont pas les mêmes horizons ni les mêmes signaux de suivi. Les outils géopolitiques comprennent la diplomatie, les accords commerciaux, les restrictions financières, les sanctions, la politique industrielle, l’information et les moyens militaires. Leur effet dépend de la dépendance du pays ciblé, des possibilités de substitution et de la coopération d’autres acteurs.",
+      "points": [
+        "Canal financier Conséquence possible",
+        "Revenus et coûts Perte d’un débouché, hausse des intrants, logistique plus coûteuse.",
+        "Actifs et financement Actifs bloqués, accès au capital restreint, refinancement plus difficile.",
+        "Taux d’actualisation Prime de risque ou incertitude accrue.",
+        "Devises et matières premières Modification des flux commerciaux et des prix relatifs.",
+        "Traduire un scénario en exposition",
+        "Une analyse utile définit un scénario, évalue sa probabilité, son impact, sa vitesse de transmission et les actifs concernés. Il faut ensuite identifier des signaux permettant de réviser ce scénario : annonces réglementaires, déploiements, restrictions d’exportation, changements de flux ou de comportement d’entreprises.",
+        "Les marchés peuvent avoir déjà intégré une partie du risque. Un événement défavorable moins grave qu’anticipé peut ainsi produire une réaction positive. La variation de prix reflète l’écart entre événement et attentes, et non le seul caractère favorable ou défavorable de la nouvelle. La gestion de ces risques peut passer par diversification, couverture, réduction des concentrations ou adaptation de l’horizon. Une couverture possède un coût et peut être imparfaite. Le raisonnement doit éviter la fausse précision : plusieurs scénarios explicitement reliés aux flux sont souvent plus utiles qu’une prévision unique de calendrier politique."
+      ],
+      "example": "EXEMPLE 27 — Sanctions et portefeuille — Une sanction peut affecter directement une banque ciblée, mais aussi les clients qui utilisent ses paiements et les entreprises dépendantes d’un fournisseur financé par cette banque. Une exposition indirecte peut donc être matérielle même en l’absence de titres du pays sanctionné dans le portefeuille."
+    },
+    {
+      "title": "Commerce international et restrictions",
+      "summary": "Le commerce permet à une économie de consommer au-delà de ce qu’elle pourrait produire seule, grâce à la spécialisation et aux échanges. L’avantage comparatif dépend du coût d’opportunité relatif, pas de la capacité absolue à produire davantage. Même un pays plus efficace dans toutes les activités peut avoir intérêt à commercer. Les gains agrégés n’impliquent pas que tous les groupes gagnent. Certains producteurs affrontent davantage de concurrence ; consommateurs et entreprises utilisant des intrants importés peuvent bénéficier de prix plus bas. La distribution de ces effets explique une part des tensions politiques autour du libre-échange.",
+      "points": [
+        "Pour une petite économie sans pouvoir de marché mondial, un tarif tend à réduire le bien-être total : le gain des producteurs et de l’État ne compense pas les pertes des consommateurs. Deux pertes sèches proviennent de la production intérieure devenue relativement coûteuse et de la consommation découragée.",
+        "Restriction Effets économiques usuels",
+        "Droit de douane Prix intérieur plus élevé, recettes publiques, baisse des échanges.",
+        "Quota d’importation Limite quantitative ; rente attribuée aux détenteurs des droits.",
+        "Subvention à l’exportation Soutien aux producteurs exportateurs, coût budgétaire.",
+        "Barrière non tarifaire Normes, licences ou procédures pouvant limiter l’accès au marché.",
+        "Les effets changent si le pays est suffisamment grand pour influencer les prix mondiaux, si des représailles apparaissent ou si l’on tient compte d’objectifs de sécurité. Une justification stratégique ne fait pas disparaître le coût économique : elle suppose que le bénéfice recherché le compense. À l’examen, distinguer clairement recette de tarif et rente de quota. Le premier verse normalement une recette à l’État importateur ; la seconde dépend de l’attribution des licences et peut bénéficier à des importateurs ou à des exportateurs étrangers."
+      ],
+      "example": "EXEMPLE 28 — Un tarif dans une petite économie — Un bien importé coûte 100. Un droit de douane de 20, intégralement répercuté, porte son prix intérieur à 120. Les producteurs locaux gagnent en compétitivité relative, mais les consommateurs paient davantage et les entreprises qui utilisent ce bien voient leurs coûts augmenter."
+    },
+    {
+      "title": "Blocs commerciaux et intégration régionale",
+      "summary": "Les accords régionaux abaissent les obstacles entre membres à des degrés différents. Une zone de libre-échange supprime certaines barrières internes tout en laissant à chaque pays sa politique envers les pays tiers. Une union douanière ajoute une politique commerciale extérieure commune. Un marché commun permet aussi une plus grande mobilité des facteurs de production.",
+      "points": [
+        "La création de commerce remplace une production intérieure coûteuse par des importations moins coûteuses d’un partenaire. Le détournement de commerce remplace un fournisseur extérieur efficace par un membre moins efficace bénéficiant de la préférence tarifaire. L’effet net d’un accord dépend donc de ces deux mécanismes, ainsi que des gains dynamiques de concurrence et d’investissement.",
+        "Niveau d’intégration Élément supplémentaire",
+        "Zone de libre-échange Réduction des barrières commerciales entre membres.",
+        "Union douanière Tarif extérieur commun.",
+        "Marché commun Mobilité accrue du travail et du capital.",
+        "Union économique Coordination ou harmonisation de politiques économiques.",
+        "Union monétaire Monnaie et politique monétaire communes.",
+        "Intégration et autonomie",
+        "Une intégration plus poussée peut agrandir les marchés, favoriser les économies d’échelle et réduire certains coûts de transaction. Elle exige en contrepartie davantage de coordination et peut limiter les marges de politique nationale. Une monnaie commune supprime le risque de change entre membres mais retire l’instrument d’ajustement du taux de change nominal national. Des économies confrontées à des chocs différents peuvent donc avoir des besoins monétaires divergents. La mobilité du travail, la flexibilité des prix et les mécanismes de transfert influencent leur capacité d’ajustement. Pour analyser un accord, examiner les règles effectivement appliquées, les exceptions et l’exposition sectorielle plutôt que son seul intitulé politique."
+      ],
+      "example": "EXEMPLE 29 — Détournement de commerce — Sans préférence, le fournisseur A coûte 90 plus un tarif de 20, soit 110. Un membre B coûte 105 et devient exonéré grâce à l’accord : il remplace A. Le consommateur paie 105 au lieu de 110, mais l’économie utilise une production plus coûteuse que celle d’A avant tarif ; la recette douanière disparaît aussi."
+    },
+    {
+      "title": "Marché des changes et conventions de cotation",
+      "summary": "Le marché des changes permet échanges commerciaux, investissements, couverture et prise de positions. Il rassemble banques, entreprises, investisseurs, autorités monétaires et intermédiaires. Les contrats au comptant échangent des devises selon leur date de règlement ; les contrats à terme fixent aujourd’hui un échange futur. Les swaps de change combinent deux échanges inverses à des dates différentes. Une cotation doit être lue comme une fraction. Si S = 1,10 USD par EUR, un euro vaut 1,10 dollar. Une hausse de S correspond à une appréciation de l’euro face au dollar, et à une dépréciation du dollar face à l’euro. Inverser la cotation nécessite de prendre son inverse, pas de changer seulement le signe de sa variation.",
+      "points": [
+        "Appréciation de la devise de base = S1/S0 − 1.",
+        "Point de départ Conséquence",
+        "1,10 USD/EUR devient 1,21 L’euro s’apprécie de 10 % en dollars.",
+        "Inverse : EUR/USD Le dollar se déprécie de 1/1,10 − 1 = 9,09 % en euros.",
+        "Cours acheteur / vendeur L’intermédiaire achète la devise de base au bid et la vend à l’ask.",
+        "Nominal et réel",
+        "Le taux de change nominal est le prix d’une monnaie dans une autre. Un taux réel ajuste ce prix par les niveaux de prix des deux économies. Avec une cotation en monnaie domestique par unité étrangère, un indicateur réel peut s’écrire q = S × Pétranger/Pdomestique. Sa variation combine change nominal et inflation relative ; son sens doit toujours être expliqué avec la convention retenue.",
+        "Une devise forte peut réduire le coût des importations mais peser sur certains exportateurs. L’effet sur les bénéfices dépend aussi de la localisation de la production, de la devise des coûts, des couvertures et de la capacité à ajuster les prix.",
+        "Inverser une fourchette de cotation",
+        "Si le cours est exprimé en USD par EUR, l’inversion donne des EUR par USD. Le bid inversé est 1/ask initial et l’ask inversé 1/bid initial : il faut inverser les côtés en même temps que la fraction. Cette règle conserve une fourchette dans le bon ordre. Pour convertir un paiement réel, identifier d’abord la monnaie que l’on vend et celle que l’on achète ; l’intermédiaire applique le côté qui rémunère son service."
+      ],
+      "example": "EXEMPLE 30 — Un coût commercial — Une entreprise américaine doit payer 100 000 EUR. À 1,10 USD/EUR, son coût est 110 000 USD ; à 1,21, il passe à 121 000 USD. Le risque dépend de la devise du paiement, même si le fournisseur ne modifie pas son prix en euros."
+    },
+    {
+      "title": "Régimes de change et circulation des capitaux",
+      "summary": "Les régimes de change vont de l’absence de monnaie nationale indépendante au flottement, en passant par différentes formes d’ancrage. Une parité fixe n’élimine pas tout risque : son maintien dépend des réserves, de la politique économique et de la crédibilité de l’engagement. Une dévaluation correspond à une modification d’une parité administrée ; une dépréciation désigne plus généralement une baisse de valeur sur le marché.",
+      "points": [
+        "Un pays ne peut pas durablement combiner pleine mobilité des capitaux, taux de change strictement fixe et politique monétaire totalement autonome. Si les capitaux circulent, un différentiel de taux incompatible avec l’ancrage crée des flux qui obligent à intervenir ou à modifier la politique.",
+        "Régime Caractéristique principale",
+        "Monnaie étrangère / union monétaire",
+        "Politique monétaire nationale fortement ou totalement abandonnée.",
+        "Caisse d’émission Engagement étroit de conversion, appuyé par des réserves.",
+        "Ancrage fixe ou glissant Parité ou trajectoire défendue, avec règles et marges variables.",
+        "Flottement administré Interventions sans engagement sur une parité unique.",
+        "Flottement libre Prix largement déterminé par l’offre et la demande.",
+        "Capitaux, réserves et restrictions",
+        "Les contrôles de capitaux peuvent viser la stabilité financière, la limitation des sorties, la défense des réserves ou une plus grande autonomie monétaire. Ils peuvent aussi augmenter les coûts de financement, réduire l’investissement et encourager des contournements. Leur effet dépend des instruments couverts et de leur application.",
+        "Une dépréciation ne redresse pas instantanément la balance commerciale. Les contrats et volumes s’ajustent avec retard ; la valeur des importations peut d’abord augmenter. L’amélioration ultérieure dépend des élasticités des volumes, des capacités de production et de la facture d’intrants importés. Il faut distinguer l’effet de prix immédiat de l’effet de quantités progressif."
+      ],
+      "example": "EXEMPLE 31 — Défendre une parité — Une banque centrale vend des réserves en devises et achète sa monnaie pour soutenir celle-ci. Cette intervention ne peut pas être supposée illimitée. Si les sorties persistent, des taux plus élevés, des restrictions ou un ajustement de parité peuvent devenir nécessaires."
+    },
+    {
+      "title": "Cours croisés et change à terme",
+      "summary": "Un cours croisé se calcule en multipliant ou divisant les cotations de façon à annuler la devise intermédiaire. Si l’on connaît des USD par EUR et des JPY par USD, leur produit donne des JPY par EUR. Écrire les unités à chaque étape réduit fortement le risque d’inversion. Le prix à terme est lié au spot et au différentiel de taux par la parité couverte des taux d’intérêt. Pour S et F exprimés en monnaie domestique par unité étrangère, avec des taux simples sur T année :",
+      "points": [
+        "F = S × (1 + rdT)/(1 + rfT).",
+        "Illustration 18 — Deux stratégies couvertes en dollars et en yens",
+        "Placement",
+        "Prêter 1 000 USD à Recevoir USD1,000erdT",
+        "usd =rd=2.00%",
+        "USD1,000",
+        "=1,000e(0.02 × 0.5)",
+        "Capital initial Temps",
+        "USD1,000 t=0",
+        "t=6 mois",
+        "La devise ayant le taux d’intérêt le plus élevé cote normalement avec une décote à terme dans cette convention d’arbitrage. Le taux à terme n’est pas une garantie sur le futur spot : il égalise des placements couverts, sous les hypothèses de financement et de transaction. Avec des taux continus, F = S exp[(rd − rf)T].",
+        "Bid, ask et arbitrage triangulaire",
+        "Avec des fourchettes, il faut appliquer chaque achat au prix vendeur et chaque vente au prix acheteur. Une opportunité apparente peut disparaître après spreads et frais. Pour vérifier un circuit triangulaire, partir d’un montant concret, effectuer successivement les trois conversions puis comparer le montant final au montant initial. Une hausse du forward par rapport au spot peut être une prime pour la devise de base et une décote pour l’autre. La formule seule ne remplace pas la lecture des unités. Il faut également utiliser la même échéance et la même convention de taux pour les deux devises.",
+        "Figures de la page 36 :"
+      ],
+      "example": "EXEMPLE 32 — Forward et points — Le spot est 1,10 USD/EUR ; les taux annuels simples sont 5 % aux États-Unis et 3 % en zone euro. À un an, F = 1,10 × 1,05/1,03 = 1,12136 USD/EUR. Si un point vaut 0,0001, l’écart de 0,02136 représente environ 213,6 points à terme."
+    },
+    {
+      "title": "Révision économique : du scénario aux actifs",
+      "summary": "Relier les matières",
+      "points": [
+        "Une entreprise cyclique, endettée et importatrice ne réagit pas comme une entreprise défensive, peu endettée et exportatrice. Un même choc de taux ou de change agit à travers la demande, les coûts, les prix, le service de la dette et la valorisation. L’analyse économique doit donc être reliée au modèle économique de l’émetteur. Une hausse des taux peut simultanément ralentir les ventes sensibles au crédit, accroître le coût du financement variable et relever le taux d’actualisation. Une appréciation de la devise domestique peut réduire les coûts importés, mais diminuer la valeur des ventes étrangères converties. Le résultat net dépend des expositions réelles et des couvertures.",
+        "Choc Questions à poser à l’analyste",
+        "Recul de la demande Les coûts sont-ils fixes ? Les stocks montent-ils ?",
+        "Inflation des intrants L’entreprise peut-elle répercuter ses coûts et avec quel délai ?",
+        "Hausse des taux Quelle dette est variable ou doit être refinancée ?",
+        "Tension géopolitique Quels clients, fournisseurs et flux financiers sont exposés ?",
+        "Restriction commerciale Qui supporte la hausse de prix et existe-t-il des substituts ?",
+        "CAS CORRIGÉ — Marge et monnaie",
+        "Un distributeur achète un produit 80 USD et le vend 100 EUR. À 1,25 USD/EUR, son coût est 64 EUR et sa marge brute 36 %. Si l’euro tombe à 1 USD/EUR sans ajustement de prix ni couverture, le coût devient 80 EUR et la marge 20 %. Le volume vendu ne change pas nécessairement immédiatement, mais la rentabilité est déjà affectée.",
+        "Trois contrôles avant de conclure",
+        "D’abord, distinguer un mouvement anticipé d’une surprise : les prix d’actifs réagissent aux nouvelles par rapport aux attentes. Ensuite, distinguer effet de court terme et ajustement de long terme. Enfin, identifier les hypothèses tenues constantes : taux étrangers, prix de vente, volumes, comportement des concurrents et financement. Une politique expansionniste n’implique pas automatiquement une hausse de chaque marché. Son effet dépend de la situation initiale, de la réponse des autres autorités, des contraintes d’offre et de la crédibilité. Une réponse de révision convaincante explique une chaîne causale précise et reconnaît les mécanismes qui peuvent la renforcer ou la compenser."
+      ],
+      "example": ""
+    }
+  ]
+}

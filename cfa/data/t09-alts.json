@@ -1,0 +1,278 @@
+{
+  "id": "t09-alts",
+  "index": 8,
+  "number": 9,
+  "name": "Alternative Investments",
+  "session": 2,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "synthesis",
+    "map",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Private Equity & Private Debt, Immobilier (REITs), Infrastructures, Matières premières (contango/backwardation), Hedge Funds (frais, high-water mark) et actifs numériques.",
+  "los": [
+    "Comparer les modes d'investissement alternatif (fonds, co-investissement, direct) et leurs structures de frais (management fee, performance fee, hurdle rate, high-water mark).",
+    "Décrire les caractéristiques du Private Equity (LBO, Venture Capital, courbe en J) et de la dette privée.",
+    "Analyser l'immobilier (direct vs REITs), les infrastructures et les matières premières (roll yield, contango vs backwardation).",
+    "Comprendre les principales stratégies de Hedge Funds et les spécificités des actifs numériques."
+  ],
+  "maps": [
+    {
+      "t": "Classes d'actifs alternatifs & Structures de frais",
+      "r": [
+        "Alternative Investments",
+        [
+          [
+            "Structures & Frais",
+            [
+              [
+                "GP (General Partner) vs LP (Limited Partner)"
+              ],
+              [
+                "Management fee (1–2 %) + Performance fee / Carried interest (15–20 %)"
+              ],
+              [
+                "Hurdle rate (Hard vs Soft) & High-Water Mark"
+              ],
+              [
+                "Waterfall : Deal-by-deal vs Whole-of-fund + Clawback"
+              ]
+            ]
+          ],
+          [
+            "Private Capital",
+            [
+              [
+                "Venture Capital (amorçage → expansion) & LBO (levier, cash flows stables)"
+              ],
+              [
+                "Courbe en J (rendements négatifs initiaux puis sorties)"
+              ],
+              [
+                "Private Debt (direct lending, mezzanine, distressed)"
+              ]
+            ]
+          ],
+          [
+            "Real Assets",
+            [
+              [
+                "Immobilier (direct, fonds privés, REITs cotés liquides)"
+              ],
+              [
+                "Infrastructures (brownfield = flux stables vs greenfield = construction)"
+              ],
+              [
+                "Matières premières : Spot + Collateral yield + Roll yield"
+              ]
+            ]
+          ],
+          [
+            "Hedge Funds & Digital",
+            [
+              [
+                "Stratégies : Equity L/S, Event-Driven, Relative Value, Macro"
+              ],
+              [
+                "Actifs numériques (blockchain, volatilité élevée, corrélation variable)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [],
+  "flashcards": [
+    {
+      "id": "cfa-t09-fc1",
+      "question": "Quelle différence entre un « Hard Hurdle Rate » et un « Soft Hurdle Rate » ?",
+      "expectation": "Assiette de calcul de la commission de performance",
+      "clues": [
+        "Au-dessus du seuil uniquement vs sur tout le rendement"
+      ],
+      "bullets": [
+        {
+          "text": "Hard Hurdle : la commission de performance s'applique uniquement à la fraction du rendement AU-DELÀ du hurdle rate.",
+          "depth": 0
+        },
+        {
+          "text": "Soft Hurdle : une fois le seuil franchi, la commission s'applique sur la TOTALITÉ du rendement (souvent via une clause de catch-up).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t09-fc2",
+      "question": "À quoi sert une clause de High-Water Mark dans un Hedge Fund ?",
+      "expectation": "Protection de l'investisseur après une perte",
+      "clues": [
+        "Éviter de payer deux fois la même hausse"
+      ],
+      "bullets": [
+        {
+          "text": "Empêche le gérant de percevoir une commission de performance tant que la valeur liquidative n'a pas dépassé son plus haut historique précédent.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t09-fc3",
+      "question": "Pourquoi observe-t-on une « courbe en J » (J-curve) dans les fonds de Private Equity ?",
+      "expectation": "Profil des flux et TRI sur la durée de vie du fonds",
+      "clues": [
+        "Frais et appels de capitaux au début, sorties plus tard"
+      ],
+      "bullets": [
+        {
+          "text": "Les premières années cumulent frais de gestion (sur capital engagé) et coûts d'investissement avant toute cession (TRI négatif), puis les sorties (IPO, rachats) font remonter fortement le TRI.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t09-fc4",
+      "question": "Quelle différence entre Contango et Backwardation sur les contrats Futures de matières premières ?",
+      "expectation": "Position du prix Futures vs Spot et signe du Roll Yield",
+      "clues": [
+        "Contango : Futures > Spot"
+      ],
+      "bullets": [
+        {
+          "text": "Contango : prix Futures > prix Spot → Roll Yield NÉGATIF (on vend le contrat proche moins cher et on rachète le suivant plus cher).",
+          "depth": 0
+        },
+        {
+          "text": "Backwardation : prix Futures < prix Spot → Roll Yield POSITIF.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t09-fc5",
+      "question": "Quelle est la distinction entre une infrastructure « Greenfield » et « Brownfield » ?",
+      "expectation": "Stade de développement et profil de risque",
+      "clues": [
+        "Neuf à construire vs déjà en exploitation"
+      ],
+      "bullets": [
+        {
+          "text": "Greenfield : projet à construire (risque de construction élevé, rendement attendu plus fort).",
+          "depth": 0
+        },
+        {
+          "text": "Brownfield : actif déjà construit et générateur de cash flows réguliers (risque plus faible).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t09-fc6",
+      "question": "À quoi sert une clause de « Clawback » en Private Equity ?",
+      "expectation": "Récupération d'un trop-perçu de carried interest",
+      "clues": [
+        "Utile surtout dans un waterfall deal-by-deal"
+      ],
+      "bullets": [
+        {
+          "text": "Oblige le GP à restituer aux LPs le carried interest perçu trop tôt sur les premiers deals gagnants si des pertes ultérieures font passer le fonds global sous le seuil convenu.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-hffee",
+      "name": "Frais Hedge Fund « 2 and 20 » (net de management fee)",
+      "tag": "Frais & Waterfalls",
+      "summary": "Calcule les frais de gestion, la commission de performance et le rendement net pour l'investisseur.",
+      "latex": "\\text{Mgmt Fee} = m \\cdot V_{\\text{fin}} \\quad;\\quad \\text{Perf Fee} = p \\cdot \\max\\!\\left(0,\\; V_{\\text{fin}} - V_{\\text{début}} - \\text{Mgmt Fee}\\right)",
+      "vars": [
+        {
+          "sym": "m",
+          "desc": "Taux de frais de gestion (ex. 2 %)"
+        },
+        {
+          "sym": "p",
+          "desc": "Taux de commission de performance (ex. 20 %)"
+        },
+        {
+          "sym": "V_{\\text{début}}, V_{\\text{fin}}",
+          "desc": "Actifs en début de période et en fin de période avant frais"
+        }
+      ],
+      "example": {
+        "given": "Début = 100 M€, Fin brut = 120 M€ (+20 %), frais 2 % sur fin + 20 % net de frais de gestion.",
+        "calcLatex": "\\text{Mgmt} = 2{,}40\\text{ M€} \\;;\\; \\text{Perf} = 20\\%(17{,}60) = 3{,}52\\text{ M€} \\implies V_{\\text{net}} = 114{,}08\\text{ M€}",
+        "result": "Rendement net investisseur = +14,08 %."
+      },
+      "qcmIds": [
+        "cfa-t09-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-comm",
+      "name": "Décomposition du rendement des Futures Matières Premières",
+      "tag": "Commodities",
+      "summary": "Le rendement total d'une exposition sur Futures matières premières se compose de trois sources distinctes.",
+      "latex": "R_{\\text{total}} \\approx R_{\\text{spot}} + R_{\\text{roll}} + R_{\\text{collateral}}",
+      "vars": [
+        {
+          "sym": "R_{\\text{spot}}",
+          "desc": "Variation du prix au comptant de la matière première"
+        },
+        {
+          "sym": "R_{\\text{roll}}",
+          "desc": "Roll yield (> 0 en backwardation, < 0 en contango)"
+        },
+        {
+          "sym": "R_{\\text{collateral}}",
+          "desc": "Rendement du collatéral placé en bons du Trésor"
+        }
+      ],
+      "example": {
+        "given": "Spot +4 %, marché en backwardation (roll yield +2 %), taux sans risque collatéral +3 %.",
+        "calcLatex": "R_{\\text{total}} \\approx 4\\% + 2\\% + 3\\% = +9\\%",
+        "result": "Rendement total ≈ +9 %."
+      },
+      "qcmIds": [
+        "cfa-t09-q2"
+      ]
+    }
+  ],
+  "qcmCount": 638,
+  "syntheses": [
+    {
+      "title": "Private Equity, Private Debt et structures de frais (2 & 20)",
+      "summary": "Les investissements alternatifs offrent diversification et prime d'illiquidité, au prix d'une valorisation moins fréquente et de structures de frais asymétriques.",
+      "points": [
+        "Limited Partnership : le General Partner (GP) gère le fonds avec responsabilité illimitée ; les Limited Partners (LP) apportent le capital avec responsabilité limitée.",
+        "Frais Hedge Funds / PE : frais de gestion (sur capital engagé en PE, sur AUM en Hedge Fund) + commission de surperformance (carried interest / incentive fee) encadrée par un hurdle rate (hard ou soft) et un High-Water Mark (HWM).",
+        "Courbe en J (J-curve) en Private Equity : rendement négatif au début (frais + appels de fonds), puis fort redressement lors des cessions. Mesuré par MOIC et TRI."
+      ],
+      "example": "EXEMPLE — Hedge Fund démarrant à 100 M€, frais 2 % (sur AUM de fin) et 20 % au-delà du HWM (100 M€) net de frais de gestion. Si le fonds monte à 120 M€ : management fee = 2,4 M€, gain net = 17,6 M€, incentive fee = 3,52 M€ → rendement net LP = 14,08 %."
+    },
+    {
+      "title": "Immobilier, Infrastructures, Matières premières et Actifs numériques",
+      "summary": "Chaque sous-classe alternative répond à des moteurs économiques distincts : flux indexés sur l'inflation, structure à terme des futures ou effets de réseau.",
+      "points": [
+        "Immobilier & REITs : les REITs cotés apportent liquidité et distribution obligatoire élevée, mais corrèlent davantage aux actions à court terme que l'immobilier direct.",
+        "Matières premières : rendement total sur futures = Collateral Yield + Spot Return + Roll Yield. En backwardation (F < S), le roll yield est positif ; en contango (F > S), il est négatif.",
+        "Actifs numériques : rendement très volatil, corrélation instable, risque de conservation/réglementaire ; valorisation liée à l'adoption réseau et à la rareté programmée."
+      ],
+      "example": "EXEMPLE — Un contrat pétrole spot cote 80 $, le future 3 mois cote 77 $ (backwardation, convenience yield élevé). En roulant long le contrat, l'investisseur capte un roll yield positif."
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "id": "t05-corpfin",
+  "index": 4,
+  "number": 5,
+  "name": "Corporate Finance",
+  "session": 1,
+  "weightLabel": "6–9 %",
+  "weightMid": 7.5,
+  "tabs": [
+    "synthesis",
+    "map",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Gouvernance d'entreprise, décisions d'investissement et de financement, coût du capital (WACC), structure financière (Modigliani-Miller) et gestion du besoin en fonds de roulement.",
+  "los": [
+    "Comparer les formes juridiques d'entreprise et analyser les conflits d'agence ainsi que les mécanismes de gouvernance (ESG inclus).",
+    "Calculer le coût moyen pondéré du capital (WACC) en intégrant le bouclier fiscal de la dette.",
+    "Analyser les théories de structure du capital (Modigliani-Miller, trade-off, pecking order).",
+    "Évaluer la liquidité court terme via le cycle de conversion de trésorerie (Cash Conversion Cycle)."
+  ],
+  "maps": [
+    {
+      "t": "Gouvernance, WACC & Structure du capital",
+      "r": [
+        "Corporate Finance",
+        [
+          [
+            "Gouvernance & ESG",
+            [
+              [
+                "Conflit principal-agent (actionnaires vs dirigeants)"
+              ],
+              [
+                "Conseil d'administration (indépendance, comités audit/rémunération)"
+              ],
+              [
+                "Facteurs ESG matériels (risques climatiques, sociaux, gouvernance)"
+              ]
+            ]
+          ],
+          [
+            "Coût du capital",
+            [
+              [
+                "WACC = w_d·r_d(1−t) + w_p·r_p + w_e·r_e"
+              ],
+              [
+                "Pondérations toujours en VALEURS DE MARCHÉ (ou cibles)"
+              ],
+              [
+                "Coût des fonds propres via CAPM"
+              ]
+            ]
+          ],
+          [
+            "Structure du capital",
+            [
+              [
+                "MM sans impôts : valeur indépendante du levier"
+              ],
+              [
+                "MM avec impôts : V_L = V_U + t·D (bouclier fiscal)"
+              ],
+              [
+                "Static Trade-Off : arbitrage bouclier fiscal vs détresse financière"
+              ],
+              [
+                "Pecking Order : autofinancement > dette > actions"
+              ]
+            ]
+          ],
+          [
+            "Working Capital",
+            [
+              [
+                "CCC = DIO + DSO − DPO"
+              ],
+              [
+                "Sources primaires (cash, lignes de crédit) vs secondaires (cessions)"
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "id": "cfa-t05-calc1",
+      "category": "Coût du capital",
+      "title": "Calcul du WACC avec bouclier fiscal",
+      "prompt": "Une entreprise cible une structure financière composée de 60 % de fonds propres (coût r_e = 10 %) et 40 % de dette (coût avant impôt r_d = 5 %). Le taux marginal d'imposition est de 25 %. Quel est son WACC ?",
+      "inputs": [
+        {
+          "label": "w_e / r_e",
+          "value": "60 % / 10 %"
+        },
+        {
+          "label": "w_d / r_d",
+          "value": "40 % / 5 %"
+        },
+        {
+          "label": "Taux d'impôt t",
+          "value": "25 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Coût de la dette après impôt",
+          "detail": "r_d × (1 − t) = 5 % × (1 − 0,25) = 3,75 %.",
+          "latex": "r_d(1 - t) = 5\\% \\times 0{,}75 = 3{,}75\\%"
+        },
+        {
+          "title": "Moyenne pondérée (WACC)",
+          "detail": "WACC = 0,60 × 10 % + 0,40 × 3,75 % = 6,00 % + 1,50 % = 7,50 %.",
+          "latex": "\\text{WACC} = 0{,}60(10\\%) + 0{,}40(3{,}75\\%) = 7{,}50\\%"
+        }
+      ],
+      "answer": "WACC = 7,50 %",
+      "trap": "Les dividendes sur actions préférentielles ou ordinaires ne sont PAS déductibles fiscalement : seul r_d est multiplié par (1 − t)."
+    },
+    {
+      "id": "cfa-t05-calc2",
+      "category": "Working Capital",
+      "title": "Cycle de conversion de trésorerie (Cash Conversion Cycle)",
+      "prompt": "Une société détient ses stocks en moyenne 45 jours (DIO), encaisse ses clients en 35 jours (DSO) et règle ses fournisseurs en 30 jours (DPO). Calculez son CCC.",
+      "inputs": [
+        {
+          "label": "DIO",
+          "value": "45 jours"
+        },
+        {
+          "label": "DSO",
+          "value": "35 jours"
+        },
+        {
+          "label": "DPO",
+          "value": "30 jours"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Formule du CCC",
+          "detail": "CCC = DIO + DSO − DPO = 45 + 35 − 30 = 50 jours.",
+          "latex": "\\text{CCC} = 45 + 35 - 30 = 50\\text{ jours}"
+        }
+      ],
+      "answer": "50 jours (un CCC plus court réduit le besoin de financement court terme)",
+      "trap": "Un CCC négatif (ex. grande distribution encaissant comptant avant de payer ses fournisseurs) est un avantage de trésorerie, pas une erreur."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t05-fc1",
+      "question": "Quelles pondérations utiliser dans la formule du WACC ?",
+      "expectation": "Valeur comptable vs valeur de marché / cible",
+      "clues": [
+        "Toujours regarder le coût marginal futur"
+      ],
+      "bullets": [
+        {
+          "text": "Les pondérations cibles en valeur de marché (target market value weights), jamais les valeurs comptables historiques.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc2",
+      "question": "Dans la théorie du Pecking Order, quel est l'ordre de préférence des sources de financement ?",
+      "expectation": "Ordre justifié par l'asymétrie d'information",
+      "clues": [
+        "Interne → Dette → Actions"
+      ],
+      "bullets": [
+        {
+          "text": "1. Financement interne (bénéfices mis en réserve) · 2. Dette · 3. Émission d'actions nouvelles en dernier recours (signal négatif perçu par le marché).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc3",
+      "question": "Que dit la proposition I de Modigliani-Miller AVEC impôts sur les sociétés (sans coûts de faillite) ?",
+      "expectation": "Relation entre V_L et V_U",
+      "clues": [
+        "Bouclier fiscal de la dette"
+      ],
+      "bullets": [
+        {
+          "text": "V_L = V_U + t × D : la valeur de l'entreprise endettée augmente de la valeur actuelle du bouclier fiscal.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc4",
+      "question": "Quelle différence entre source primaire et source secondaire de liquidité ?",
+      "expectation": "Impact sur l'activité normale",
+      "clues": [
+        "Cash/crédit vs cession d'actifs"
+      ],
+      "bullets": [
+        {
+          "text": "Primaire : liquidités, flux d'exploitation, lignes de crédit bancaires (sans perturber l'activité).",
+          "depth": 0
+        },
+        {
+          "text": "Secondaire : renégociation de dette, cession d'actifs, dépôt de bilan (coût élevé ou signal de tension).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc5",
+      "question": "Pourquoi les coûts irrécupérables (sunk costs) sont-ils exclus de l'analyse NPV d'un projet ?",
+      "expectation": "Principe des flux incrémentaux",
+      "clues": [
+        "Déjà dépensés quelle que soit la décision"
+      ],
+      "bullets": [
+        {
+          "text": "Seuls les flux futurs incrémentaux après impôt comptent ; les coûts déjà engagés ne varient pas selon qu'on accepte ou rejette le projet (en revanche, les coûts d'opportunité et externalités/cannibalisations sont inclus).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t05-fc6",
+      "question": "Qu'est-ce qu'une structure à double catégorie d'actions (dual-class shares) en gouvernance ?",
+      "expectation": "Effet sur les droits de vote et le risque d'agence",
+      "clues": [
+        "Fondateurs vs minoritaires"
+      ],
+      "bullets": [
+        {
+          "text": "Accorde des droits de vote multiples à une catégorie (souvent fondateurs), créant un écart entre contrôle et détention économique (risque pour les actionnaires minoritaires).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-wacc",
+      "name": "Coût Moyen Pondéré du Capital (WACC)",
+      "tag": "Coût du capital",
+      "summary": "Taux d'actualisation de référence reflétant le coût marginal pondéré de la dette (après bouclier fiscal) et des fonds propres.",
+      "latex": "\\text{WACC} = w_d \\, r_d (1 - t) + w_p \\, r_p + w_e \\, r_e",
+      "vars": [
+        {
+          "sym": "w_d, w_p, w_e",
+          "desc": "Pondérations cibles en valeur de marché (dette, préf., actions)"
+        },
+        {
+          "sym": "r_d(1-t)",
+          "desc": "Coût de la dette après économie d'impôt"
+        },
+        {
+          "sym": "r_e",
+          "desc": "Coût des fonds propres ordinaires (CAPM ou DDM)"
+        }
+      ],
+      "example": {
+        "given": "60 % equity (r_e = 10 %), 40 % dette (r_d = 5 %), taux d'impôt t = 25 %.",
+        "calcLatex": "\\text{WACC} = 0{,}60(10\\%) + 0{,}40(5\\%)(0{,}75) = 7{,}50\\%",
+        "result": "WACC = 7,50 %."
+      },
+      "qcmIds": [
+        "cfa-t05-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-mm",
+      "name": "Modigliani-Miller Proposition I (avec impôts)",
+      "tag": "Structure du capital",
+      "summary": "En présence d'impôts sur les sociétés (sans coûts de détresse), la dette crée de la valeur à hauteur du bouclier fiscal.",
+      "latex": "V_L = V_U + t \\cdot D",
+      "vars": [
+        {
+          "sym": "V_L",
+          "desc": "Valeur de l'entreprise endettée (Levered)"
+        },
+        {
+          "sym": "V_U",
+          "desc": "Valeur de l'entreprise non endettée (Unlevered)"
+        },
+        {
+          "sym": "t \\cdot D",
+          "desc": "Valeur actuelle du bouclier fiscal d'une dette perpétuelle D"
+        }
+      ],
+      "example": {
+        "given": "Entreprise sans dette V_U = 500 M€, émission de dette permanente D = 100 M€, t = 25 %.",
+        "calcLatex": "V_L = 500 + 0{,}25(100) = 525\\text{ M€}",
+        "result": "V_L = 525 M€ (+25 M€ de bouclier fiscal)."
+      },
+      "qcmIds": [
+        "cfa-t05-q4"
+      ]
+    },
+    {
+      "id": "cfa-fm-ccc",
+      "name": "Cycle de Conversion de Trésorerie (Cash Conversion Cycle)",
+      "tag": "Working Capital",
+      "summary": "Nombre de jours pendant lesquels la trésorerie est immobilisée entre le paiement des fournisseurs et l'encaissement des clients.",
+      "latex": "\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}",
+      "vars": [
+        {
+          "sym": "\\text{DIO}",
+          "desc": "Days of Inventory on Hand (durée de stockage)"
+        },
+        {
+          "sym": "\\text{DSO}",
+          "desc": "Days of Sales Outstanding (délai clients)"
+        },
+        {
+          "sym": "\\text{DPO}",
+          "desc": "Days of Payables Outstanding (délai fournisseurs)"
+        }
+      ],
+      "example": {
+        "given": "DIO = 45 jours, DSO = 35 jours, DPO = 30 jours.",
+        "calcLatex": "\\text{CCC} = 45 + 35 - 30 = 50\\text{ jours}",
+        "result": "50 jours à financer en besoin en fonds de roulement."
+      },
+      "qcmIds": [
+        "cfa-t05-q2"
+      ]
+    }
+  ],
+  "qcmCount": 636,
+  "syntheses": [
+    {
+      "title": "Formes juridiques et caractéristiques des émetteurs",
+      "summary": "Une activité peut être exercée en entreprise individuelle, en partenariat ou dans une société dotée d’une personnalité juridique distincte. Ces formes répartissent différemment responsabilité, contrôle, financement et fiscalité. L’entreprise individuelle est simple à établir, mais lie généralement plus directement le patrimoine et les risques du propriétaire à ceux de l’activité. Une société à responsabilité limitée constitue une entité distincte de ses actionnaires. Leur perte est normalement limitée à leur investissement, sous les réserves du droit applicable. La séparation entre propriétaires et dirigeants facilite la mobilisation de capitaux mais crée des conflits d’intérêts potentiels. La continuité de l’entité ne dépend pas nécessairement de la présence d’un propriétaire précis.",
+      "points": [
+        "Forme Conséquences à comparer",
+        "Entreprise individuelle Contrôle direct, financement souvent limité, responsabilité personnelle.",
+        "Partenariat Ressources et compétences partagées ; responsabilité selon le statut des associés.",
+        "Société Personnalité distincte, financement par dette et fonds propres, gouvernance formalisée.",
+        "Coté ne signifie pas simplement « grand »",
+        "Une société cotée offre généralement davantage de liquidité et de transparence sur le prix de ses actions. Elle supporte aussi des obligations d’information et les coûts de cotation. Une société privée peut être importante, mais son actionnariat, ses transferts de titres et son accès aux capitaux obéissent à d’autres contraintes. Une émission d’actions nouvelles apporte des fonds à la société. Une vente d’actions existantes entre investisseurs modifie l’actionnariat sans financer directement l’entreprise. Une introduction en bourse peut combiner les deux. Une sortie de cote change la liquidité et le régime d’information, sans supprimer nécessairement la personnalité juridique.",
+        "La fiscalité peut intervenir au niveau de l’entité, de ses propriétaires ou des deux. Il faut comparer le traitement complet des bénéfices et distributions, plutôt que conclure à partir d’un seul taux nominal."
+      ],
+      "example": "EXEMPLE 33 — Financement ou transfert ? — Le fondateur vend 20 millions d’actions existantes à des investisseurs : il reçoit le produit de la vente. Si la société émet en parallèle 5 millions d’actions nouvelles, seule cette seconde opération apporte directement des capitaux à l’entreprise, avant frais."
+    },
+    {
+      "title": "Créanciers, actionnaires et parties prenantes",
+      "summary": "Les créanciers disposent de paiements contractuels et d’un rang de remboursement généralement supérieur à celui des actionnaires. Leur gain est souvent plafonné par le contrat, tandis que leur risque dépend de la capacité de remboursement. Les actionnaires détiennent un droit résiduel : ils bénéficient de la hausse de valeur après satisfaction des autres créances, mais absorbent davantage les pertes. La société interagit aussi avec salariés, clients, fournisseurs, collectivités et régulateurs. Leurs intérêts ne coïncident pas toujours à court terme. Réduire excessivement la qualité pour améliorer une marge immédiate peut détruire la fidélité des clients et la valeur à long terme.",
+      "points": [
+        "Partie prenante Intérêt et point de tension",
+        "Actionnaire Valorisation, dividendes, droits de vote ; horizon et contrôle.",
+        "Créancier Service de la dette, garanties, limitation des risques.",
+        "Dirigeant et salarié Rémunération, emploi, développement ; incitations.",
+        "Client et fournisseur Qualité, continuité, prix et délais de paiement.",
+        "Autorité publique Fiscalité, emploi, conformité et externalités.",
+        "ESG et matérialité financière",
+        "Les facteurs environnementaux concernent notamment énergie, climat, ressources et pollution. Les facteurs sociaux touchent sécurité, capital humain, produits et relations avec les communautés. La gouvernance couvre contrôle, conseil, droits des investisseurs et conduite des affaires. Leur importance varie selon le secteur et l’émetteur.",
+        "L’analyse ESG ne consiste pas seulement à compter des engagements. Elle relie des facteurs matériels aux revenus, charges, investissements, actifs et risques de financement. Une amélioration peut réduire certains risques ou créer des opportunités, mais son coût, son calendrier et la crédibilité de l’exécution doivent être évalués. Les détenteurs de dette et d’actions peuvent diverger sur un projet très risqué : l’actionnaire conserve une part du potentiel favorable, tandis que le créancier supporte une dégradation du risque de remboursement sans bénéficier proportionnellement de la hausse."
+      ],
+      "example": "EXEMPLE 34 — Risque partagé — Un producteur dépend d’une ressource en eau locale. Une restriction peut réduire sa production, augmenter ses coûts, déclencher un conflit avec les communautés et affaiblir sa capacité à rembourser sa dette. Le risque environnemental devient ainsi aussi un risque opérationnel, social et financier."
+    },
+    {
+      "title": "Gouvernance et conflits d’agence",
+      "summary": "Une relation principal-agent apparaît lorsqu’un acteur délègue une décision à un autre. Les actionnaires délèguent la gestion aux dirigeants, mais ceux-ci peuvent rechercher rémunération, prestige ou sécurité personnelle plutôt que valeur de l’entreprise. L’asymétrie d’information rend le contrôle imparfait et crée des coûts d’agence. Les conflits existent également entre actionnaires majoritaires et minoritaires, entre créanciers et actionnaires, ou entre société et autres parties prenantes. Une transaction avec une partie liée peut transférer de la valeur au détenteur du contrôle, même si l’entreprise paraît globalement rentable.",
+      "points": [
+        "Mécanisme Rôle et limite",
+        "Conseil d’administration Supervision et décisions majeures ; indépendance et compétences nécessaires.",
+        "Comité d’audit Suivi de l’information et du contrôle ; dépend de la qualité de ses travaux.",
+        "Rémunération et participation Aligner les incitations ; peut encourager court-termisme ou risque excessif.",
+        "Droits des actionnaires Vote, information et contestation ; efficacité selon concentration et protections.",
+        "Covenants de dette Limiter certaines actions risquées ; rigidité et renégociation possibles.",
+        "Ce que l’analyste doit examiner",
+        "La composition du conseil, les compétences, la séparation des responsabilités, les transactions liées et la transparence des rémunérations renseignent sur le contrôle. Une structure formellement conforme peut rester inefficace si les administrateurs n’ont ni information suffisante ni capacité de contradiction.",
+        "Une bonne gouvernance peut améliorer la qualité des décisions, la gestion des risques et l’accès au financement. Une mauvaise gouvernance expose à des pertes opérationnelles, réglementaires, réputationnelles et financières. Le coût du capital peut augmenter lorsque les investisseurs exigent une compensation pour le risque d’expropriation ou d’information trompeuse. La gouvernance n’est donc pas un sujet séparé de la valorisation. Elle influence les flux attendus, leur fiabilité et le taux auquel les investisseurs acceptent de les financer.",
+        "Le cycle d’exploitation relie achats, production, ventes et encaissements. La comptabilisation d’un bénéfice et l’encaissement correspondant ne surviennent pas toujours au même moment. Une entreprise peut être rentable tout en manquant de trésorerie si ses stocks et ses créances absorbent trop de liquidités.",
+        "Illustration 19 — Du paiement des intrants au recouvrement des ventes",
+        "Encaissement",
+        "Production",
+        "Le cycle de conversion de trésorerie mesure le temps pendant lequel les fonds restent immobilisés entre paiement des fournisseurs et encaissement des clients. Il s’écrit CCC = DIO + DSO − DPO. Les jours de stocks et de fournisseurs utilisent habituellement le coût des ventes ou les achats selon la définition ; les jours clients utilisent les ventes à crédit lorsque disponibles.",
+        "DIO = stocks moyens / coût des ventes × 365 ; DSO = créances moyennes / ventes × 365.",
+        "DPO = dettes fournisseurs moyennes / coût des ventes × 365, si cette approximation est retenue.",
+        "La liquidité est la capacité à honorer les engagements proches. Elle dépend des actifs disponibles, de leur convertibilité réelle et de l’accès aux financements. Les ressources primaires proviennent notamment de la trésorerie, des flux opérationnels et des lignes de crédit ; les ressources secondaires comprennent des ventes d’actifs ou des restructurations souvent plus coûteuses. Une créance douteuse ou un stock obsolète peut gonfler un ratio sans fournir de liquidité. Les retards d’encaissement sont des freins à la liquidité ; les paiements accélérés ou retraits de financement créent des pressions. La comparaison sectorielle et la saisonnalité sont indispensables pour interpréter les ratios.",
+        "Figures de la page 41 :"
+      ],
+      "example": "EXEMPLE 36 — Besoin de financement — Avec 50 jours de stocks, 40 jours clients et 35 jours fournisseurs, le CCC est de 55 jours. Ramener le DSO à 30 jours réduit le cycle à 45 jours, mais la politique de recouvrement ne doit pas détruire une clientèle rentable."
+    },
+    {
+      "title": "Gestion du fonds de roulement et financement court",
+      "summary": "La gestion du fonds de roulement cherche à maintenir la continuité de l’activité sans immobiliser inutilement du capital. Plus de stocks protège parfois les ventes et la production, mais augmente les coûts et le risque d’obsolescence. Des conditions clients généreuses soutiennent le chiffre d’affaires tout en allongeant l’encaissement et en accroissant le risque de défaut.",
+      "points": [
+        "Illustration 20 — Politiques prudente, modérée et agressive",
+        "Modérée « adossée »",
+        "Prudente",
+        "Agressive",
+        "Actifs courants élevés",
+        "Actifs courants modérés",
+        "Actifs courants réduits",
+        "par rapport aux ventes",
+        "par rapport aux ventes",
+        "par rapport aux ventes",
+        "Financement davantage",
+        "Financement davantage",
+        "Adosser les financements : actifs stables à long terme actifs variables à court terme",
+        "à long terme",
+        "à court terme",
+        "Ressources longues",
+        "Permanents Actifs courants",
+        "Permanents Actifs courants",
+        "Permanents Actifs courants",
+        "Ressources longues",
+        "Dette et capitaux propres",
+        "Ressources longues",
+        "Dette et capitaux propres",
+        "Dette et capitaux propres",
+        "Dettes à",
+        "court terme Variables Actifs courants",
+        "Variables Actifs courants",
+        "Dettes à",
+        "Variables Actifs courants",
+        "Dettes à",
+        "court terme",
+        "court terme",
+        "Une politique prudente conserve davantage d’actifs courants et finance une plus grande part des besoins par des ressources longues. Elle réduit certains risques de refinancement, mais peut coûter davantage. Une politique agressive utilise davantage de passifs courts et de faibles marges de liquidité : elle peut améliorer le rendement, au prix d’une plus grande vulnérabilité. La politique d’adossement cherche à financer les besoins permanents à long terme et les fluctuations temporaires à court terme. La frontière entre permanent et saisonnier exige une analyse historique ; elle ne se déduit pas uniquement de l’étiquette comptable « courant ».",
+        "Décision Arbitrage économique",
+        "Les financements courts comprennent crédit bancaire, lignes renouvelables, crédit fournisseur ou cession de créances. Comparer coût total, garanties, covenants, flexibilité et disponibilité en période de stress. Une ligne annoncée n’est pas nécessairement mobilisable sans conditions.",
+        "Figures de la page 42 :"
+      ],
+      "example": ""
+    },
+    {
+      "title": "Investissements et processus d’allocation du capital",
+      "summary": "Un investissement engage des ressources aujourd’hui pour obtenir des bénéfices futurs. Les projets peuvent maintenir l’activité, répondre à une obligation réglementaire, développer un métier existant ou ouvrir une nouvelle activité. Le degré d’incertitude et les critères de décision varient : un projet de conformité obligatoire peut surtout exiger de choisir la solution la moins coûteuse compatible avec la règle.",
+      "points": [
+        "Illustration 21 — Générer, analyser, prioriser puis contrôler les projets",
+        "L’allocation du capital commence par les idées et l’analyse, puis organise la sélection des projets et leur financement. Le suivi après investissement compare réalisations et hypothèses. Il doit servir à apprendre, et non seulement à défendre la décision initiale.",
+        "Raisonner en flux incrémentaux",
+        "Les flux pertinents sont ceux qui changent à cause du projet. Les coûts irrécupérables déjà engagés sont exclus de la décision future. Le coût d’opportunité d’un actif utilisé, la cannibalisation d’un produit existant et les besoins supplémentaires en fonds de roulement sont au contraire pertinents. La fiscalité et le calendrier des flux peuvent modifier fortement la valeur.",
+        "Élément Traitement dans l’analyse",
+        "Étude déjà payée Coût irrécupérable : exclu de la décision future.",
+        "Terrain déjà détenu Inclure le coût d’opportunité de l’usage alternatif.",
+        "Déduire la contribution perdue.",
+        "Ventes transférées d’un ancien produit",
+        "Stock supplémentaire Décaissement puis récupération éventuelle.",
+        "Les flux du projet doivent être cohérents avec le taux d’actualisation retenu. Inclure les intérêts dans des flux déjà actualisés par un coût moyen pondéré du capital peut compter deux fois le financement. L’analyse doit aussi distinguer rentabilité comptable et création de valeur économique.",
+        "Figures de la page 43 :"
+      ],
+      "example": "EXEMPLE 38 — Le coût d’un actif « gratuit » — Une entreprise utilise un entrepôt qu’elle possède déjà mais qu’elle pourrait louer 100 000 par an. L’absence de paiement nouveau ne rend pas son usage gratuit : les loyers abandonnés constituent un coût d’opportunité."
+    },
+    {
+      "title": "VAN, TRI et rendement du capital investi",
+      "summary": "La valeur actuelle nette mesure la richesse créée après rémunération des ressources au taux exigé. Elle additionne tous les flux actualisés, y compris l’investissement initial négatif. Une VAN positive signifie que le projet dépasse ce rendement requis, sous les hypothèses de flux et de risque retenues.",
+      "points": [
+        "VAN = CF0 + Σ CFt/(1 + r)t.",
+        "Le taux interne de rentabilité, ou TRI, est le taux qui annule la VAN. Pour des flux conventionnels, un décaissement suivi d’encaissements, un TRI supérieur au taux exigé conduit généralement à accepter le projet. Des changements répétés de signe peuvent produire plusieurs TRI ou rendre sa lecture peu utile.",
+        "Indicateur Ce qu’il mesure et sa limite",
+        "VAN Valeur absolue créée ; dépend des flux et du taux.",
+        "TRI Taux implicite du projet ; peut mal classer des projets de tailles ou calendriers différents.",
+        "ROIC Résultat opérationnel après impôt rapporté au capital investi ; mesure comptable selon les conventions.",
+        "Choisir entre projets exclusifs",
+        "Si deux projets s’excluent, la VAN au coût du capital approprié prime normalement pour maximiser la valeur. Un petit projet peut avoir un TRI très élevé et créer moins de richesse qu’un grand projet au TRI plus faible. Les différences de durée, de risque et les contraintes de capital nécessitent une comparaison adaptée.",
+        "Un ROIC supérieur au coût du capital suggère une création de valeur sur les ressources investies, mais sa mesure peut être affectée par l’âge des actifs, l’amortissement ou les conventions comptables. Il ne remplace pas une projection de flux pour évaluer une décision nouvelle. L’analyse de sensibilité fait varier un paramètre ; l’analyse de scénarios combine plusieurs hypothèses cohérentes. Elles montrent les conditions de succès et les sources de risque, sans attribuer automatiquement une probabilité à chaque résultat."
+      ],
+      "example": "EXEMPLE 39 — Un projet en trois ans — Un investissement de 100 rapporte 40 à la fin de chacune des trois prochaines années. Au taux de 8 %, sa VAN vaut −100 + 40/1,08 + 40/1,08² + 40/1,08³ = 3,08. Son TRI est environ 9,70 %. Les deux critères conduisent ici à accepter le projet."
+    },
+    {
+      "title": "Options réelles et erreurs d’investissement",
+      "summary": "Une décision d’investissement n’est pas toujours irréversible et figée. La direction peut parfois attendre, développer, réduire, abandonner ou réorienter un projet lorsque l’information évolue. Cette flexibilité constitue une option réelle. Une VAN calculée sur un unique plan rigide peut sous-estimer sa valeur.",
+      "points": [
+        "Le coût d’attente compte autant que le bénéfice d’information : un concurrent peut entrer, une licence expirer ou des ventes être perdues. La flexibilité ne doit pas être ajoutée arbitrairement comme un pourcentage de valeur. Il faut identifier la décision réalisable, ses conditions, ses coûts et les états dans lesquels elle sera exercée.",
+        "Option Source de valeur",
+        "Différer Attendre une information avant d’engager des ressources.",
+        "Étendre Augmenter la capacité si la demande dépasse les attentes.",
+        "Abandonner Limiter les pertes en vendant ou fermant l’activité.",
+        "Modifier l’exploitation Changer intrants, produits ou rythme de production.",
+        "Investissement par étapes Conditionner les décaissements suivants aux premiers résultats.",
+        "Reconnaître les biais de décision",
+        "L’ancrage sur une prévision initiale, l’excès de confiance et le coût irrécupérable peuvent conduire à poursuivre un projet défavorable. Un dirigeant peut aussi privilégier la taille ou la visibilité de son activité plutôt que le rendement économique. La concurrence pour des budgets internes favorise parfois des hypothèses trop optimistes. Un contrôle utile confronte les hypothèses aux taux de base, examine un scénario défavorable et compare les prévisions aux réalisations. La revue après investissement permet d’améliorer l’estimation des délais et coûts futurs. Une bonne décision peut aboutir à un mauvais résultat par hasard ; inversement, un résultat favorable ne valide pas automatiquement le processus utilisé. La cohérence entre stratégie, contraintes financières et capacité d’exécution complète les critères quantitatifs. Un projet à VAN théorique positive peut être mal exécuté si l’entreprise ne possède pas les compétences ou le financement nécessaires."
+      ],
+      "example": "EXEMPLE 40 — Investir en deux étapes — Un lancement complet coûte 20 millions. Une phase pilote de 2 millions permet d’observer la demande avant d’engager les 18 millions restants. Si la première phase fournit une information utile et permet réellement de renoncer, elle peut réduire les pertes dans les mauvais scénarios, même si son coût unitaire est supérieur."
+    },
+    {
+      "title": "Coût du capital et structure financière",
+      "summary": "Le coût du capital est le rendement exigé par les apporteurs de ressources en fonction du risque. Le coût des fonds propres rémunère une créance résiduelle plus risquée ; le coût de la dette reflète les conditions contractuelles et le risque de crédit. Le coût moyen pondéré du capital, ou WACC, combine ces exigences à partir des poids de financement pertinents.",
+      "points": [
+        "WACC = wErE + wDrD(1 − t), lorsque les intérêts sont fiscalement déductibles.",
+        "Les pondérations sont généralement fondées sur les valeurs de marché, car elles reflètent le coût d’opportunité actuel des capitaux. Des actions privilégiées ou d’autres sources peuvent ajouter des composantes. Le taux d’impôt appliqué au bouclier fiscal doit correspondre à l’économie effectivement accessible dans le cadre étudié.",
+        "Facteur Incidence possible sur le financement",
+        "Stabilité des flux Capacité à supporter des paiements contractuels.",
+        "Actifs tangibles Garanties disponibles et récupération potentielle.",
+        "Croissance et options futures Besoin de flexibilité et risque de sous-investissement.",
+        "Fiscalité et réglementation Avantage de la dette et contraintes de structure.",
+        "Conditions de marché Coûts, accès et échéances disponibles.",
+        "Le taux doit correspondre au projet",
+        "Le WACC d’une entreprise ne convient pas automatiquement à chaque projet. Une activité plus risquée ou une autre structure de financement peut nécessiter un taux différent. Actualiser tous les investissements au même taux favorise indûment les plus risqués et pénalise parfois les plus sûrs. L’endettement peut réduire le coût moyen au départ grâce au coût contractuel et à l’avantage fiscal, mais le risque supplémentaire relève ensuite les rendements exigés. Comparer la seule dette bon marché à des fonds propres plus chers néglige cette interaction. Les contrats de location créent également des engagements de financement. Leur prise en compte économique est nécessaire pour comparer des sociétés qui achètent leurs actifs et d’autres qui les louent."
+      ],
+      "example": "EXEMPLE 41 — Calculer un WACC — Une société est financée à 60 % par fonds propres au coût de 10 % et à 40 % par dette au coût de 5 %. Avec un taux d’impôt de 25 %, le WACC est 0,60 × 10 % + 0,40 × 5 % × 0,75 = 7,50 %."
+    },
+    {
+      "title": "Modigliani–miller : isoler l’effet de la dette",
+      "summary": "Les propositions de Modigliani–Miller servent à distinguer la valeur des actifs de celle de leur financement dans un cadre théorique. Sans impôt, coûts de transaction ou détresse financière, avec les hypothèses de marché du modèle, modifier la dette ne change pas la valeur totale de l’entreprise. La structure financière redistribue le risque entre les détenteurs de créances.",
+      "points": [
+        "Illustration 22 — Sans impôt, la dette relève le coût des fonds propres",
+        "re",
+        "rO + (rO – rd) D",
+        "E",
+        "r0",
+        "La proposition II sans impôt exprime cette compensation : rE = r0 + (r0 − rD)D/E. Le coût des fonds propres augmente avec le levier, tandis que le WACC reste constant dans ce cadre. Le coût plus faible de la dette n’est donc pas une source gratuite de valeur. En introduisant un impôt sur les sociétés et la déductibilité des intérêts, la dette crée un bouclier fiscal. Avec une dette permanente et les hypothèses simplifiées du modèle, VL = VU + tD. Le coût des fonds propres devient rE = r0 + (r0 − rD)(1 − t)D/E.",
+        "Illustration 23 — Valeur théorique et économie fiscale de la dette",
+        "Valeur de l’entreprise (V)",
+        "VL = VU + tD",
+        "VU (sans dette)",
+        "Dette (D)",
+        "La conclusion extrême selon laquelle il faudrait maximiser la dette vient de l’absence de coûts de détresse dans cette version du modèle. Elle ne constitue pas une recommandation de financement réelle. Le risque de défaut, les coûts d’agence, les impôts personnels et la flexibilité modifient l’arbitrage.",
+        "Figures de la page 47 :"
+      ],
+      "example": "EXEMPLE 42 — Bouclier fiscal simplifié — Une entreprise sans dette vaut 100 millions. Une dette permanente de 40 millions et un taux d’impôt de 25 % donnent une valeur théorique endettée de 110 millions, si le bouclier vaut tD et si les autres hypothèses du modèle sont respectées."
+    },
+    {
+      "title": "Structure optimale et hiérarchie du financement",
+      "summary": "La théorie du compromis met en balance l’avantage fiscal de la dette et les coûts attendus de détresse financière. Ces coûts ne sont pas limités aux frais juridiques de faillite : perte de clients, départ de salariés, difficultés fournisseurs et investissements abandonnés peuvent détruire de la valeur avant toute procédure formelle.",
+      "points": [
+        "Illustration 24 — Bouclier fiscal, détresse financière et dette optimale",
+        "Valeur de l’entreprise (V)",
+        "VL = VU + tD",
+        "Valeur maximale de l’entreprise",
+        "V = Valeur effective",
+        "VU (sans dette)",
+        "0 D* Dette (D)",
+        "Niveau optimal",
+        "d’endettement",
+        "Une structure optimale cherche le niveau qui maximise la valeur dans ce cadre. Une structure cible est l’objectif de financement retenu par la direction ; la structure observée peut s’en écarter temporairement à cause des marchés, d’acquisitions ou de variations de cours. La théorie de la hiérarchie des financements décrit une préférence pour les ressources internes, puis la dette, puis les émissions d’actions. L’asymétrie d’information peut rendre une émission d’actions coûteuse : les investisseurs peuvent y voir un signal de surévaluation. Cette théorie ne suppose pas nécessairement une cible unique de levier.",
+        "Approche Idée centrale",
+        "Compromis statique Arbitrer avantage fiscal et coûts attendus de détresse.",
+        "Hiérarchie des financements Limiter les coûts d’information et de financement externe.",
+        "Coûts d’agence Levier et contrats modifient les incitations des dirigeants et investisseurs.",
+        "Le poids cible de dette doit être distingué de sa valeur comptable historique. Une hausse du cours des actions réduit mécaniquement le ratio dette/valeur totale, sans remboursement de dette. Revenir vers une cible peut exiger une nouvelle émission ou une réallocation des ressources. Pour juger une décision, examiner le risque de l’activité, la maturité de la dette, les garanties, les clauses contractuelles et la résistance des flux dans un scénario défavorable. Un ratio de levier comparable ne signifie pas nécessairement un risque identique.",
+        "Figures de la page 48 :"
+      ],
+      "example": "EXEMPLE 43 — Préserver une capacité d’emprunt — Une entreprise aux opportunités d’investissement incertaines peut conserver moins de dette que ne le suggère une simple maximisation du bouclier fiscal. La capacité de financer rapidement un futur projet peut posséder une valeur importante."
+    },
+    {
+      "title": "Modèle économique, revenus et effets de réseau",
+      "summary": "Le modèle économique explique qui est le client, quelle valeur lui est offerte, comment cette valeur est produite et comment l’entreprise est rémunérée. Il relie proposition commerciale, ressources, partenaires, distribution et structure de coûts. La rentabilité ne peut pas être comprise par la seule description d’un produit. Les revenus peuvent provenir d’une vente ponctuelle, d’abonnements, de commissions, de licences, de publicité ou d’une combinaison. Un prix faible pour une catégorie d’utilisateurs peut être cohérent si un autre groupe finance la plateforme. Le chiffre d’affaires brut peut aussi différer selon que l’entreprise agit comme principal ou intermédiaire.",
+      "points": [
+        "Illustration 25 — Une plateforme relie plusieurs groupes d’utilisateurs",
+        "Les effets de réseau apparaissent lorsque la valeur du service pour un utilisateur dépend de la participation d’autres utilisateurs. Ils peuvent être directs au sein d’un même groupe, ou croisés entre groupes. Plus de restaurants peut attirer des clients ; davantage de clients peut attirer restaurants et livreurs. Ces boucles ne garantissent ni la rentabilité ni l’absence de concurrence.",
+        "Question Lien avec les prévisions",
+        "Acquérir un client Coût commercial, délai de retour et qualité de la croissance.",
+        "Fidéliser Résiliation, fréquence d’usage et revenus récurrents.",
+        "Produire et distribuer Actifs requis, partenaires, coûts fixes et variables.",
+        "Monétiser Prix, commissions, capacité de répercussion et concurrence.",
+        "Une innovation peut changer le canal de distribution, la tarification ou l’organisation sans inventer un produit entièrement nouveau. L’analyste doit tester sa soutenabilité : barrières à l’entrée, imitation, dépendance à un fournisseur et intensité capitalistique.",
+        "Figures de la page 49 :"
+      ],
+      "example": "EXEMPLE 44 — Abonnement et résultat — Une plateforme augmente ses abonnés de 15 %, mais son revenu moyen par abonné baisse de 10 %. Sans autres effets, le revenu progresse de 1,15 × 0,90 − 1 = 3,5 %, et non de 5 %. Les coûts d’acquisition et de service déterminent ensuite si cette croissance crée de la valeur."
+    },
+    {
+      "title": "Révision émetteurs : créer de la valeur sans fragiliser la trésorerie",
+      "summary": "Une entreprise crée de la valeur lorsqu’elle investit dans des activités dont les flux rémunèrent suffisamment le capital engagé. Cette création peut être compromise par une mauvaise gouvernance, un financement trop fragile ou un besoin de trésorerie mal anticipé. Rentabilité, liquidité et solvabilité sont donc liées sans être équivalentes.",
+      "points": [
+        "Cas intégré",
+        "Une société prévoit un projet de 200, auquel s’ajoute immédiatement un BFR de 20. Les flux opérationnels annuels après impôt sont de 90 pendant trois ans, avant variation de BFR ; les 20 sont intégralement récupérés à la fin. Au taux de 8 %, la VAN est −220 + 90/1,08 + 90/1,08² + 110/1,08³ = 27,81 environ. Oublier le BFR surestime la valeur du projet. Le compter comme une charge annuelle permanente sans récupération annoncée la sous-estimerait. Une étude déjà payée ne doit pas être ajoutée une seconde fois à l’investissement futur ; un actif dont l’usage prive l’entreprise d’un loyer doit être pris en compte à son coût d’opportunité.",
+        "Diagnostic Question décisive",
+        "VAN positive Les hypothèses de flux et le taux de risque sont-ils cohérents ?",
+        "TRI élevé Le projet est-il exclusif et de taille comparable aux alternatives ?",
+        "Trésorerie tendue La croissance absorbe-t-elle des stocks ou créances ?",
+        "Dette bon marché Quel effet sur le coût des fonds propres et le refinancement ?",
+        "Résultat en hausse Le gain vient-il de l’exploitation ou d’un choix comptable ?",
+        "QUESTION CORRIGÉE — Allonger les paiements",
+        "Passer de 30 à 50 jours fournisseurs réduit le CCC de 20 jours, toutes choses égales par ailleurs. Cette amélioration arithmétique peut toutefois coûter un escompte, dégrader les relations ou provoquer des ruptures. Le meilleur CCC n’est pas automatiquement le plus bas possible.",
+        "L’allocation du capital doit être évaluée sur plusieurs années. Les acquisitions, rachats d’actions, dividendes et remboursements de dette sont des usages concurrents des ressources. Un rachat d’actions ne crée pas mécaniquement de valeur parce qu’il réduit le nombre de titres ; son prix, son financement et les opportunités abandonnées comptent. Une conclusion de qualité combine calcul et interprétation : expliquer le résultat, identifier son moteur et préciser l’hypothèse dont dépend le plus la décision."
+      ],
+      "example": ""
+    }
+  ]
+}

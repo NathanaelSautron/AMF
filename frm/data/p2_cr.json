@@ -1,0 +1,273 @@
+{
+  "number": 6,
+  "part": 2,
+  "session": 2,
+  "shortCode": "CR",
+  "name": "Credit Risk Measurement & Management",
+  "weightLabel": "20 % (Part II)",
+  "weightMid": 20,
+  "sectionsRef": "CR 3–23",
+  "summary": "Modèle structurel de Merton (Distance to Default), taux de hasard & probabilité de survie, Credit VaR (Vasicek), CDS, CVA / DVA, netting et Wrong-Way Risk.",
+  "syntheses": [
+    {
+      "title": "Modèles structurels (Merton), intensité (Hazard Rate) et Credit VaR (CR 5–13)",
+      "summary": "Merton relie le défaut à la valeur de marché des actifs (option sur la firme) ; les modèles à intensité modélisent le défaut par un taux de hasard λ et calibrent directement les spreads de CDS.",
+      "points": [
+        "Merton : Equity = Call(V, K), Dette = Dette sans risque − Put(V, K), PD risque-neutre = N(−d₂).",
+        "Hazard rate constant λ : Probabilité de survie S(t) = e^{−λt}, PD cumulée = 1 − e^{−λt}, Spread CDS ≈ λ × LGD.",
+        "Vasicek Credit VaR (Bâle IRB) : dépend de la PD, de la LGD et de la corrélation d'actifs ρ."
+      ]
+    },
+    {
+      "title": "Risque de contrepartie, CVA, Compensation (CCP) et Titrisation (CR 16–23)",
+      "summary": "Sur les dérivés OTC, le netting bilatéral, le collatéral (CSA) et les CCP réduisent drastiquement l'exposition ; la CVA valorise le risque de contrepartie résiduel.",
+      "points": [
+        "CVA ≈ (1 − R) Σ DF(t_i)·EE(t_i)·PD(t_{i−1}, t_i). BCVA = CVA − DVA.",
+        "Wrong-Way Risk (WWR) : exposition positivement corrélée à la PD de la contrepartie (ex. acheter un CDS sur une banque auprès d'une banque du même pays).",
+        "Titrisation (tranches Equity / Mezzanine / Senior) : une hausse de la corrélation de défaut profite à la tranche Equity et nuit à la tranche Senior."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-cr-merton",
+      "name": "Modèle de Merton & Probabilité de défaut (CR 5, CR 9)",
+      "latex": "E_0 = V_0 N(d_1) - K e^{-rT} N(d_2), \\qquad \\text{PD}_{\\text{RN}} = N(-d_2), \\qquad \\text{DD} = \\frac{\\ln(V_0/K) + (\\mu - \\tfrac{1}{2}\\sigma_V^2)T}{\\sigma_V\\sqrt{T}}",
+      "example": {
+        "given": "Une hausse de σ_V augmente E₀ (Vega > 0) et réduit D₀ (Vega < 0)",
+        "result": "élargissement du spread de crédit."
+      },
+      "qcmIds": [
+        "frm-cr-q1"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{DD}",
+          "desc": "Distance to Default (en nombre d'écarts-types au-dessus du seuil de dette K)"
+        },
+        {
+          "sym": "E_0 + D_0 = V_0",
+          "desc": "Actions = Long Call(V, K) ; Dette risquée = Dette sans risque − Put(V, K)"
+        }
+      ],
+      "tag": "Part II · CR"
+    },
+    {
+      "id": "frm-cr-hazard",
+      "name": "Hazard Rate, Survie & Approximation Spread CDS (CR 9, CR 13)",
+      "latex": "S(t) = e^{-\\lambda t}, \\qquad \\text{PD}(0,t) = 1 - e^{-\\lambda t}, \\qquad s_{\\text{CDS}} \\approx \\lambda \\cdot \\text{LGD} = \\lambda(1 - R)",
+      "example": {
+        "given": "λ = 2 % par an",
+        "result": "Survie à 3 ans = e^{−0,06} = 94,18 % ; PD cumulée 3 ans = 5,82 %. Avec R = 40 %, s_CDS ≈ 120 bps."
+      },
+      "qcmIds": [
+        "frm-cr-q2"
+      ],
+      "vars": [
+        {
+          "sym": "\\lambda",
+          "desc": "Intensité de défaut instantanée (hazard rate)"
+        },
+        {
+          "sym": "s_{\\text{CDS}}",
+          "desc": "Spread annuel du CDS en décimal (ex. 120 bps = 0,012)"
+        }
+      ],
+      "tag": "Part II · CR"
+    },
+    {
+      "id": "frm-cr-vasicek",
+      "name": "Credit VaR — Modèle Vasicek à 1 facteur (Bâle IRB) (CR 10–11)",
+      "latex": "WCDR(\\alpha, \\rho) = N\\!\\left(\\frac{N^{-1}(\\text{PD}) + \\sqrt{\\rho}\\,N^{-1}(\\alpha)}{\\sqrt{1 - \\rho}}\\right), \\qquad \\text{CVaR} = \\text{EAD}\\cdot\\text{LGD}\\cdot(WCDR - \\text{PD})",
+      "example": {
+        "given": "Si ρ",
+        "result": "0, WCDR → PD (diversification parfaite, UL = 0) ; si ρ augmente, le capital UL augmente fortement."
+      },
+      "qcmIds": [
+        "frm-cr-q3"
+      ],
+      "vars": [
+        {
+          "sym": "WCDR",
+          "desc": "Worst-Case Default Rate au quantile α (99,9 % sous Bâle II/III)"
+        },
+        {
+          "sym": "\\rho",
+          "desc": "Corrélation d'actifs entre emprunteurs (plus ρ est élevé, plus la queue s'épaissit)"
+        }
+      ],
+      "tag": "Part II · CR"
+    },
+    {
+      "id": "frm-cr-cva",
+      "name": "CVA — Credit Valuation Adjustment (CR 19)",
+      "latex": "\\text{CVA} \\approx (1 - R) \\sum_{i=1}^n \\text{DF}(t_i)\\,\\text{EE}(t_i)\\,\\text{PD}(t_{i-1}, t_i)",
+      "example": {
+        "given": "Approximation rapide : CVA ≈ s_CDS × EPE × T (où EPE = Expected Positive Exposure).",
+        "result": "Approximation rapide : CVA ≈ s_CDS × EPE × T (où EPE = Expected Positive Exposure)."
+      },
+      "qcmIds": [
+        "frm-cr-q4"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{EE}(t_i)",
+          "desc": "Expected Exposure (moyenne des valeurs positives max(V,0) à la date t_i)"
+        },
+        {
+          "sym": "\\text{PD}(t_{i-1}, t_i)",
+          "desc": "Probabilité marginale de défaut entre t_{i−1} et t_i"
+        }
+      ],
+      "tag": "Part II · CR"
+    },
+    {
+      "id": "frm-cr-netting",
+      "name": "Facteur de Netting sur portefeuille de dérivés (CR 16)",
+      "latex": "\\text{Netting Factor} = \\frac{\\text{Net Exposure}}{\\text{Gross Exposure}} = \\frac{\\sqrt{n + n(n-1)\\bar{\\rho}}}{n}",
+      "example": {
+        "given": "Pour n = 2 transactions non corrélées (ρ̄ = 0) : Netting Factor = √2 / 2 = 70,7 % (réduction d'exposition de 29,3 %).",
+        "result": "Pour n = 2 transactions non corrélées (ρ̄ = 0) : Netting Factor = √2 / 2 = 70,7 % (réduction d'exposition de 29,3 %)."
+      },
+      "qcmIds": [
+        "frm-cr-q5"
+      ],
+      "vars": [
+        {
+          "sym": "n",
+          "desc": "Nombre de transactions de même exposition individuelle"
+        },
+        {
+          "sym": "\\bar{\\rho}",
+          "desc": "Corrélation moyenne entre les valeurs de marché des transactions"
+        }
+      ],
+      "tag": "Part II · CR"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-cr-fc1",
+      "hasNum": false,
+      "question": "Dans le modèle de Merton, quel est l'effet d'une hausse de volatilité des actifs σ_V sur E₀ et D₀ ?",
+      "answer": "E₀ augmente (les actionnaires détiennent un Call) et D₀ diminue (les créanciers ont vendu un Put), ce qui élargit le spread de crédit.",
+      "clues": [
+        "Vega > 0 pour Equity, Vega < 0 pour Dette."
+      ]
+    },
+    {
+      "id": "frm-cr-fc2",
+      "hasNum": false,
+      "question": "Comment relier rapidement le spread d'un CDS au taux de hasard λ et au recouvrement R ?",
+      "answer": "Spread CDS ≈ λ × (1 − R) = λ × LGD. Donc λ ≈ s_CDS / (1 − R).",
+      "clues": [
+        "λ ≈ s / LGD."
+      ]
+    },
+    {
+      "id": "frm-cr-fc3",
+      "hasNum": false,
+      "question": "Qu'est-ce que le Wrong-Way Risk (WWR) ?",
+      "answer": "Une corrélation défavorable (positive) entre l'exposition à une contrepartie et sa probabilité de défaut (ex. recevoir un put sur sa propre action de la part d'une banque).",
+      "clues": [
+        "L'exposition grossit au pire moment."
+      ]
+    },
+    {
+      "id": "frm-cr-fc4",
+      "hasNum": false,
+      "question": "Quel est l'effet d'une hausse de la corrélation de défaut sur les tranches Equity et Senior d'un CDO ?",
+      "answer": "La tranche Equity prend de la valeur (plus de chance de zéro défaut simultané) tandis que la tranche Senior perd de la valeur (plus de chance de défauts en cascade).",
+      "clues": [
+        "Senior déteste la corrélation."
+      ]
+    },
+    {
+      "id": "frm-cr-fc5",
+      "hasNum": false,
+      "question": "Quelle différence entre EE (Expected Exposure) et PFE (Potential Future Exposure) ?",
+      "answer": "EE est la moyenne des expositions positives futures (utilisée pour le pricing CVA) ; PFE est un quantile élevé (ex. 95 % ou 99 %, analogue à une VaR d'exposition pour les limites de crédit).",
+      "clues": [
+        "Moyenne (CVA) vs Quantile (limites)."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-cr-q1",
+      "diff": "E",
+      "num": false,
+      "q": "Dans le modèle structurel de Merton, la position des créanciers obligataires équivaut à :",
+      "o": [
+        "Un call acheté sur les actifs de la firme",
+        "Une obligation sans risque moins un put sur les actifs de la firme",
+        "Un put acheté sur les capitaux propres",
+        "Une position longue sur les actifs sans plafond"
+      ],
+      "a": 1,
+      "hint": "D_T = min(V_T, K) = K − max(K − V_T, 0).",
+      "e": "Les créanciers sont exposés à la baisse si V_T < K (Short Put) et plafonnés à K si V_T ≥ K."
+    },
+    {
+      "id": "frm-cr-q2",
+      "diff": "E",
+      "num": true,
+      "q": "Un émetteur a un taux de hasard constant λ = 2 % par an et un taux de recouvrement de 40 %. Quelle est sa probabilité de survie à 3 ans ?",
+      "o": [
+        "90,48 %",
+        "94,18 %",
+        "96,00 %",
+        "98,02 %"
+      ],
+      "a": 1,
+      "hint": "S(t) = e^{−λt}.",
+      "e": "S(3) = e^{−0,02 × 3} = e^{−0,06} ≈ 94,18 % (PD cumulée = 5,82 %)."
+    },
+    {
+      "id": "frm-cr-q3",
+      "diff": "M",
+      "num": false,
+      "q": "Dans une titrisation en 3 tranches (Equity, Mezzanine, Senior), une hausse marquée de la corrélation de défaut entre créances sous-jacentes :",
+      "o": [
+        "Augmente la valeur de la tranche Senior et réduit celle de l'Equity",
+        "Augmente la valeur de la tranche Equity et réduit celle de la Senior",
+        "Réduit simultanément les 3 tranches",
+        "N'a aucun impact sur les tranches"
+      ],
+      "a": 1,
+      "hint": "Forte corrélation = tout va bien ensemble ou tout s'effondre ensemble.",
+      "e": "Une corrélation élevée concentre les issues aux extrêmes : moins de défauts isolés (bon pour Equity), plus de défauts massifs atteignant la Senior (mauvais pour Senior)."
+    },
+    {
+      "id": "frm-cr-q4",
+      "diff": "M",
+      "num": false,
+      "q": "Lequel de ces exemples illustre un Wrong-Way Risk (WWR) ?",
+      "o": [
+        "Acheter un CDS sur un État auprès d'une grande banque de ce même État",
+        "Acheter un call pétrole auprès d'une compagnie aérienne",
+        "Vendre un swap de taux contre un collatéral en cash EUR",
+        "Compenser un swap via une chambre de compensation (CCP)"
+      ],
+      "a": 0,
+      "hint": "Si l'État fait défaut, la valeur du CDS explose au moment même où la banque locale fait défaut.",
+      "e": "L'exposition positive sur le CDS grimpe précisément quand la probabilité de défaut de la banque garante bondit (WWR classique)."
+    },
+    {
+      "id": "frm-cr-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Deux dérivés OTC de même exposition individuelle et de corrélation nulle (ρ̄ = 0) sont couverts par un accord de netting bilatéral. Quel est le Netting Factor ?",
+      "o": [
+        "50,0 %",
+        "70,7 %",
+        "86,6 %",
+        "100,0 %"
+      ],
+      "a": 1,
+      "hint": "√(n + n(n−1)ρ̄) / n avec n = 2 et ρ̄ = 0.",
+      "e": "Netting Factor = √2 / 2 ≈ 70,7 % (économie d'exposition de 29,3 %)."
+    }
+  ],
+  "index": 5
+}

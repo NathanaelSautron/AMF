@@ -1,0 +1,300 @@
+{
+  "number": 1,
+  "part": 1,
+  "session": 1,
+  "shortCode": "FRM",
+  "name": "Foundations of Risk Management",
+  "weightLabel": "20 % (Part I)",
+  "weightMid": 20,
+  "sectionsRef": "FRM 1 · FRM 5 · FRM 6",
+  "summary": "Gouvernance des risques, CAPM, mesures de performance ajustées du risque (Sharpe, Treynor, Jensen, IR, Sortino) et modèles multifactoriels (APT, Fama-French).",
+  "syntheses": [
+    {
+      "title": "Architecture de la gestion des risques et gouvernance (FRM 1)",
+      "summary": "Une gestion des risques efficace identifie, quantifie et alloue les risques connus et inconnus en distinguant clairement appétit pour le risque, tolérance et limites opérationnelles.",
+      "points": [
+        "Trois lignes de défense : 1) Business units (propriétaires du risque), 2) Contrôle des risques & Conformité (CRO indépendant), 3) Audit interne (assurance indépendante au Conseil).",
+        "Risques financiers majeurs : marché, crédit, liquidité (financement & marché), opérationnel, juridique/conformité et stratégique.",
+        "L'appétit pour le risque est fixé par le Conseil d'administration et décliné en limites quantitatives (VaR, stress tests, plafonds de concentration)."
+      ]
+    },
+    {
+      "title": "CAPM, ratios de performance et modèles multifactoriels (FRM 5–6)",
+      "summary": "Le choix du ratio de performance dépend de la diversification du portefeuille : risque total (σ) pour un portefeuille global, risque systématique (β) pour une sous-poche bien diversifiée.",
+      "points": [
+        "Ratio de Sharpe : excès de rendement par unité de volatilité totale σ (pente de la CAL/CML).",
+        "Ratio de Treynor & Alpha de Jensen : utilisent le bêta (pertinents pour évaluer un titre ou un gérant au sein d'un portefeuille diversifié).",
+        "APT & Fama-French (3/5 facteurs) : étendent le CAPM à plusieurs facteurs systématiques (Marché, Taille SMB, Valeur HML, Profitabilité RMW, Investissement CMA)."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-frm-capm",
+      "name": "CAPM & Bêta systématique (FRM 5)",
+      "latex": "E(R_i) = R_f + \\beta_i\\,[E(R_m) - R_f], \\qquad \\beta_i = \\frac{\\text{Cov}(R_i, R_m)}{\\sigma_m^2} = \\rho_{i,m}\\frac{\\sigma_i}{\\sigma_m}",
+      "example": {
+        "given": "Avec R_f = 3 %, E(R_m) = 9 % et β = 1,20 : E(R_i) = 3 % + 1,20 × (9 % − 3 %) = 10,20 %.",
+        "result": "Avec R_f = 3 %, E(R_m) = 9 % et β = 1,20 : E(R_i) = 3 % + 1,20 × (9 % − 3 %) = 10,20 %."
+      },
+      "qcmIds": [
+        "frm-frm-q1"
+      ],
+      "vars": [
+        {
+          "sym": "R_f",
+          "desc": "Taux sans risque"
+        },
+        {
+          "sym": "\\beta_i",
+          "desc": "Sensibilité au risque systématique du marché"
+        },
+        {
+          "sym": "E(R_m) - R_f",
+          "desc": "Prime de risque de marché (ERP)"
+        }
+      ],
+      "tag": "Part I · FRM"
+    },
+    {
+      "id": "frm-frm-sharpe",
+      "name": "Ratio de Sharpe (FRM 5)",
+      "latex": "\\text{Sharpe} = \\frac{E(R_p) - R_f}{\\sigma_p}",
+      "example": {
+        "given": "Portefeuille à 12 %, R_f = 3 %, σ_p = 15 %",
+        "result": "Sharpe = (12 % − 3 %) / 15 % = 0,60."
+      },
+      "qcmIds": [
+        "frm-frm-q2"
+      ],
+      "vars": [
+        {
+          "sym": "E(R_p) - R_f",
+          "desc": "Rendement excédentaire moyen par rapport au taux sans risque"
+        },
+        {
+          "sym": "\\sigma_p",
+          "desc": "Écart-type (risque total) du portefeuille"
+        }
+      ],
+      "tag": "Part I · FRM"
+    },
+    {
+      "id": "frm-frm-treynor",
+      "name": "Ratio de Treynor (FRM 5)",
+      "latex": "\\text{Treynor} = \\frac{E(R_p) - R_f}{\\beta_p}",
+      "example": {
+        "given": "Portefeuille à 12 %, R_f = 3 %, β_p = 1,20",
+        "result": "Treynor = 9 % / 1,20 = 7,50 %."
+      },
+      "qcmIds": [
+        "frm-frm-q2"
+      ],
+      "vars": [
+        {
+          "sym": "\\beta_p",
+          "desc": "Risque systématique du portefeuille"
+        },
+        {
+          "sym": "Usage",
+          "desc": "Comparaison de sous-portefeuilles intégrés dans un portefeuille diversifié"
+        }
+      ],
+      "tag": "Part I · FRM"
+    },
+    {
+      "id": "frm-frm-jensen",
+      "name": "Alpha de Jensen (FRM 5)",
+      "latex": "\\alpha_p = R_p - \\Big[R_f + \\beta_p\\,(R_m - R_f)\\Big]",
+      "example": {
+        "given": "R_p = 11,5 %, R_f = 3 %, R_m = 9 %, β_p = 1,20",
+        "result": "α_p = 11,5 % − 10,2 % = +1,30 %."
+      },
+      "qcmIds": [
+        "frm-frm-q3"
+      ],
+      "vars": [
+        {
+          "sym": "\\alpha_p",
+          "desc": "Surperformance ajustée du risque systématique (écart vertical à la SML)"
+        },
+        {
+          "sym": "\\alpha_p > 0",
+          "desc": "Portefeuille au-dessus de la SML (création de valeur)"
+        }
+      ],
+      "tag": "Part I · FRM"
+    },
+    {
+      "id": "frm-frm-ir",
+      "name": "Information Ratio & Sortino Ratio (FRM 5)",
+      "latex": "\\text{IR} = \\frac{E(R_p - R_B)}{\\sigma(R_p - R_B)}, \\qquad \\text{Sortino} = \\frac{E(R_p) - R_{\\min}}{\\sigma_{\\text{downside}}}",
+      "example": {
+        "given": "Rendement actif moyen +2,50 % avec Tracking Error 5,00 %",
+        "result": "IR = 2,50 % / 5,00 % = 0,50."
+      },
+      "qcmIds": [
+        "frm-frm-q4"
+      ],
+      "vars": [
+        {
+          "sym": "\\sigma(R_p - R_B)",
+          "desc": "Tracking Error (volatilité du rendement actif)"
+        },
+        {
+          "sym": "\\sigma_{\\text{downside}}",
+          "desc": "Semi-écart-type calculé uniquement sous le seuil R_min"
+        }
+      ],
+      "tag": "Part I · FRM"
+    },
+    {
+      "id": "frm-frm-apt",
+      "name": "APT & Modèle Fama-French 3 facteurs (FRM 6)",
+      "latex": "E(R_i) = R_f + \\sum_{k=1}^K \\beta_{i,k}\\,RP_k \\;\\;\\big(\\text{FF3 : } \\beta_M\\text{ERP} + \\beta_S\\text{SMB} + \\beta_V\\text{HML}\\big)",
+      "example": {
+        "given": "R_f = 2 %, β_1 = 1,1 (RP₁ = 5 %), β_2 = 0,4 (RP₂ = 3 %)",
+        "result": "E(R) = 2 + 5,5 + 1,2 = 8,70 %."
+      },
+      "qcmIds": [
+        "frm-frm-q5"
+      ],
+      "vars": [
+        {
+          "sym": "RP_k",
+          "desc": "Prime de risque du facteur systématique k"
+        },
+        {
+          "sym": "\\text{SMB / HML}",
+          "desc": "Small Minus Big (taille) / High Minus Low (valeur)"
+        }
+      ],
+      "tag": "Part I · FRM"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-frm-fc1",
+      "hasNum": false,
+      "question": "Quand préférer le ratio de Treynor au ratio de Sharpe ?",
+      "answer": "Pour évaluer un gérant ou un titre ajouté à un portefeuille déjà bien diversifié (car Treynor divise par le risque systématique β et non par la volatilité totale σ).",
+      "clues": [
+        "Diversifié vs non diversifié."
+      ]
+    },
+    {
+      "id": "frm-frm-fc2",
+      "hasNum": false,
+      "question": "Quelle différence distingue le Sortino Ratio du Sharpe Ratio ?",
+      "answer": "Le Sortino Ratio remplace l'écart-type total au dénominateur par la semi-déviation baissière (downside deviation sous un seuil R_min), ne pénalisant pas la volatilité haussière.",
+      "clues": [
+        "Risque asymétrique au dénominateur."
+      ]
+    },
+    {
+      "id": "frm-frm-fc3",
+      "hasNum": false,
+      "question": "Que mesure le Tracking Error dans l'Information Ratio ?",
+      "answer": "L'écart-type de la différence de rendement entre le portefeuille et son benchmark : TE = σ(R_p − R_B).",
+      "clues": [
+        "Volatilité de l'active return."
+      ]
+    },
+    {
+      "id": "frm-frm-fc4",
+      "hasNum": false,
+      "question": "Quelles sont les 3 hypothèses clés de l'APT (Arbitrage Pricing Theory) ?",
+      "answer": "1) Rendements générés par un modèle multifactoriel ; 2) Marchés suffisamment profonds pour diversifier le risque spécifique ; 3) Absence d'opportunité d'arbitrage durable.",
+      "clues": [
+        "Moins restrictif que le CAPM (pas besoin d'utilité quadratique ni de portefeuille de marché observable)."
+      ]
+    },
+    {
+      "id": "frm-frm-fc5",
+      "hasNum": true,
+      "question": "Citer les 3 facteurs du modèle Fama-French (1993).",
+      "answer": "Excès de rendement du marché (R_m − R_f), facteur taille SMB (Small Minus Big) et facteur valeur HML (High Minus Low book-to-market).",
+      "clues": [
+        "Marché + Taille + Valeur."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-frm-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Un actif a une volatilité de 24 %, une corrélation de 0,75 avec le marché (σ_m = 15 %), R_f = 3 % et E(R_m) = 9 %. Quel est son rendement exigé selon le CAPM ?",
+      "o": [
+        "8,40 %",
+        "10,20 %",
+        "11,50 %",
+        "12,00 %"
+      ],
+      "a": 1,
+      "hint": "Calcule d'abord β = ρ·(σ_i/σ_m) = 0,75 × (24/15).",
+      "e": "β = 0,75 × (24/15) = 1,20. E(R) = 3 % + 1,20 × (9 % − 3 %) = 10,20 %."
+    },
+    {
+      "id": "frm-frm-q2",
+      "diff": "E",
+      "num": true,
+      "q": "Un fonds affiche E(R_p) = 12 %, σ_p = 15 %, β_p = 1,20 avec R_f = 3 %. Quels sont ses ratios de Sharpe et de Treynor ?",
+      "o": [
+        "Sharpe 0,60 · Treynor 7,50 %",
+        "Sharpe 0,80 · Treynor 10,00 %",
+        "Sharpe 0,60 · Treynor 10,00 %",
+        "Sharpe 0,75 · Treynor 6,00 %"
+      ],
+      "a": 0,
+      "hint": "Retranche toujours R_f au numérateur avant de diviser par σ_p (Sharpe) ou β_p (Treynor).",
+      "e": "Sharpe = (12−3)/15 = 0,60 ; Treynor = (12−3)/1,20 = 7,50 %."
+    },
+    {
+      "id": "frm-frm-q3",
+      "diff": "M",
+      "num": true,
+      "q": "Un portefeuille de bêta 1,20 réalise 11,50 % lorsque R_f = 3 % et R_m = 9 %. Que vaut son Alpha de Jensen ?",
+      "o": [
+        "−1,30 %",
+        "+0,50 %",
+        "+1,30 %",
+        "+2,50 %"
+      ],
+      "a": 2,
+      "hint": "Compare le rendement réalisé (11,5 %) au rendement CAPM (10,2 %).",
+      "e": "α = 11,5 % − [3 % + 1,2 × (9 % − 3 %)] = 11,5 % − 10,2 % = +1,30 %."
+    },
+    {
+      "id": "frm-frm-q4",
+      "diff": "M",
+      "num": false,
+      "q": "Quel indicateur mesure la régularité de la surperformance d'un gérant actif par rapport à son indice de référence ?",
+      "o": [
+        "Le ratio de Treynor",
+        "L'Information Ratio (IR)",
+        "Le ratio de levier",
+        "Le bêta conditionnel"
+      ],
+      "a": 1,
+      "hint": "Il rapporte l'excès de rendement sur le benchmark à la Tracking Error.",
+      "e": "L'Information Ratio = E(R_p − R_B) / σ(R_p − R_B) évalue la qualité de la gestion active par unité de risque actif."
+    },
+    {
+      "id": "frm-frm-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Dans un modèle APT à 2 facteurs (R_f = 2 %, RP₁ = 5 %, RP₂ = 3 %), un portefeuille bien diversifié a β₁ = 1,1 et β₂ = 0,4. Quel est son rendement attendu sans arbitrage ?",
+      "o": [
+        "7,50 %",
+        "8,70 %",
+        "9,90 %",
+        "10,20 %"
+      ],
+      "a": 1,
+      "hint": "Additionne R_f + β₁·RP₁ + β₂·RP₂.",
+      "e": "E(R) = 2 % + 1,1 × 5 % + 0,4 × 3 % = 2 % + 5,5 % + 1,2 % = 8,70 %."
+    }
+  ],
+  "index": 0
+}

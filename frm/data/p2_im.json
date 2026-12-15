@@ -1,0 +1,251 @@
+{
+  "number": 9,
+  "part": 2,
+  "session": 2,
+  "shortCode": "IM",
+  "name": "Risk Management & Investment Management",
+  "weightLabel": "15 % (Part II)",
+  "weightMid": 15,
+  "sectionsRef": "IM 1–17",
+  "summary": "VaR marginale / composante / incrémentale, Risk Budgeting, Loi Fondamentale de la Gestion Active (IR = IC√BR), évaluation de performance (M²) et désensibilisation des actifs illiquides.",
+  "syntheses": [
+    {
+      "title": "Décomposition de la VaR et Risk Budgeting (IM 4–6)",
+      "summary": "La VaR composante décompose exactement la VaR totale d'un portefeuille en contributions additives ; le Risk Budgeting optimise l'allocation en égalisant le rendement excédentaire par unité de risque marginal.",
+      "points": [
+        "Marginal VaR : MVaR_i = (VaR_p / V_p) × β_i = z_α · Cov(R_i, R_p) / σ_p.",
+        "Component VaR : CVaR_i = w_i · V_p · MVaR_i = w_i · β_i · VaR_p, avec la propriété exacte Σ CVaR_i = VaR_p !",
+        "Portefeuille optimal : ratio [E(R_i) − R_f] / MVaR_i identique pour tous les actifs détenus."
+      ]
+    },
+    {
+      "title": "Gestion active, performance et actifs illiquides (IM 1–3, IM 7–17)",
+      "summary": "La loi fondamentale de Grinold relie l'Information Ratio à la compétence (IC) et à l'étendue des paris indépendants (BR) ; les rendements d'actifs illiquides sont artificiellement lissés (autocorrélés).",
+      "points": [
+        "Loi fondamentale : IR ≈ IC × √BR (et avec coefficient de transfert TC : IR = TC × IC × √BR).",
+        "Actifs illiquides (PE, immobilier) : les valorisations lissées (appraisal smoothing, AR(1) avec φ > 0) sous-estiment la vraie volatilité et le vrai bêta.",
+        "Désensibilisation (unsmoothing) : σ_vrai = σ_observé × √[(1 + φ)/(1 − φ)] > σ_observé."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-im-cvar",
+      "name": "Marginal VaR & Component VaR (IM 5–6)",
+      "latex": "\\text{MVaR}_i = \\frac{\\text{VaR}_p}{V_p}\\,\\beta_i, \\qquad \\text{CVaR}_i = w_i\\,\\beta_i\\,\\text{VaR}_p, \\qquad \\sum_{i=1}^n \\text{CVaR}_i = \\text{VaR}_p",
+      "example": {
+        "given": "VaR_p = 2 M€, poids w_i = 30 %, β_i (vs portefeuille) = 1,40",
+        "result": "CVaR_i = 0,30 × 1,40 × 2 M€ = 840 000 € (42 % du risque total)."
+      },
+      "qcmIds": [
+        "frm-im-q1",
+        "frm-im-q2"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{MVaR}_i",
+          "desc": "Variation de VaR du portefeuille pour +1 € investi dans l'actif i"
+        },
+        {
+          "sym": "\\text{CVaR}_i",
+          "desc": "Part exacte de la VaR totale attribuable à l'actif i (somme = 100 % de VaR_p)"
+        }
+      ],
+      "tag": "Part II · IM"
+    },
+    {
+      "id": "frm-im-grinold",
+      "name": "Loi Fondamentale de la Gestion Active (IM 4, IM 7)",
+      "latex": "\\text{IR} \\approx \\text{IC}\\sqrt{\\text{BR}} \\qquad (\\text{avec contraintes : } \\text{IR} = \\text{TC}\\cdot\\text{IC}\\sqrt{\\text{BR}})",
+      "example": {
+        "given": "IC = 0,08, BR = 100 paris indépendants/an, TC = 0,75",
+        "result": "IR = 0,75 × 0,08 × 10 = 0,60."
+      },
+      "qcmIds": [
+        "frm-im-q3"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{IC}",
+          "desc": "Information Coefficient (corrélation entre prévisions et rendements réalisés)"
+        },
+        {
+          "sym": "\\text{BR / TC}",
+          "desc": "Breadth (nombre de paris indépendants/an) / Transfer Coefficient (≤ 1)"
+        }
+      ],
+      "tag": "Part II · IM"
+    },
+    {
+      "id": "frm-im-m2",
+      "name": "Mesure M² (Modigliani-Modigliani) & Appraisal Ratio (IM 7)",
+      "latex": "M^2 = \\big(E(R_p) - R_f\\big)\\frac{\\sigma_m}{\\sigma_p} - \\big(E(R_m) - R_f\\big), \\qquad \\text{Appraisal} = \\frac{\\alpha_p}{\\sigma(\\varepsilon_p)}",
+      "example": {
+        "given": "R_p = 11 %, σ_p = 20 %, R_m = 9 %, σ_m = 15 %, R_f = 3 %",
+        "result": "M² = 8 % × (15/20) − 6 % = 0,00 % (même Sharpe que le marché)."
+      },
+      "qcmIds": [
+        "frm-im-q4"
+      ],
+      "vars": [
+        {
+          "sym": "M^2",
+          "desc": "Surperformance en % après mise au même niveau de volatilité σ_m que le marché"
+        },
+        {
+          "sym": "\\sigma(\\varepsilon_p)",
+          "desc": "Risque spécifique (non systématique) résiduel du portefeuille"
+        }
+      ],
+      "tag": "Part II · IM"
+    },
+    {
+      "id": "frm-im-unsmooth",
+      "name": "Désensibilisation (Unsmoothing) des rendements illiquides (IM 17)",
+      "latex": "R_t^{\\text{obs}} = (1 - \\phi)\\,R_t^{\\text{vrai}} + \\phi\\,R_{t-1}^{\\text{obs}} \\implies \\sigma_{\\text{vrai}} = \\sigma_{\\text{obs}}\\sqrt{\\frac{1 + \\phi}{1 - \\phi}}",
+      "example": {
+        "given": "Volatilité observée σ_obs = 8 % avec autocorrélation φ = 0,60",
+        "result": "σ_vrai = 8 % × √(1,6/0,4) = 8 % × 2 = 16 % !"
+      },
+      "qcmIds": [
+        "frm-im-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\phi",
+          "desc": "Coefficient d'autocorrélation d'ordre 1 lié au lissage des expertises (0 < φ < 1)"
+        },
+        {
+          "sym": "\\text{Effet}",
+          "desc": "Le lissage artificiel sous-estime fortement la vraie volatilité des actifs privés"
+        }
+      ],
+      "tag": "Part II · IM"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-im-fc1",
+      "hasNum": false,
+      "question": "Quelle propriété mathématique remarquable possède la Component VaR (CVaR_i) ?",
+      "answer": "La somme des Component VaR de tous les actifs égale EXACTEMENT la VaR totale du portefeuille (Σ CVaR_i = VaR_p), contrairement à la somme des VaR individuelles.",
+      "clues": [
+        "Décomposition additive exacte."
+      ]
+    },
+    {
+      "id": "frm-im-fc2",
+      "hasNum": false,
+      "question": "Quelle condition caractérise un portefeuille optimal en Risk Budgeting ?",
+      "answer": "Le rapport [E(R_i) − R_f] / MVaR_i (excès de rendement par unité de VaR marginale) est égal pour tous les actifs.",
+      "clues": [
+        "Égalité des rendements marginaux par risque marginal."
+      ]
+    },
+    {
+      "id": "frm-im-fc3",
+      "hasNum": true,
+      "question": "Que représente le Transfer Coefficient (TC) dans la loi fondamentale étendue ?",
+      "answer": "L'efficacité avec laquelle les prévisions du gérant se traduisent en poids actifs réels malgré les contraintes (ex. interdiction de vente à découvert, plafonds sectoriels). TC = 1 sans contrainte.",
+      "clues": [
+        "Impact des contraintes de portefeuille."
+      ]
+    },
+    {
+      "id": "frm-im-fc4",
+      "hasNum": false,
+      "question": "Pourquoi la volatilité mesurée du Private Equity ou de l'immobilier est-elle souvent trompeusement basse ?",
+      "answer": "À cause du lissage des valorisations (appraisal smoothing / autocorrélation positive φ > 0) : il faut « désensibiliser » les rendements, ce qui multiplie σ_obs par √[(1+φ)/(1−φ)].",
+      "clues": [
+        "Appraisal smoothing."
+      ]
+    },
+    {
+      "id": "frm-im-fc5",
+      "hasNum": false,
+      "question": "Quelle différence entre Incremental VaR et Marginal VaR ?",
+      "answer": "Marginal VaR = dérivée linéaire pour une variation infinitésimale (+1 €) ; Incremental VaR = variation EXACTE de la VaR du portefeuille lorsqu'on ajoute ou retire une position entière (recalcul complet).",
+      "clues": [
+        "Infinitésimal vs position entière."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-im-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Un portefeuille a une VaR totale de 2 M€. L'actif A représente 30 % du portefeuille et son bêta par rapport au portefeuille est 1,40. Quelle est sa Component VaR ?",
+      "o": [
+        "420 000 €",
+        "600 000 €",
+        "840 000 €",
+        "1 400 000 €"
+      ],
+      "a": 2,
+      "hint": "CVaR_i = w_i × β_i × VaR_p.",
+      "e": "CVaR_A = 0,30 × 1,40 × 2 000 000 € = 840 000 € (soit 42 % du risque total du portefeuille)."
+    },
+    {
+      "id": "frm-im-q2",
+      "diff": "M",
+      "num": false,
+      "q": "À l'optimum de Risk Budgeting, un gérant doit réallouer du capital vers l'actif i tant que :",
+      "o": [
+        "Son ratio [E(R_i) − R_f] / MVaR_i est supérieur à celui des autres actifs",
+        "Sa volatilité individuelle est la plus faible",
+        "Sa Component VaR est négative",
+        "Son poids est inférieur à 10 %"
+      ],
+      "a": 0,
+      "hint": "Égaliser le rendement excédentaire par unité de VaR marginale.",
+      "e": "À l'optimum, le rendement excédentaire marginal par unité de VaR marginale est identique sur tous les actifs."
+    },
+    {
+      "id": "frm-im-q3",
+      "diff": "E",
+      "num": true,
+      "q": "Un gérant actif présente IC = 0,08, BR = 100 paris indépendants par an et un Transfer Coefficient TC = 0,75. Quel est son Information Ratio attendu ?",
+      "o": [
+        "0,40",
+        "0,60",
+        "0,80",
+        "1,07"
+      ],
+      "a": 1,
+      "hint": "IR = TC × IC × √BR.",
+      "e": "IR = 0,75 × 0,08 × √100 = 0,75 × 0,80 = 0,60."
+    },
+    {
+      "id": "frm-im-q4",
+      "diff": "M",
+      "num": true,
+      "q": "Un fonds réalise 11 % (σ = 20 %) face au marché à 9 % (σ = 15 %) avec R_f = 3 %. Que vaut sa mesure M² ?",
+      "o": [
+        "−1,00 %",
+        "0,00 %",
+        "+1,50 %",
+        "+2,00 %"
+      ],
+      "a": 1,
+      "hint": "Compare les ratios de Sharpe : (11−3)/20 = 0,40 et (9−3)/15 = 0,40.",
+      "e": "M² = (11 % − 3 %) × (15/20) − (9 % − 3 %) = 6 % − 6 % = 0,00 %."
+    },
+    {
+      "id": "frm-im-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Un indice immobilier affiche une volatilité lissée σ_obs = 8 % et une autocorrélation d'ordre 1 de φ = 0,60. Quelle est sa volatilité économique désensibilisée (unsmoothed) ?",
+      "o": [
+        "10,0 %",
+        "12,8 %",
+        "16,0 %",
+        "20,0 %"
+      ],
+      "a": 2,
+      "hint": "σ_vrai = σ_obs × √[(1 + φ) / (1 − φ)].",
+      "e": "σ_vrai = 8 % × √(1,60 / 0,40) = 8 % × √4 = 16,0 % (le double de la volatilité apparente !)."
+    }
+  ],
+  "index": 8
+}

@@ -1,0 +1,711 @@
+{
+  "id": "t06-equities",
+  "index": 5,
+  "number": 6,
+  "name": "Equities",
+  "session": 2,
+  "weightLabel": "11–14 %",
+  "weightMid": 12.5,
+  "tabs": [
+    "synthesis",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Organisation des marchés actions, indices boursiers, efficience des marchés, analyse sectorielle/concurrentielle et modèles de valorisation (DDM, multiples, valeur d'entreprise).",
+  "los": [
+    "Décrire le fonctionnement des marchés, les types d'ordres et calculer les marges et appels de marge.",
+    "Comparer les méthodes de pondération d'indices (price, equal, market-cap weighted) et leurs biais.",
+    "Évaluer les formes d'efficience des marchés (faible, semi-forte, forte) et les anomalies documentées.",
+    "Valoriser une action par actualisation des dividendes (DDM / Gordon), des flux de trésorerie libres et des multiples (P/E, EV/EBITDA)."
+  ],
+  "maps": [],
+  "calculations": [
+    {
+      "id": "cfa-t06-calc1",
+      "category": "Valorisation · DDM",
+      "title": "Modèle de croissance constante (Gordon Growth Model)",
+      "prompt": "Une action vient de verser un dividende D0 de 2,00 €. Les dividendes croissent au taux constant g = 4 % par an et le rendement exigé r est de 9 %. Calculez la valeur intrinsèque V0.",
+      "inputs": [
+        {
+          "label": "Dividende versé D0",
+          "value": "2,00 €"
+        },
+        {
+          "label": "Croissance g",
+          "value": "4 %"
+        },
+        {
+          "label": "Rendement exigé r",
+          "value": "9 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Calcul du prochain dividende D1",
+          "detail": "Piège classique : toujours passer de D0 à D1 = D0 × (1 + g) = 2,00 × 1,04 = 2,08 €.",
+          "latex": "D_1 = D_0(1 + g) = 2{,}00 \\times 1{,}04 = 2{,}08\\text{ €}"
+        },
+        {
+          "title": "Application du modèle de Gordon",
+          "detail": "V0 = D1 / (r − g) = 2,08 / (0,09 − 0,04) = 2,08 / 0,05 = 41,60 €.",
+          "latex": "V_0 = \\frac{2{,}08}{0{,}09 - 0{,}04} = 41{,}60\\text{ €}"
+        }
+      ],
+      "answer": "V0 = 41,60 €",
+      "trap": "Utiliser D0 au lieu de D1 donnerait 40,00 € (erreur très fréquente à l'examen). Le modèle exige impérativement r > g."
+    },
+    {
+      "id": "cfa-t06-calc2",
+      "category": "Multiples",
+      "title": "Justified Leading P/E à partir des fondamentaux",
+      "prompt": "Une entreprise distribue 45 % de ses bénéfices (payout ratio), son rendement exigé est r = 10 % et sa croissance durable attendue est g = 5 %. Quel est son Justified Leading P/E ?",
+      "inputs": [
+        {
+          "label": "Payout ratio (D1/E1)",
+          "value": "45 % (0,45)"
+        },
+        {
+          "label": "r / g",
+          "value": "10 % / 5 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Diviser le modèle de Gordon par E1",
+          "detail": "P0 / E1 = (D1 / E1) / (r − g) = 0,45 / (0,10 − 0,05) = 9,0×.",
+          "latex": "\\frac{P_0}{E_1} = \\frac{0{,}45}{0{,}10 - 0{,}05} = 9{,}0\\times"
+        }
+      ],
+      "answer": "Justified Leading P/E = 9,0×",
+      "trap": "Pour le Justified TRAILING P/E (P0 / E0), il faut multiplier le numérateur par (1 + g) : [payout × (1 + g)] / (r − g)."
+    },
+    {
+      "id": "cfa-t06-calc3",
+      "category": "Microstructure",
+      "title": "Cours d'appel de marge (Margin Call Price)",
+      "prompt": "Un investisseur achète une action à 60 € sur marge avec une marge initiale (initial margin) de 50 % et une marge de maintien (maintenance margin) de 30 %. À quel cours déclenche-t-il un appel de marge ?",
+      "inputs": [
+        {
+          "label": "Cours initial P0",
+          "value": "60 €"
+        },
+        {
+          "label": "Initial Margin (IM)",
+          "value": "50 %"
+        },
+        {
+          "label": "Maintenance Margin (MM)",
+          "value": "30 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Formule du cours d'appel de marge",
+          "detail": "P_call = P0 × (1 − IM) / (1 − MM) = 60 × (0,50 / 0,70) = 42,86 €.",
+          "latex": "P_{\\text{call}} = 60 \\times \\frac{1 - 0{,}50}{1 - 0{,}30} = 42{,}86\\text{ €}"
+        }
+      ],
+      "answer": "Appel de marge sous 42,86 €",
+      "trap": "À 42,86 €, la dette de 30 € laisse des fonds propres de 12,86 €, soit exactement 12,86 / 42,86 = 30 %."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t06-fc1",
+      "question": "Quel est le principal défaut d'un indice pondéré par les prix (price-weighted index, ex. Dow Jones) ?",
+      "expectation": "Sensibilité aux splits et prix unitaires",
+      "clues": [
+        "Une division d'action (stock split) réduit le poids du titre"
+      ],
+      "bullets": [
+        {
+          "text": "Une action au prix unitaire élevé pèse plus lourd quelle que soit sa capitalisation boursière, et un stock split réduit arbitrairement son poids dans l'indice.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc2",
+      "question": "Quelles informations sont reflétées dans les cours selon les 3 formes d'efficience (EMH) ?",
+      "expectation": "Faible / Semi-forte / Forte",
+      "clues": [
+        "Analyse technique · Analyse fondamentale · Initiés"
+      ],
+      "bullets": [
+        {
+          "text": "Faible : prix/volumes passés → l'analyse technique ne génère pas d'alpha durable.",
+          "depth": 0
+        },
+        {
+          "text": "Semi-forte : toute information publique → ni analyse technique ni fondamentale publique ne battent durablement le marché.",
+          "depth": 0
+        },
+        {
+          "text": "Forte : informations publiques ET privées (non vérifiée empiriquement).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc3",
+      "question": "Comment calcule-t-on le taux de croissance durable (sustainable growth rate g) ?",
+      "expectation": "Formule en fonction du ROE et du payout",
+      "clues": [
+        "g = b × ROE"
+      ],
+      "bullets": [
+        {
+          "text": "g = b × ROE = (1 − Payout Ratio) × ROE.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc4",
+      "question": "Pourquoi privilégier EV/EBITDA plutôt que P/E pour comparer deux sociétés de structures financières très différentes ?",
+      "expectation": "Neutralité vis-à-vis du levier et des amortissements",
+      "clues": [
+        "EV inclut dette nette ; EBITDA avant intérêts et D&A"
+      ],
+      "bullets": [
+        {
+          "text": "EV/EBITDA est indépendant du levier financier (structure dette/equity), des politiques d'amortissement et de la fiscalité, et reste utilisable même si le résultat net est négatif.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc5",
+      "question": "Quelle différence entre un ordre « Stop-Sell » et un ordre « Limit-Sell » ?",
+      "expectation": "Condition de déclenchement par rapport au cours actuel",
+      "clues": [
+        "Stop sous le marché · Limit au-dessus"
+      ],
+      "bullets": [
+        {
+          "text": "Limit-Sell : vendre à un prix supérieur ou égal à la limite (placé au-dessus du cours actuel).",
+          "depth": 0
+        },
+        {
+          "text": "Stop-Sell : devient un ordre au marché si le cours tombe au niveau du stop ou en dessous (protection contre une baisse).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc6",
+      "question": "Comment se calcule la Valeur d'Entreprise (Enterprise Value — EV) ?",
+      "expectation": "Composantes ajoutées et soustraites",
+      "clues": [
+        "Market Cap + Dette + Pref − Cash"
+      ],
+      "bullets": [
+        {
+          "text": "EV = Capitalisation boursière + Valeur de marché de la dette + Actions préférentielles + Intérêts minoritaires − Trésorerie & placements court terme.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc7",
+      "question": "Quelles sont les 5 forces concurrentielles de Porter utilisées en analyse sectorielle ?",
+      "expectation": "Les 5 forces",
+      "clues": [
+        "Rivalité · Entrants · Substituts · Clients · Fournisseurs"
+      ],
+      "bullets": [
+        {
+          "text": "1. Rivalité entre concurrents · 2. Menace de nouveaux entrants · 3. Menace des substituts · 4. Pouvoir de négociation des clients · 5. Pouvoir de négociation des fournisseurs.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t06-fc8",
+      "question": "Quel biais comporte un indice équipondéré (equal-weighted index) ?",
+      "expectation": "Exposition taille et besoin de rééquilibrage",
+      "clues": [
+        "Surpondère les petites capitalisations"
+      ],
+      "bullets": [
+        {
+          "text": "Surpondère mécaniquement les petites capitalisations (small caps) et impose des rééquilibrages fréquents générateurs de coûts de transaction.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-ggm",
+      "name": "Gordon Growth Model (DDM à croissance constante)",
+      "tag": "Valorisation · Clé",
+      "summary": "Actualise à l'infini des dividendes croissant à taux constant g (valable uniquement si r > g).",
+      "latex": "V_0 = \\frac{D_1}{r - g} = \\frac{D_0 (1 + g)}{r - g}",
+      "vars": [
+        {
+          "sym": "D_1",
+          "desc": "Prochain dividende attendu dans 1 an (= D_0(1+g))"
+        },
+        {
+          "sym": "r",
+          "desc": "Rendement exigé sur les fonds propres (cost of equity)"
+        },
+        {
+          "sym": "g",
+          "desc": "Taux de croissance perpétuelle constant des dividendes"
+        }
+      ],
+      "example": {
+        "given": "D0 = 2,00 €, g = 4 %, r = 9 %.",
+        "calcLatex": "V_0 = \\frac{2{,}00 \\times 1{,}04}{0{,}09 - 0{,}04} = \\frac{2{,}08}{0{,}05} = 41{,}60\\text{ €}",
+        "result": "Valeur intrinsèque V0 = 41,60 €."
+      },
+      "qcmIds": [
+        "cfa-t06-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-jpe",
+      "name": "Justified Leading P/E (P0 / E1)",
+      "tag": "Multiples",
+      "summary": "Relie le multiple de valorisation P/E aux fondamentaux : payout ratio, rendement exigé et croissance.",
+      "latex": "\\frac{P_0}{E_1} = \\frac{D_1 / E_1}{r - g} = \\frac{\\text{Payout Ratio}}{r - g}",
+      "vars": [
+        {
+          "sym": "D_1 / E_1",
+          "desc": "Taux de distribution attendu (payout ratio)"
+        },
+        {
+          "sym": "r - g",
+          "desc": "Écart entre rendement exigé et croissance"
+        }
+      ],
+      "example": {
+        "given": "Payout = 45 %, r = 10 %, g = 5 %.",
+        "calcLatex": "\\frac{P_0}{E_1} = \\frac{0{,}45}{0{,}10 - 0{,}05} = 9{,}0\\times",
+        "result": "Justified Leading P/E = 9,0×."
+      },
+      "qcmIds": [
+        "cfa-t06-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-sgr",
+      "name": "Taux de croissance durable (Sustainable Growth Rate)",
+      "tag": "Croissance",
+      "summary": "Taux maximal de croissance des bénéfices et dividendes sans émettre de nouvelles actions ni modifier le levier.",
+      "latex": "g = b \\times \\text{ROE} = (1 - \\text{Payout Ratio}) \\times \\text{ROE}",
+      "vars": [
+        {
+          "sym": "b",
+          "desc": "Taux de rétention des bénéfices (retention ratio)"
+        },
+        {
+          "sym": "\\text{ROE}",
+          "desc": "Rentabilité des capitaux propres (Return on Equity)"
+        }
+      ],
+      "example": {
+        "given": "ROE = 16 % et payout ratio = 25 % (donc b = 75 %).",
+        "calcLatex": "g = 0{,}75 \\times 16\\% = 12{,}0\\%",
+        "result": "g = 12,0 % par an."
+      },
+      "qcmIds": [
+        "cfa-t06-q6"
+      ]
+    },
+    {
+      "id": "cfa-fm-margin",
+      "name": "Cours d'appel de marge (Margin Call Price) & Enterprise Value",
+      "tag": "Marchés & Multiples",
+      "summary": "Détermine le cours déclenchant un appel de marge sur un achat à découvert/levier, et la valeur d'entreprise EV.",
+      "latex": "P_{\\text{call}} = P_0 \\cdot \\frac{1 - \\text{IM}}{1 - \\text{MM}} \\qquad;\\qquad \\text{EV} = \\text{MV}_{\\text{Equity}} + \\text{MV}_{\\text{Debt}} + \\text{Pref} - \\text{Cash}",
+      "vars": [
+        {
+          "sym": "\\text{IM}",
+          "desc": "Initial Margin (marge initiale déposée à l'achat)"
+        },
+        {
+          "sym": "\\text{MM}",
+          "desc": "Maintenance Margin (seuil minimal de fonds propres)"
+        },
+        {
+          "sym": "\\text{EV}",
+          "desc": "Enterprise Value (valeur économique nette de trésorerie)"
+        }
+      ],
+      "example": {
+        "given": "Achat à P0 = 60 €, IM = 50 %, MM = 30 %.",
+        "calcLatex": "P_{\\text{call}} = 60 \\times \\frac{1 - 0{,}50}{1 - 0{,}30} = 42{,}86\\text{ €}",
+        "result": "Appel de marge déclenché sous 42,86 €."
+      },
+      "qcmIds": [
+        "cfa-t06-q3",
+        "cfa-t06-q7"
+      ]
+    }
+  ],
+  "qcmCount": 1087,
+  "syntheses": [
+    {
+      "title": "Fonctions du système financier et actifs négociés",
+      "summary": "Le système financier permet de transférer des ressources entre épargnants et emprunteurs, de gérer des risques, d’échanger des actifs et d’allouer le capital. Les prix et taux d’intérêt coordonnent ces décisions. Un système efficace facilite l’accès au financement et oriente les ressources vers les usages les plus productifs, sans garantir que chaque investissement réussira. Le marché primaire émet de nouveaux titres et peut financer l’émetteur. Le marché secondaire échange des titres existants ; sa liquidité et sa formation des prix soutiennent indirectement l’accès au marché primaire. Une vente secondaire ne constitue pas nécessairement un apport de capital nouveau à la société.",
+      "points": [
+        "Instrument Droit ou exposition principale",
+        "Obligation Paiements contractuels et rang de créancier.",
+        "Action Participation résiduelle dans les actifs et résultats.",
+        "Fonds Détention collective d’un portefeuille selon ses règles.",
+        "Forward / futures Engagement d’échange futur ; standardisation et compensation différentes.",
+        "Swap Échange de flux selon une formule contractuelle.",
+        "Option Droit, sans obligation pour l’acheteur, contre paiement d’une prime.",
+        "Actifs réels et contrats",
+        "Matières premières, immobilier et autres actifs réels diffèrent des créances financières : coûts de stockage, usage économique, localisation et possibilité de livraison influencent leur valeur. Un dérivé tire son exposition d’un sous-jacent sans impliquer nécessairement une détention immédiate de celui-ci.",
+        "Les contrats privés peuvent être adaptés aux besoins, mais créent des risques de contrepartie et de liquidité. Les contrats standardisés facilitent les échanges et la compensation, au prix d’une correspondance parfois moins exacte avec l’exposition réelle. La classification dépend aussi de maturité, lieu de négociation, type de sous-jacent et mode de règlement. L’analyste doit identifier le paiement économique avant de se fier à une appellation commerciale."
+      ],
+      "example": "EXEMPLE 72 — Couvrir plutôt que spéculer — Un producteur qui vend à terme une partie de sa production réduit l’incertitude sur son prix de vente. Un investisseur sans production physique peut prendre le même contrat pour s’exposer à une baisse du prix. La nature du contrat est identique ; la finalité de la position diffère."
+    },
+    {
+      "title": "Intermédiaires, compensation et conservation",
+      "summary": "Les intermédiaires assurent des fonctions différentes : mettre en relation, fournir de la liquidité, transformer des créances, conserver des actifs ou gérer des risques. Distinguer ces rôles aide à comprendre les coûts et les expositions d’une transaction. Un courtier agit principalement pour le compte d’un client et cherche une contrepartie. Un dealer négocie pour son propre compte, affiche ou accepte des prix et porte un stock. Son spread rémunère notamment les coûts de traitement, le risque d’inventaire et le risque de négocier avec une contrepartie mieux informée.",
+      "points": [
+        "Intermédiaire Service principal",
+        "Courtier / marché organisé Faciliter l’appariement et l’exécution.",
+        "Dealer Fournir une contrepartie et de la liquidité.",
+        "Arbitragiste Exploiter des écarts de prix et contribuer à leur cohérence.",
+        "Banque de dépôt Intermédiation entre ressources et financements, avec transformation.",
+        "Assureur Mutualisation et transfert de certains risques.",
+        "Titrisateur Regrouper des actifs et émettre des titres adossés à leurs flux.",
+        "Conservateur / compensation Protection et administration des actifs, règlement et maîtrise de contrepartie.",
+        "Les risques ne disparaissent pas",
+        "La titrisation transforme la détention et la répartition de créances, sans supprimer la qualité de crédit sous-jacente. Une garantie ou une tranche senior peut déplacer le risque vers d’autres investisseurs. La compensation réduit certaines expositions bilatérales mais exige marges, gestion de défaut et liquidité.",
+        "La conservation distingue les actifs des clients des opérations propres de l’intermédiaire selon l’organisation applicable. Les services incluent revenus, opérations sur titres et tenue des positions. Le règlement effectue l’échange des titres et paiements ; une négociation exécutée n’est pas encore nécessairement réglée. Un système bien organisé réduit les frictions et améliore la confiance. Il reste nécessaire de comprendre garanties, responsabilités, modalités de défaillance et coûts, particulièrement pour les positions financées ou les contrats à long terme."
+      ],
+      "example": "EXEMPLE 73 — Courtier et dealer — Un courtier trouve un vendeur pour les actions de son client et facture son service. Un dealer peut acheter immédiatement les actions, puis chercher à les revendre. Il procure une exécution rapide mais porte entre-temps le risque de variation du cours."
+    },
+    {
+      "title": "Positions longues, ventes à découvert et marge",
+      "summary": "Une position longue bénéficie généralement de la hausse du prix de l’actif ; une vente à découvert bénéficie de sa baisse. Pour vendre une action à découvert, il faut normalement l’emprunter, la vendre puis la racheter pour la restituer. Les frais d’emprunt, distributions dues et risques de rappel font partie du résultat. La perte d’une position longue non endettée est généralement limitée au montant investi. La perte d’une vente à découvert peut être très importante puisque le prix de rachat n’a pas de plafond théorique. Le caractère long ou court d’un contrat doit être lu avec sa structure : un call acheté et un put vendu sont tous deux exposés positivement au sous-jacent, avec des risques différents.",
+      "points": [
+        "Levier d’une acquisition sur marge = valeur de l’actif / capitaux propres engagés.",
+        "Position Effet usuel d’une hausse du sous-jacent",
+        "Action détenue Gain.",
+        "Action vendue à découvert Perte.",
+        "Call acheté Effet favorable, toutes choses égales.",
+        "Put acheté Effet défavorable, toutes choses égales.",
+        "Prix d’appel de marge",
+        "Si la dette reste constante et si la marge de maintenance est m, le seuil de prix est Pappel = P0(1 − marge initiale)/(1 − m), dans le cas simplifié d’une position longue sans autres ajustements. Avec un achat à 100, une marge initiale de 40 % et un maintien de 25 %, ce seuil est 60/0,75 = 80. La marge augmente l’exposition, mais crée une contrainte de liquidité indépendante de l’horizon d’investissement. Un investisseur convaincu de la valeur de long terme peut être obligé de vendre si ses garanties deviennent insuffisantes.",
+        "APPLICATION — Résultat d’une vente à découvert",
+        "Un investisseur emprunte et vend une action à 100, puis la rachète à 80. Son gain brut est 20. Si frais et distributions compensatrices coûtent 2, le gain net est 18 avant impôt. Un rachat à 150 aurait au contraire créé une perte de 50 avant frais. Le rendement en pourcentage doit être rapporté aux capitaux réellement immobilisés et aux règles de marge, pas automatiquement au prix vendu."
+      ],
+      "example": "EXEMPLE 74 — Rendement sur marge — Une action coûte 100, financée par 40 de fonds propres et 60 empruntés à 5 % sur un an. Si elle vaut 110 après un an et ne paie pas de dividende, les intérêts sont 3 et les fonds propres finaux 47. Le rendement des fonds propres est (47 − 40)/40 = 17,5 %, pour un gain de l’actif de 10 %."
+    },
+    {
+      "title": "Ordres, exécution et organisation des marchés",
+      "summary": "Un ordre au marché privilégie l’exécution mais ne garantit pas le prix, surtout lorsque le carnet est peu profond ou volatil. Un ordre limité fixe un prix maximal à l’achat ou minimal à la vente, mais ne garantit pas son exécution. Le choix dépend de l’urgence, de la liquidité et du coût d’opportunité d’attendre. Un ordre stop devient actif lorsque le seuil prévu est atteint, selon ses modalités. Un stop au marché peut être exécuté à un prix sensiblement différent du seuil en cas de saut de cours. Un stop-limit ajoute une limite mais peut rester non exécuté.",
+      "points": [
+        "Instruction Décision qu’elle précise",
+        "Exécution Marché, limite, stop et autres conditions de prix.",
+        "Validité Durée : séance, jusqu’à annulation ou période définie.",
+        "Compensation / règlement Compte, modalités et traitement de l’opération.",
+        "Quantité et visibilité Taille, fractionnement et affichage selon le marché.",
+        "Des mécanismes de négociation différents",
+        "Un marché dirigé par les ordres apparie acheteurs et vendeurs dans un carnet. Un marché dirigé par les prix utilise les cotations d’intermédiaires. Un marché de courtage cherche des contreparties pour des actifs plus particuliers. Les enchères périodiques concentrent l’appariement à des moments précis ; la négociation continue permet des échanges au fil de la séance.",
+        "La liquidité comporte profondeur, étroitesse du spread et capacité du prix à retrouver un niveau après une transaction. Le coût total d’exécution inclut aussi impact de marché, délai et commissions. La réglementation vise notamment intégrité, transparence, protection des investisseurs et réduction de risques systémiques. Un marché bien organisé permet une formation des prix fiable et des transferts de capital à coût raisonnable, tout en limitant manipulation et abus d’information.",
+        "APPLICATION — Profondeur du carnet",
+        "Le meilleur prix vendeur offre 100 actions à 50,05 et le suivant 200 à 50,10. Un achat au marché de 300 actions consomme les deux niveaux et coûte en moyenne 50,0833, avant frais. Le meilleur ask affiché n’était disponible que pour 100 actions. La taille de l’ordre et la profondeur du carnet expliquent ainsi un coût supplémentaire par rapport au prix visible au premier niveau."
+      ],
+      "example": "EXEMPLE 75 — Limite et risque d’attente — Une action cote 49,95/50,05. Un achat au marché peut être exécuté à 50,05 pour la quantité disponible. Une limite à 50 protège le prix mais peut ne pas être servie. Si le cours monte ensuite à 52, l’économie de spread recherchée a un coût d’opportunité."
+    },
+    {
+      "title": "Indices : rendement, pondérations et diviseur",
+      "summary": "Un indice représente un ensemble de titres défini selon une méthode. Son rendement de prix suit les cours ; son rendement total ajoute les revenus selon la convention de réinvestissement. Comparer un fonds dividendes inclus à un indice de prix peut donner une lecture fausse de sa performance relative. Le choix de l’univers, des critères d’inclusion, des poids et des ajustements détermine ce que l’indice mesure. Un indice n’est pas une représentation neutre et unique du « marché » : il est une construction adaptée à un objectif.",
+      "points": [
+        "Le diviseur d’un indice de prix permet de neutraliser certaines opérations sur titres afin d’éviter un changement artificiel de niveau. Un split ne crée pas de valeur économique, mais modifie le cours nominal ; la méthode d’indice doit le traiter correctement.",
+        "Pondération Poids et comportement",
+        "Par le prix Poids proportionnel au cours ; un titre cher pèse davantage, indépendamment de la taille.",
+        "Par capitalisation Poids proportionnel à prix × actions ; variante ajustée du flottant.",
+        "Équipondérée Poids initial identique ; rééquilibrages pour le restaurer.",
+        "Fondamentale Poids fondé sur une mesure économique telle que ventes ou valeur comptable.",
+        "Rebalancer et reconstituer",
+        "Le rééquilibrage ajuste les poids ; la reconstitution modifie les membres de l’indice. Les deux créent des transactions et des coûts pour un portefeuille répliquant. Les règles de flottant, liquidité et taille peuvent aussi exclure des titres présents dans une définition plus large du marché. Les indices servent de baromètres, benchmarks, sous-jacents de produits, références d’allocation et approximations de classes d’actifs. Le benchmark choisi doit correspondre au mandat et au risque réellement pris par le gérant."
+      ],
+      "example": "EXEMPLE 76 — Trois pondérations — Deux actions valent 20 et 80. Leur rendement est +10 % et 0 %. L’indice pondéré par les prix gagne (2 + 0)/100 = 2 %. Un indice équipondéré gagne 5 %. Si les capitalisations initiales sont respectivement 200 et 800, l’indice de capitalisation gagne aussi 2 % dans cet exemple."
+    },
+    {
+      "title": "Indices actions, obligations et alternatives",
+      "summary": "Un indice actions large couvre une part importante d’un marché ; un indice sectoriel, de style ou de taille vise une exposition plus spécifique. Les indices internationaux doivent préciser pays, devises, traitement des revenus et éventuelles couvertures. Un rendement en devise locale diffère de celui d’un investisseur dont la devise de référence est autre. Les indices obligataires posent des difficultés supplémentaires : grand nombre d’émissions, transactions moins fréquentes, titres arrivant à échéance et changements de notation. Une pondération par dette en circulation donne davantage de poids aux gros emprunteurs, ce qui n’est pas une mesure automatique de leur qualité.",
+      "points": [
+        "Classe Particularité méthodologique",
+        "Actions Capitalisation, flottant, secteur, style et événements d’entreprise.",
+        "Obligations Maturité, duration, crédit, devise et renouvellement des titres.",
+        "Matières premières Contrats à terme, roulement et pondération des contrats.",
+        "Immobilier coté Titres liquides d’entreprises immobilières ; pas le prix direct de chaque immeuble.",
+        "Hedge funds Déclaration volontaire, survivance et historique ajouté possibles.",
+        "Un indice alternatif ne reproduit pas toujours l’actif physique",
+        "Un indice de futures sur matières premières combine exposition aux prix, rendement de roulement et éventuellement rendement du collatéral selon sa définition. Il peut diverger du prix spot. Un indice immobilier coté intègre aussi l’effet du levier et des marchés d’actions.",
+        "Le choix d’indice impose donc de lire univers, règles et mode de calcul. Un benchmark peu liquide ou non investissable peut être utile pour décrire une économie sans constituer une solution de placement directement réplicable. Pour comparer deux performances, vérifier prix ou total return, brut ou net de retenues, devise et dates. Des écarts de convention peuvent expliquer une partie importante de la différence avant toute compétence de gestion."
+      ],
+      "example": "EXEMPLE 77 — Biais de survivance — Une base de hedge funds excluant les fonds fermés conserve surtout les survivants. Sa performance historique peut être supérieure à celle vécue par un investisseur ayant détenu l’ensemble initial. L’ajout tardif de bons historiques peut renforcer ce biais."
+    },
+    {
+      "title": "Efficience des marchés et valeur intrinsèque",
+      "summary": "Un marché est efficient au regard d’un ensemble d’informations si les prix les reflètent suffisamment pour empêcher des gains anormaux systématiques, ajustés du risque et des coûts, à partir de ces seules informations. L’efficience n’implique pas que chaque prix soit toujours égal à une valeur intrinsèque observable : celle-ci reste estimée avec incertitude.",
+      "points": [
+        "La forme faible remet en cause les profits systématiques tirés du seul passé des cours. La forme semi-forte remet en cause la surperformance durable obtenue par l’exploitation d’informations publiques après ajustement du risque et des coûts. La forme forte est particulièrement exigeante, car elle inclut l’information privée.",
+        "Forme Informations supposées reflétées",
+        "Faible Historique des prix et volumes.",
+        "Semi-forte Toutes les informations publiques pertinentes.",
+        "Forte Informations publiques et privées.",
+        "Le rôle des coûts et de la concurrence",
+        "Le nombre d’investisseurs, la qualité de l’information, les coûts de transaction, la possibilité de vendre à découvert et la liquidité influencent l’efficience. Découvrir une erreur de prix ne garantit pas qu’elle soit exploitable à temps et à coût raisonnable. Les investisseurs actifs peuvent contribuer à corriger les prix, même si tous ne surperforment pas.",
+        "Les anomalies calendaires, de valorisation, de taille ou de momentum sont des régularités observées. Elles peuvent refléter des primes de risque, des biais comportementaux, des limites d’arbitrage ou des recherches multiples. Leur existence passée ne prouve pas qu’une stratégie sera profitable à l’avenir après coûts. Une étude d’événement compare la performance autour d’une annonce à une référence de rendement normal. Son interprétation dépend de cette référence : tester l’efficience revient souvent aussi à tester le modèle utilisé pour mesurer les rendements anormaux."
+      ],
+      "example": "EXEMPLE 78 — Une nouvelle déjà publique — Une entreprise publie des résultats meilleurs que prévu. Si le cours s’ajuste très rapidement, acheter après lecture du communiqué ne garantit pas un gain anormal futur. La bonne nouvelle peut déjà être incorporée au prix."
+    },
+    {
+      "title": "Finance comportementale et limites de l’arbitrage",
+      "summary": "Les investisseurs ne traitent pas toujours l’information de manière neutre. Les biais cognitifs concernent notamment raisonnement et mise à jour des croyances ; les biais émotionnels concernent réactions affectives et préférences. Leurs conséquences peuvent toucher prix, volumes et décisions de portefeuille. L’aversion aux pertes rend une perte plus douloureuse qu’un gain équivalent n’est agréable. Elle peut contribuer à conserver une position perdante ou à vendre trop tôt une position gagnante. L’excès de confiance peut conduire à négocier trop, sous-estimer l’incertitude et concentrer les expositions.",
+      "points": [
+        "Comportement Mécanisme possible",
+        "Suivisme Imiter d’autres investisseurs plutôt que sa propre analyse.",
+        "Cascade d’information Les décisions observées des autres supplantent l’information privée.",
+        "Ancrage Ajustement insuffisant autour d’un chiffre initial.",
+        "Confirmation Sélection d’arguments qui confortent une conviction.",
+        "Représentativité Généralisation d’un parcours récent ou d’un exemple marquant.",
+        "Pourquoi une erreur peut durer",
+        "Un arbitragiste peut avoir raison sur la valeur et perdre avant que le marché ne converge. Risque fondamental, coût d’emprunt, contraintes de marge et retraits des clients limitent sa capacité à attendre. Les ventes à découvert peuvent être difficiles ou coûteuses, particulièrement sur des titres peu liquides.",
+        "Les explications comportementales doivent être testables : attribuer après coup tout mouvement à une émotion n’explique pas suffisamment le marché. Une anomalie peut disparaître, changer de sens ou être compensée par son coût d’exploitation. Pour l’investisseur, formaliser les hypothèses, tenir un journal de décisions et définir à l’avance les critères de révision réduit certains biais. La discipline consiste à mettre à jour une opinion à partir de faits, sans confondre persévérance et refus d’information nouvelle."
+      ],
+      "example": "EXEMPLE 79 — Prix d’achat comme ancre — Une action achetée à 100 vaut désormais 70. Attendre « de revenir à 100 » ne constitue pas une analyse de valeur. La décision pertinente compare le rendement attendu à partir de 70 aux alternatives, en tenant compte des risques et coûts futurs."
+    },
+    {
+      "title": "Titres de capital, droits et investissement international",
+      "summary": "Les actions ordinaires donnent un droit résiduel et des droits de vote selon leur catégorie. Les actions privilégiées donnent généralement une priorité sur certaines distributions ou sur le remboursement, avec des droits particuliers. Les titres peuvent être cumulatifs, convertibles, rachetables ou répartis en classes aux droits de vote différents. La liquidité, les obligations d’information et les protections diffèrent entre capital coté et privé. Un investisseur dans le privé peut disposer de droits contractuels spécifiques mais subir des restrictions de transfert et une valorisation moins fréquente. Moins de variation de prix observée ne signifie pas nécessairement moins de risque économique.",
+      "points": [
+        "Les certificats de dépôt, dont ADR et GDR, facilitent l’accès à certains titres étrangers. Leur cotation dans une devise familière ne supprime pas l’exposition économique au change. Un certificat peut représenter une fraction ou plusieurs actions ; ce ratio doit être respecté pour comparer les prix.",
+        "Accès à l’étranger Points à examiner",
+        "Achat direct Marché local, devise, règlement, fiscalité et conservation.",
+        "Depositary receipt Certificat représentant des actions sous-jacentes ; ratio, frais et droits.",
+        "Fonds international Diversification et gestion déléguée, avec coûts et exposition de change.",
+        "Titre coté dans plusieurs places Liquidité, fongibilité, horaires et cohérence des prix.",
+        "La valeur comptable des capitaux propres reflète des règles de reconnaissance historiques. La valeur de marché reflète les attentes de flux et de risque ; la valeur intrinsèque est une estimation analytique. Leur écart n’est pas à lui seul une anomalie. Le ROE est un rendement comptable réalisé ; le coût des fonds propres est un rendement exigé. Une création de valeur durable suppose une lecture économique du rendement obtenu par rapport aux ressources et risques engagés.",
+        "Les droits contractuels changent le risque",
+        "Une privilégiée cumulative peut accumuler des dividendes impayés selon ses conditions, sans transformer toute distribution en paiement certain à une date fixe. Une action remboursable à l’initiative de l’émetteur limite parfois le potentiel favorable pour l’investisseur. Une conversion crée une exposition aux actions ordinaires. L’analyse doit donc lire priorité, vote, cumul, remboursement et conversion ensemble : le mot « privilégiée » ne suffit pas à mesurer le risque ou la valeur."
+      ],
+      "example": "EXEMPLE 80 — Rendement en devise de référence — Une action progresse de 10 % dans sa devise locale. Cette devise perd 5 % contre celle de l’investisseur. Hors revenus et coûts, le rendement de référence est 1,10 × 0,95 − 1 = 4,5 %, et non 5 % exactement."
+    },
+    {
+      "title": "Analyse d’entreprise : métier, revenus et pouvoir de prix",
+      "summary": "Un rapport d’analyse solide décrit l’activité, la concurrence, les résultats, les prévisions, la valorisation et les risques. L’analyste doit expliquer comment la société gagne de l’argent avant de prolonger ses ratios. Les données par segment, région, canal ou produit évitent de confondre des activités aux moteurs différents.",
+      "points": [
+        "Illustration 32 — Du passé de l’entreprise à son environnement et ses prévisions",
+        "Les revenus se décomposent en volumes, prix, mix, périmètre et change. Une approche top-down part du marché et de la part attendue ; une approche bottom-up part d’unités opérationnelles comme clients, magasins, capacité ou contrats. Les deux doivent pouvoir se rapprocher. Le pouvoir de prix est la capacité à modifier les prix sans perdre une part excessive de demande ou de rentabilité. Il dépend de la différenciation, des coûts de changement, des alternatives et du poids du produit dans le budget du client. Une simple hausse de prix observée peut seulement compenser l’inflation des coûts.",
+        "Moteur Exemple de décomposition",
+        "Distribution Magasins × ventes par magasin.",
+        "Abonnement Clients moyens × revenu moyen par client.",
+        "Production Quantité vendue × prix moyen, avec mix.",
+        "Plateforme Volume traité × taux de commission, selon la reconnaissance.",
+        "La comparaison historique doit isoler acquisitions et devises. Une société peut afficher une forte croissance publiée tout en perdant des clients à périmètre constant. Les indicateurs opérationnels complètent donc les revenus comptables, à condition que leurs définitions restent stables.",
+        "Figures de la page 88 :"
+      ],
+      "example": "EXEMPLE 81 — Prix, volume et mix — Un fabricant augmente ses unités de 5 % et son prix moyen de 4 %. Le revenu progresse d’environ 9,2 %, avant autres effets. Si cette hausse de prix moyen vient seulement de produits plus chers dans le mix, elle ne prouve pas un pouvoir de prix uniforme sur chaque référence."
+    },
+    {
+      "title": "Coûts, levier opérationnel et capital engagé",
+      "summary": "Les coûts se classent selon leur nature, leur fonction et leur comportement face au volume. Les coûts variables changent avec l’activité dans l’intervalle étudié ; les coûts fixes restent relativement constants à court terme. Certains coûts augmentent par paliers lorsque la capacité doit être étendue. Cette distinction économique n’est pas identique au classement comptable par fonction.",
+      "points": [
+        "Illustration 33 — Trois manières complémentaires de classer les coûts",
+        "Nature Lien avec le volume Le coût varie-t-il",
+        "Fonction Finalité de la dépense",
+        "Type de dépense",
+        "avec la production",
+        "à court terme ?",
+        "• Rémunération des salariés",
+        "• Coût des ventes",
+        "• Coûts variables : varient avec le volume",
+        "• Vente et marketing",
+        "• Coûts fixes : constants malgré le volume",
+        "• Matières premières",
+        "• Frais généraux et administratifs",
+        "• Marchandises",
+        "• Recherche et développement",
+        "• Fournitures de bureau",
+        "La marge sur coûts variables couvre les coûts fixes puis le résultat. Le levier opérationnel mesure la sensibilité du résultat opérationnel au volume dans un cadre simplifié : DOL = marge sur coûts variables/EBIT. Il est élevé près du seuil de rentabilité et amplifie gains comme pertes.",
+        "Rentabilité et ressources nécessaires",
+        "Une marge élevée n’est pas suffisante si elle exige beaucoup d’actifs. Le besoin en fonds de roulement, les investissements de maintien et la structure financière déterminent la trésorerie et le rendement du capital. Une croissance rapide peut créer un besoin de financement avant d’apporter les encaissements attendus.",
+        "Le levier financier s’ajoute au levier opérationnel : une entreprise à coûts fixes importants et dette élevée peut connaître une variation très forte du résultat net. Le scénario défavorable doit donc tester simultanément volumes, marges, BFR et couverture des intérêts.",
+        "Analyse Question à relier au métier",
+        "Marge Prix, volume, mix et coûts sont-ils soutenables ?",
+        "BFR Qui finance le cycle : entreprise, clients ou fournisseurs ?",
+        "Capex Maintenir la capacité ou créer une croissance nouvelle ?",
+        "Financement Dette, émissions et distributions sont-ils compatibles avec les flux ?"
+      ],
+      "example": "EXEMPLE 82 — Une petite variation de ventes — Le revenu est 100, les coûts variables 60 et les coûts fixes 30. L’EBIT est 10 et le DOL 40/10 = 4. Si les ventes augmentent de 5 % sans changement de prix, de coût variable unitaire ni de capacité, l’EBIT passe à 12, soit +20 %."
+    },
+    {
+      "title": "Définir un secteur et mesurer son développement",
+      "summary": "L’analyse sectorielle aide à comprendre les moteurs communs, les risques et les niveaux de rentabilité possibles. Le secteur pertinent dépend des produits substituables, des clients, de la géographie et des ressources. Une catégorie administrative peut regrouper des métiers qui ne se concurrencent pas directement. Les systèmes GICS, ICB et TRBC proposent des classifications hiérarchiques utiles pour organiser les comparaisons. Ils reposent sur des choix et ne résolvent pas entièrement le cas des groupes diversifiés ou des activités nouvelles. Une entreprise peut exiger une analyse séparée de plusieurs segments.",
+      "points": [
+        "Illustration 34 — Croissance et cyclicité sont deux axes distincts",
+        "–Biotechnologies –Logiciels –Jeux vidéo",
+        "–Services collectifs –Boissons –Pharmacie",
+        "Défensif Cyclique",
+        "–Semi-conducteurs",
+        "–Pétrole brut –Gaz naturel –Transport de fret",
+        "–Fintech",
+        "–Publicité numérique",
+        "Mature",
+        "Croissance",
+        "Mesurer un secteur suppose d’estimer sa taille, ses volumes, ses prix, sa croissance et ses parts de marché. Les revenus peuvent croître par inflation alors que les volumes stagnent. La rentabilité dépend de la structure concurrentielle, des barrières, du capital nécessaire et du cycle.",
+        "Dimension Distinction utile",
+        "Croissance Expansion structurelle, maturité ou déclin.",
+        "Cyclicité Sensibilité à la conjoncture, au crédit et à l’investissement.",
+        "Concentration Poids des acteurs, fragmentation et évolution des parts.",
+        "Rentabilité Marges et rendement du capital, avec normalisation du cycle.",
+        "Une industrie de croissance peut rester cyclique, comme le montrent certains métiers technologiques. Une activité mature peut être défensive si sa demande est peu sensible au revenu. Ces deux axes ne doivent pas être confondus. Les parts de marché doivent être calculées avec des périmètres homogènes. Une entreprise mondiale ne se compare pas automatiquement à la taille d’un marché national, et une plateforme au revenu net ne se compare pas directement au volume brut du secteur."
+      ],
+      "example": "EXEMPLE 83 — Croissance et part de marché — Le marché progresse de 8 %, mais l’entreprise de 3 %. Sa part relative est multipliée par 1,03/1,08 = 0,9537 : elle diminue d’environ 4,63 % relativement à son niveau initial, même si son revenu augmente."
+    },
+    {
+      "title": "Porter, PESTLE et avantage concurrentiel",
+      "summary": "Les cinq forces de Porter examinent rivalité entre concurrents, menace de nouveaux entrants, menace des substituts, pouvoir des fournisseurs et pouvoir des clients. Elles décrivent les mécanismes qui répartissent la valeur créée dans un secteur. Une forte croissance de demande ne garantit pas des profits élevés si l’entrée est facile et les clients puissants.",
+      "points": [
+        "Illustration 35 — Définition, étude, structure et positionnement du secteur",
+        "Les barrières peuvent provenir d’économies d’échelle, de droits, de coûts de changement, de distribution ou de ressources rares. Un avantage doit rester défendable : une marge élevée attire l’imitation et l’investissement concurrent. La stratégie peut privilégier les coûts, la différenciation ou un segment particulier. Le cadre PESTLE complète Porter par les influences politiques, économiques, sociales, technologiques, légales et environnementales. Ces facteurs peuvent modifier plusieurs forces à la fois : une technologie abaisse les barrières et crée des substituts ; une réglementation peut augmenter les coûts tout en protégeant les acteurs établis.",
+        "L’analyse doit aboutir à des hypothèses financières : capacité à fixer les prix, pression sur les coûts, investissement nécessaire et durée des rendements supérieurs au coût du capital. Une liste des cinq forces sans conséquence sur les marges ou la croissance reste descriptive. Une conclusion sur l’avantage concurrentiel gagne à préciser les preuves et la durée attendue : rétention des clients, parts de marché, coûts relatifs, rendement du capital et réaction des concurrents.",
+        "Figures de la page 91 :"
+      ],
+      "example": "EXEMPLE 84 — Un fournisseur unique — Un producteur dépend d’un composant propriétaire sans substitut rapide. Le fournisseur peut capter une partie de la marge ou imposer des délais. La diversification des clients du producteur ne compense pas cette dépendance ; la prévision doit tester prix d’achat, continuité et coût d’une solution alternative."
+    },
+    {
+      "title": "Prévoir les revenus : méthodes et hypothèses",
+      "summary": "La prévision doit porter sur des objets économiques observables et reliés entre eux : clients, volumes, prix, capacités ou segments. Le niveau de détail dépend des informations disponibles et de la matérialité. Plus de lignes ne rendent pas automatiquement le modèle plus fiable.",
+      "points": [
+        "Illustration 36 — Quatre sources d’hypothèses de prévision",
+        "Les résultats historiques offrent un point de départ, mais une tendance doit être justifiée par les conditions futures. Les taux de base et la convergence sectorielle limitent parfois l’optimisme. Les indications de direction apportent une connaissance opérationnelle, tout en exigeant une évaluation critique. Le jugement de l’analyste relie ces sources et explicite les écarts.",
+        "Approche de revenu Construction",
+        "Top-down Taille du marché × part de marché.",
+        "Bottom-up Unités opérationnelles × revenu par unité.",
+        "Par segment Prévisions propres puis consolidation.",
+        "Par scénario Hypothèses combinées de prix, volume, mix et change.",
+        "Horizon et croissance durable",
+        "L’horizon explicite doit permettre de représenter les changements importants : lancement, restructuration ou normalisation du cycle. Une forte croissance finit généralement par ralentir lorsque l’entreprise devient grande relativement à son marché. Les hypothèses de long terme doivent rester compatibles avec concurrence et besoins de réinvestissement. La croissance organique doit être séparée des acquisitions et du change. Projeter les revenus par un seul taux peut masquer la baisse de volumes derrière une hausse de prix. Les scénarios permettent de tester les moteurs tout en conservant une cohérence entre les postes.",
+        "Figures de la page 92 :"
+      ],
+      "example": "EXEMPLE 85 — Deux contrôles du même revenu — Un réseau prévoit 120 magasins à 10 millions de revenu moyen, soit 1 200 millions. Une analyse sectorielle donne un marché de 12 milliards et une part de 10 %, soit le même montant. Si les deux approches divergent, il faut expliquer ouverture, maturité des magasins ou périmètre du marché."
+    },
+    {
+      "title": "Prévoir les charges, le BFR et les actifs",
+      "summary": "Les charges doivent être rattachées à leurs moteurs. Le coût des ventes dépend des volumes, des intrants, du mix et de la capacité utilisée. Les frais commerciaux peuvent combiner commissions variables et équipes fixes. L’inflation ne se transmet pas uniformément à tous les postes ni au même moment. Le BFR se prévoit souvent à partir de jours de créances, stocks et fournisseurs. Conserver les ratios historiques est une hypothèse, pas une règle : la croissance, une nouvelle région ou un changement de produits peut modifier les délais. Des hypothèses de BFR artificiellement favorables peuvent masquer un besoin de financement.",
+      "points": [
+        "Poste Équation simplifiée de projection",
+        "Créances Ventes × DSO/365.",
+        "Stocks Coût des ventes × DIO/365.",
+        "Fournisseurs Achats × DPO/365, ou approximation explicitée.",
+        "Actif long net Actif initial + Capex − amortissements − sorties, hors autres effets.",
+        "Capitaux propres Solde initial + résultat − dividendes + émissions − rachats, avec autres mouvements.",
+        "Investissement et capacité",
+        "Le Capex doit permettre de maintenir et développer les actifs nécessaires. Un modèle qui prévoit durablement une croissance forte sans investissement ni amélioration justifiée de rotation peut être incohérent. L’amortissement est une charge comptable liée aux actifs, pas une approximation parfaite du Capex futur. La dette et les capitaux propres découlent des flux, de la politique financière et des contraintes. Un modèle doit expliquer le financement des déficits et l’usage des excédents. La charge d’intérêt dépend du montant, du taux et du calendrier de la dette, ce qui peut créer des interactions à résoudre. Les contrôles de cohérence incluent équilibre du bilan, rapprochement de trésorerie et évolution des ratios de levier et de rendement.",
+        "APPLICATION — Boucler les immobilisations",
+        "L’actif long net initial est 300. Le Capex prévu est 80 et l’amortissement 50, sans cession ni autre mouvement. L’actif net final est 330. Si les ventes augmentent de 20 % alors que l’actif croît de 10 %, la rotation augmente : il faut expliquer cette utilisation plus intensive ou ce gain d’efficacité. La simple concordance arithmétique du bilan ne suffit pas à valider l’hypothèse économique."
+      ],
+      "example": "EXEMPLE 86 — Besoin de croissance — Les ventes passent de 1 000 à 1 200 et le BFR opérationnel reste à 15 % des ventes. Il passe de 150 à 180 : la croissance absorbe 30 de trésorerie. Si la marge de CFO avant BFR augmente seulement de 20, le cash opérationnel peut diminuer malgré la croissance des ventes."
+    },
+    {
+      "title": "Scénarios, sensibilités et incertitude de prévision",
+      "summary": "Une sensibilité fait varier une hypothèse en maintenant les autres constantes. Elle mesure un effet local utile, mais peut construire des combinaisons irréalistes si les variables sont liées. Un scénario combine plusieurs hypothèses cohérentes : demande faible, pression sur les prix, utilisation des capacités réduite et difficultés de recouvrement peuvent survenir ensemble. Le scénario central n’est pas une certitude ; les scénarios favorable et défavorable ne doivent pas être de simples décalages uniformes d’un taux de croissance. Ils doivent décrire des mécanismes économiques et leurs conséquences sur résultat, BFR, investissement et financement.",
+      "points": [
+        "Hypothèse Favorable Défavorable",
+        "Volume Adoption plus rapide Demande ralentie",
+        "Prix et coûts Pouvoir de prix préservé Remises et inflation non répercutée",
+        "BFR Encaissements rapides Créances et stocks accrus",
+        "Financement Liquidité disponible Refinancement plus coûteux",
+        "Tester le modèle économique",
+        "Une rupture technologique peut cannibaliser un produit existant. Prévoir le marché total sans tenir compte de la substitution surestime la croissance. Il faut séparer nouveaux clients, remplacement d’anciens produits, baisse de prix et transfert entre segments. Les probabilités de scénario doivent être défendables et révisables. Si elles ne le sont pas, présenter les résultats sans fausse précision peut être plus honnête. Les points de bascule, comme un covenant ou un besoin de nouvelle capacité, sont souvent plus utiles qu’une moyenne seule. Une conclusion d’investissement relie valeur attendue, risques de perte, calendrier et marge d’incertitude. Un modèle n’élimine pas cette dernière ; il rend explicite la façon dont elle affecte la décision.",
+        "APPLICATION — Un scénario sur le résultat",
+        "Pour 100 unités à prix 10, coût variable unitaire 6 et coûts fixes de 250, l’EBIT est 150. À 90 unités, avec les mêmes prix et coûts unitaires, il devient 110 : −10 % de volume produit −26,7 % d’EBIT. Si le prix baisse aussi ou si les stocks montent, l’impact sur résultat et trésorerie s’accentue. Les hypothèses doivent donc être combinées de manière cohérente."
+      ],
+      "example": "EXEMPLE 87 — Espérance et besoin de liquidité — Trois flux possibles sont 140, 100 et 40 avec des probabilités de 20 %, 50 % et 30 %. Le flux espéré est 90. Il ne décrit aucun scénario particulier et ne garantit pas la capacité à payer une échéance de 80 : dans le scénario à 40, un financement complémentaire reste nécessaire."
+    },
+    {
+      "title": "Valeur, dividendes et opérations sur actions",
+      "summary": "La valeur intrinsèque est une estimation fondée sur les flux, les actifs et le risque. Si elle dépasse le prix, le titre paraît sous-évalué sous les hypothèses retenues ; si elle lui est inférieure, il paraît surévalué. L’écart doit être comparé à l’incertitude de l’estimation et aux coûts, pas traité comme un gain certain. Les modèles se répartissent en actualisation des flux, multiples et valorisation des actifs. Leur choix dépend du métier, de la disponibilité des données et de la manière dont l’entreprise distribue ou réinvestit les ressources. Une seule méthode peut être insuffisante pour un groupe diversifié.",
+      "points": [
+        "Illustration 37 — Détachement : ajustement théorique du cours au dividende",
+        "Cours ($ par action)",
+        "Jours de cotation Détachement –1 Détachement +1Date d’enregistrement Détachement Détachement –2",
+        "Hypothèse : dividende de 1 $ par action.",
+        "Un dividende ordinaire est une distribution récurrente ; un dividende exceptionnel ne l’est pas nécessairement. Un dividende en actions, un split ou un regroupement change le nombre ou la valeur nominale des titres sans créer automatiquement de richesse. Le rachat d’actions modifie les droits relatifs et les ressources disponibles, selon son prix et son financement.",
+        "Date de dividende Fonction",
+        "Déclaration Annonce des conditions par la société.",
+        "Détachement À partir de cette date, l’achat ne donne normalement plus droit au dividende concerné.",
+        "Enregistrement Identification des détenteurs selon les règles applicables.",
+        "Paiement Versement effectif.",
+        "Un split deux pour un transforme 100 actions à 40 en 200 actions à 20, avant effets de marché. Les calculs de BPA et certains historiques doivent être ajustés pour rester comparables.",
+        "Figures de la page 95 :"
+      ],
+      "example": "EXEMPLE 88 — Dividende et patrimoine — Une action vaut 20 avant détachement d’un dividende de 1. Toutes choses égales, son cours théorique devient 19 et l’investisseur possède 1 à recevoir. Le dividende ne crée pas à lui seul 1 de richesse supplémentaire ; impôts, informations et marché peuvent modifier le cours observé."
+    },
+    {
+      "title": "Actualiser dividendes, FCFE et actions privilégiées",
+      "summary": "Le modèle d’actualisation des dividendes, DDM, valorise les distributions attendues aux actionnaires. Pour un horizon explicite, la valeur est la somme des dividendes actualisés et du prix de revente attendu, lui-même fondé sur les distributions ultérieures. Le prix terminal ne constitue pas une source de valeur indépendante des flux futurs.",
+      "points": [
+        "V0 = Σ Dt/(1 + rE)t + VT/(1 + rE)T.",
+        "Le modèle FCFE remplace les dividendes par le flux disponible pour les actionnaires. Il est utile lorsque la distribution diffère de la capacité économique à distribuer, mais exige une prévision cohérente des investissements et du financement. Les flux aux actionnaires s’actualisent au coût des fonds propres, alors que les flux de l’entreprise avant dette se traitent avec une approche d’entreprise appropriée.",
+        "Une action privilégiée non remboursable, non convertible et à dividende fixe perpétuel vaut D/r sous les hypothèses du modèle. Le rendement exigé doit tenir compte de la priorité, du risque de crédit économique et des conditions du titre.",
+        "Modèle Situation et principale limite",
+        "Dividendes Distributions représentatives et prévisibles ; moins utile si elles sont durablement déconnectées de la capacité.",
+        "FCFE Capacité distribuable analysable ; sensible au Capex, au BFR et à la dette.",
+        "Action privilégiée à dividende fixe",
+        "Perpétuité simple si non remboursable et non convertible, avec risques pris en compte.",
+        "La valeur estimée n’est pas automatiquement un prix cible à court terme. La convergence peut être lente, et les hypothèses peuvent changer. Il est utile de tester croissance, marge, coût des fonds propres et valeur terminale plutôt que de présenter une estimation unique sans intervalle.",
+        "Distribution et capacité ne sont pas identiques",
+        "Une société peut verser temporairement davantage que son FCFE en utilisant sa trésorerie ou de nouvelles ressources. Prolonger mécaniquement ce dividende surestime alors une capacité durable. À l’inverse, une entreprise qui conserve des fonds pour des projets rentables peut distribuer moins que sa capacité actuelle. Le modèle doit expliciter réinvestissement, financement et distribution, sans compter deux fois une même trésorerie dans les flux et dans la valeur finale."
+      ],
+      "example": "EXEMPLE 89 — Deux calculs — Une privilégiée verse 2 chaque année et le rendement requis est 5 % : valeur = 40. Une action ordinaire verse 1 dans un an puis devrait valoir 24 à cette date ; avec r = 10 %, sa valeur actuelle est (1 + 24)/1,10 = 22,73."
+    },
+    {
+      "title": "Gordon et croissance à plusieurs phases",
+      "summary": "Le modèle de Gordon suppose une croissance constante des dividendes à l’infini et un coût des fonds propres supérieur à cette croissance. Il convient mieux à une entreprise mature dont les distributions et la structure financière sont relativement stables qu’à une activité en transformation rapide.",
+      "points": [
+        "V0 = D1/(r − g) ; D1 = D0(1 + g).",
+        "Le rendement attendu se décompose en rendement du dividende D1/P0 et croissance g dans le modèle. Une croissance soutenable peut être reliée à ROE × taux de rétention, sous hypothèses de stabilité de rentabilité et financement. Réinvestir davantage n’ajoute de valeur que si le rendement du réinvestissement est suffisamment élevé par rapport à son coût.",
+        "Deux phases",
+        "Un modèle à deux phases prévoit explicitement les dividendes de forte croissance, puis une croissance stable. À la fin de la phase initiale, la valeur terminale utilise le dividende de l’année suivante : VT = DT+1/(r − gstable). Cette valeur est ensuite actualisée jusqu’à aujourd’hui.",
+        "Étape Calcul",
+        "1 Prévoir chaque dividende de la phase explicite.",
+        "2 Calculer le premier dividende stable DT+1.",
+        "3 Valoriser à T, puis actualiser dividendes et terminal.",
+        "La sensibilité est forte lorsque r et g sont proches. Une croissance perpétuelle doit rester compatible avec la taille de l’économie et le réinvestissement nécessaire. Une valeur terminale très dominante appelle une vérification particulière des hypothèses."
+      ],
+      "example": "EXEMPLE 91 — Deux années explicites — D0 = 1, croissance de 10 % pendant deux ans puis 3 %, r = 8 %. D1 = 1,10 ; D2 = 1,21 ; D3 = 1,2463. V2 = 24,926. V0 = 1,10/1,08 + (1,21 + 24,926)/1,08² ≈ 23,43."
+    },
+    {
+      "title": "Multiples, valeur d’entreprise et actifs nets",
+      "summary": "Les multiples valorisent un titre ou une entreprise par rapport à un agrégat. Leur simplicité ne dispense pas d’analyser croissance, risque, marge, comptabilité et structure financière. Un multiple faible peut traduire une opportunité ou une dégradation attendue. Un comparable doit être économiquement pertinent, pas seulement appartenir à la même catégorie boursière.",
+      "points": [
+        "Dans Gordon, le P/E prospectif justifié est taux de distribution/(r − g). Le P/E historique ajoute le facteur de croissance approprié du BPA. Une croissance plus forte peut soutenir le multiple, mais son effet dépend de la rentabilité du réinvestissement et du risque. La valeur d’entreprise, EV, rapproche valeur de marché des fonds propres et créances de financement, puis retranche la trésorerie non nécessaire selon la définition. Les intérêts minoritaires et actions privilégiées doivent être traités de manière cohérente avec le résultat consolidé utilisé.",
+        "Multiple Cohérence et limite",
+        "P/E Prix / BPA ; sensible au cycle, à l’impôt, au levier et aux résultats négatifs.",
+        "P/B Prix / valeur comptable par action ; dépend des actifs et du rendement des fonds propres.",
+        "P/S Prix / ventes par action ; ne distingue pas directement les marges.",
+        "EV/EBITDA ou EV/EBIT Valeur de l’entreprise rapportée à un flux ou résultat avant financement ; vérifier investissements et retraitements.",
+        "Valorisation par les actifs",
+        "Une approche par actifs nets réévalués estime actifs moins obligations à des valeurs économiques pertinentes. Elle peut convenir à certaines activités riches en actifs identifiables ou à une liquidation. Elle capte moins bien une croissance future, des incorporels non reconnus ou des synergies. Comparer plusieurs méthodes aide à comprendre ce qui explique la valeur. Les écarts doivent être résolus par les hypothèses de flux, de risque et de périmètre, plutôt qu’effacés par une moyenne automatique."
+      ],
+      "example": "EXEMPLE 92 — Passer d’EV au prix — Un comparable suggère EV/EBITDA = 8 et l’EBITDA normalisé vaut 50. EV estimée = 400. Avec dette de 120 et trésorerie excédentaire de 20, la valeur des fonds propres est 300, avant autres ajustements. Pour 10 millions d’actions, le prix estimé est 30."
+    }
+  ]
+}

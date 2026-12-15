@@ -1,0 +1,274 @@
+{
+  "number": 5,
+  "part": 2,
+  "session": 2,
+  "shortCode": "MR",
+  "name": "Market Risk Measurement & Management",
+  "weightLabel": "20 % (Part II)",
+  "weightMid": 20,
+  "sectionsRef": "MR 1–18",
+  "summary": "Backtesting VaR (Kupiec & zones de Bâle), théorie des valeurs extrêmes (EVT/GPD), modèles de taux (Vasicek), couverture par régression / PCA et FRTB (ES 97,5 %).",
+  "syntheses": [
+    {
+      "title": "Backtesting, valeurs extrêmes (EVT) et FRTB (MR 1–7, MR 18)",
+      "summary": "La validation des modèles internes combine backtesting statistique (Kupiec/Christoffersen), modélisation des queues (GPD/POT) et réforme FRTB centrée sur l'Expected Shortfall 97,5 %.",
+      "points": [
+        "Kupiec POF : teste la fréquence d'exceptions (χ²₁, critique 3,84 à 5 %). Zones de Bâle (250 j, 99 %) : Vert 0–4, Jaune 5–9, Rouge ≥ 10.",
+        "EVT Peaks-Over-Threshold (POT) : les dépassements au-dessus d'un seuil u suivent une loi de Pareto généralisée (GPD) ; ξ > 0 indique des queues épaisses.",
+        "FRTB (Fundamental Review of the Trading Book) : remplace la VaR 99 % à 10 j par l'ES 97,5 % avec horizons de liquidité différenciés (10, 20, 40, 60, 120 jours)."
+      ]
+    },
+    {
+      "title": "Corrélations, PCA et modèles de structure par terme (MR 8–16)",
+      "summary": "La PCA réduit la courbe des taux à 3 facteurs (Niveau, Pente, Courbure) ; le modèle de Vasicek introduit un retour à la moyenne sur le taux court.",
+      "points": [
+        "PCA sur la courbe des taux : les 3 premières composantes (shift, twist, butterfly) expliquent généralement > 95 % de la variance.",
+        "Modèle de Vasicek : dr_t = k(θ − r_t)dt + σ dW_t ; taux normal pouvant devenir négatif, retour vers θ à vitesse k.",
+        "Volatility smile : sur actions, skew négatif (puts OTM plus chers) reflétant la peur de krach et l'effet de levier ; sur FX, smile symétrique (queues épaisses des deux côtés)."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-mr-kupiec",
+      "name": "Test de Backtesting de Kupiec — POF (MR 4)",
+      "latex": "\\text{LR}_{\\text{POF}} = -2\\ln\\!\\left[\\frac{(1-p)^{T-x}\\,p^x}{(1-\\hat{p})^{T-x}\\,\\hat{p}^x}\\right] \\sim \\chi^2_1, \\qquad \\hat{p} = \\frac{x}{T}",
+      "example": {
+        "given": "T = 250, p = 1 %, x = 10 exceptions (p̂ = 4 %)",
+        "result": "LR_POF ≈ 14,1 > 3,841 → rejet & Zone Rouge."
+      },
+      "qcmIds": [
+        "frm-mr-q1",
+        "frm-mr-q2"
+      ],
+      "vars": [
+        {
+          "sym": "x,\\, T",
+          "desc": "Nombre d'exceptions observées sur T jours (ex. T = 250, p = 1 %)"
+        },
+        {
+          "sym": "\\text{Seuil } 5\\%",
+          "desc": "Rejeter le modèle si LR_POF > 3,841 (zones Bâle : Vert 0–4, Jaune 5–9, Rouge ≥ 10)"
+        }
+      ],
+      "tag": "Part II · MR"
+    },
+    {
+      "id": "frm-mr-evt",
+      "name": "EVT — Peaks-Over-Threshold (VaR GPD) (MR 3)",
+      "latex": "\\text{VaR}_\\alpha = u + \\frac{\\beta}{\\xi}\\left\\{\\left[\\frac{n}{N_u}(1 - \\alpha)\\right]^{-\\xi} - 1\\right\\}",
+      "example": {
+        "given": "Pour ES_GPD : ES_α = (VaR_α + β − ξu) / (1 − ξ), valide pour ξ < 1.",
+        "result": "Pour ES_GPD : ES_α = (VaR_α + β − ξu) / (1 − ξ), valide pour ξ < 1."
+      },
+      "qcmIds": [
+        "frm-mr-q3"
+      ],
+      "vars": [
+        {
+          "sym": "u,\\, N_u",
+          "desc": "Seuil de queue u et nombre d'observations dépassant u sur n totales"
+        },
+        {
+          "sym": "\\beta,\\, \\xi",
+          "desc": "Paramètre d'échelle β et paramètre de queue ξ (> 0 : Fréchet / queues épaisses)"
+        }
+      ],
+      "tag": "Part II · MR"
+    },
+    {
+      "id": "frm-mr-vasicek",
+      "name": "Modèle de taux court de Vasicek (MR 16)",
+      "latex": "dr_t = k(\\theta - r_t)\\,dt + \\sigma\\,dW_t",
+      "example": {
+        "given": "Si r_t = 2 %, θ = 4 %, k = 0,25",
+        "result": "drift instantané = 0,25 × (4 % − 2 %) = +0,50 %/an."
+      },
+      "qcmIds": [
+        "frm-mr-q4"
+      ],
+      "vars": [
+        {
+          "sym": "k,\\, \\theta",
+          "desc": "Vitesse de retour à la moyenne k et niveau d'équilibre de long terme θ"
+        },
+        {
+          "sym": "\\sigma\\,dW_t",
+          "desc": "Choc gaussien (autorise des taux négatifs, contrairement à CIR)"
+        }
+      ],
+      "tag": "Part II · MR"
+    },
+    {
+      "id": "frm-mr-reghedge",
+      "name": "Couverture par régression & Corrélation (MR 8, MR 11)",
+      "latex": "\\Delta y_t = \\alpha + \\beta\\,\\Delta x_t + \\varepsilon_t, \\qquad F_H = -\\beta\\,\\frac{\\text{DV01}_P}{\\text{DV01}_H}",
+      "example": {
+        "given": "Si β = 0,85 entre un taux corporate et le Treasury, on réduit la taille de couverture de 15 % par rapport au ratio DV01 pur.",
+        "result": "Si β = 0,85 entre un taux corporate et le Treasury, on réduit la taille de couverture de 15 % par rapport au ratio DV01 pur."
+      },
+      "qcmIds": [
+        "frm-mr-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\beta",
+          "desc": "Sensibilité empirique du taux du portefeuille à celui de l'instrument de couverture"
+        },
+        {
+          "sym": "\\text{Usage}",
+          "desc": "Corrige l'hypothèse irréaliste de mouvements parallèles de courbe"
+        }
+      ],
+      "tag": "Part II · MR"
+    },
+    {
+      "id": "frm-mr-frtb",
+      "name": "FRTB — Expected Shortfall ajusté des horizons de liquidité (MR 18)",
+      "latex": "\\text{ES} = \\sqrt{\\text{ES}_1^2 + \\sum_{j \\ge 2} \\left(\\text{ES}_j\\sqrt{\\frac{\\text{LH}_j - \\text{LH}_{j-1}}{10}}\\right)^2}",
+      "example": {
+        "given": "Les facteurs peu liquides (crédit HY, actions small caps) subissent un horizon de liquidité de 40 à 120 jours au lieu de 10 jours.",
+        "result": "Les facteurs peu liquides (crédit HY, actions small caps) subissent un horizon de liquidité de 40 à 120 jours au lieu de 10 jours."
+      },
+      "qcmIds": [
+        "frm-mr-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{ES}_1",
+          "desc": "ES 97,5 % à horizon de base de 10 jours sur tous les facteurs"
+        },
+        {
+          "sym": "\\text{LH}_j",
+          "desc": "Horizons de liquidité FRTB : 10, 20, 40, 60 et 120 jours"
+        }
+      ],
+      "tag": "Part II · MR"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-mr-fc1",
+      "hasNum": true,
+      "question": "Quelles sont les bornes des 3 zones de backtesting de Bâle (VaR 99 %, 250 jours) ?",
+      "answer": "Zone Verte : 0 à 4 exceptions (k = 3,00) ; Zone Jaune : 5 à 9 (k de 3,40 à 3,85) ; Zone Rouge : 10 et plus (k = 4,00).",
+      "clues": [
+        "0–4 / 5–9 / ≥ 10."
+      ]
+    },
+    {
+      "id": "frm-mr-fc2",
+      "hasNum": false,
+      "question": "Que vérifie le test de Christoffersen en plus de celui de Kupiec ?",
+      "answer": "L'indépendance des exceptions dans le temps (absence de clustering de violations consécutives).",
+      "clues": [
+        "Couverture conditionnelle (χ²₂)."
+      ]
+    },
+    {
+      "id": "frm-mr-fc3",
+      "hasNum": false,
+      "question": "Dans l'approche EVT (Peaks-Over-Threshold), quelle distribution modélise les excès au-dessus d'un seuil u ?",
+      "answer": "La Generalized Pareto Distribution (GPD), caractérisée par son paramètre d'échelle β et de forme ξ.",
+      "clues": [
+        "POT → GPD ; Block Maxima → GEV."
+      ]
+    },
+    {
+      "id": "frm-mr-fc4",
+      "hasNum": false,
+      "question": "Quelle différence clé sépare Vasicek de CIR (Cox-Ingersoll-Ross) ?",
+      "answer": "Vasicek a une volatilité constante σ (taux négatifs possibles) ; CIR multiplie σ par √r_t, empêchant les taux de devenir négatifs.",
+      "clues": [
+        "Terme de diffusion √r_t."
+      ]
+    },
+    {
+      "id": "frm-mr-fc5",
+      "hasNum": true,
+      "question": "Quel niveau de confiance d'Expected Shortfall remplace la VaR 99 % sous FRTB ?",
+      "answer": "Expected Shortfall à 97,5 % calibré sur une période de stress, avec 5 horizons de liquidité (10, 20, 40, 60, 120 jours).",
+      "clues": [
+        "97,5 % (proche de VaR 99 % sous loi normale)."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-mr-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Sur 250 jours, une VaR quotidienne à 99 % enregistre 10 exceptions. Dans quelle zone de Bâle la banque se situe-t-elle ?",
+      "o": [
+        "Zone Verte (k = 3,00)",
+        "Zone Jaune (k = 3,65)",
+        "Zone Rouge (k = 4,00)",
+        "Hors champ réglementaire"
+      ],
+      "a": 2,
+      "hint": "Seuil de la Zone Rouge = 10 exceptions.",
+      "e": "À partir de 10 exceptions sur 250 jours (VaR 99 %), la banque entre en Zone Rouge avec un multiplicateur maximal k = 4,00."
+    },
+    {
+      "id": "frm-mr-q2",
+      "diff": "M",
+      "num": false,
+      "q": "Quelle est la principale limite du test de Kupiec (POF) pour valider un modèle de VaR ?",
+      "o": [
+        "Il exige 10 ans de données quotidiennes",
+        "Il ne détecte pas le regroupement temporel (clustering) des exceptions",
+        "Il ne fonctionne que pour les actions",
+        "Il suppose une volatilité constante"
+      ],
+      "a": 1,
+      "hint": "Kupiec compte uniquement le nombre total x d'exceptions.",
+      "e": "Kupiec teste la couverture inconditionnelle uniquement ; il faut le test de Christoffersen pour détecter le clustering."
+    },
+    {
+      "id": "frm-mr-q3",
+      "diff": "M",
+      "num": false,
+      "q": "En théorie des valeurs extrêmes (EVT), l'approche Peaks-Over-Threshold (POT) modélise les dépassements au-dessus d'un seuil élevé par :",
+      "o": [
+        "Une loi log-normale",
+        "Une loi de Pareto généralisée (GPD)",
+        "Une loi de Poisson",
+        "Une loi uniforme"
+      ],
+      "a": 1,
+      "hint": "POT → GPD ; Block Maxima → GEV.",
+      "e": "Le théorème de Pickands-Balkema-de Haan montre que les excès au-delà d'un seuil élevé convergent vers une GPD."
+    },
+    {
+      "id": "frm-mr-q4",
+      "diff": "M",
+      "num": true,
+      "q": "Dans un modèle de Vasicek (k = 0,25, θ = 4 %, r_t = 2 %), quelle est la dérive annualisée attendue du taux court ?",
+      "o": [
+        "−0,50 %",
+        "+0,25 %",
+        "+0,50 %",
+        "+1,00 %"
+      ],
+      "a": 2,
+      "hint": "Drift = k × (θ − r_t).",
+      "e": "k(θ − r_t) = 0,25 × (4 % − 2 %) = +0,50 % par an (rappel vers θ = 4 %)."
+    },
+    {
+      "id": "frm-mr-q5",
+      "diff": "M",
+      "num": false,
+      "q": "Dans le dispositif FRTB, quelle mesure et quels horizons de liquidité remplacent la VaR 99 % à 10 jours ?",
+      "o": [
+        "VaR 97,5 % à 10 jours fixe",
+        "Expected Shortfall 97,5 % avec horizons de 10 à 120 jours",
+        "Expected Shortfall 99,9 % à 1 an",
+        "Stress VaR 95 % à 20 jours fixe"
+      ],
+      "a": 1,
+      "hint": "ES 97,5 % + 5 buckets de liquidité.",
+      "e": "FRTB adopte l'ES à 97,5 % avec 5 horizons de liquidité (10, 20, 40, 60 et 120 jours) selon la liquidité des facteurs de risque."
+    }
+  ],
+  "index": 4
+}

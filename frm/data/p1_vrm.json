@@ -1,0 +1,296 @@
+{
+  "number": 4,
+  "part": 1,
+  "session": 1,
+  "shortCode": "VRM",
+  "name": "Valuation and Risk Models",
+  "weightLabel": "30 % (Part I)",
+  "weightMid": 30,
+  "sectionsRef": "VRM 1–16",
+  "summary": "VaR paramétrique et scaling √T, Expected Shortfall, perte attendue de crédit (EL), DV01 / Duration / Convexité, modèle binomial, Black-Scholes-Merton et Greeks.",
+  "syntheses": [
+    {
+      "title": "Mesures de risque de marché et de crédit (VRM 1–7)",
+      "summary": "La VaR paramétrique suppose des rendements normaux i.i.d. (scaling par √T) ; l'Expected Shortfall mesure la perte moyenne dans la queue ; la perte de crédit attendue vaut PD × EAD × LGD.",
+      "points": [
+        "VaR normale (1 jour) : VaR_α = (−μ + z_α σ) × V. Seuils clés : z_95% = 1,645 ; z_99% = 2,326.",
+        "Expected Shortfall (ES) : seule mesure cohérente entre VaR et ES (satisfait la sous-additivité).",
+        "Risque de crédit : EL = PD × EAD × LGD (provisionnée dans le pricing), tandis que l'Unexpected Loss (UL) est couverte par le capital économique."
+      ]
+    },
+    {
+      "title": "Sensibilité obligataire (DV01), Black-Scholes-Merton et Greeks (VRM 9–16)",
+      "summary": "DV01 mesure l'impact en euros d'un décalage de 1 bp ; Black-Scholes-Merton valorise les options européennes et les Greeks pilotent la couverture dynamique.",
+      "points": [
+        "DV01 = −ΔP / (10 000 × Δy) ≈ ModDur × Prix × 0,0001. Ratio de couverture taux : N = −DV01_portefeuille / DV01_couverture.",
+        "Black-Scholes-Merton : c = S₀ e^{−qT} N(d₁) − K e^{−rT} N(d₂). N(d₂) = probabilité risque-neutre que le call finisse dans la monnaie.",
+        "Couverture Delta-Gamma : ΔV ≈ Δ·ΔS + ½·Γ·(ΔS)² + Θ·Δt + ν·Δσ."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-vrm-var",
+      "name": "VaR Paramétrique (Delta-Normal) & Scaling √T (VRM 1–2)",
+      "latex": "\\text{VaR}_{\\alpha, T} = \\big(z_\\alpha\\,\\sigma\\sqrt{T} - \\mu T\\big)\\,V \\qquad (z_{95\\%}=1{,}645,\\; z_{99\\%}=2{,}326)",
+      "example": {
+        "given": "V = 10 M€, σ_1j = 2 %, μ = 0",
+        "result": "VaR 95 % sur 10 jours = 1,645 × 0,02 × 10 M€ × √10 ≈ 1 040 389 €."
+      },
+      "qcmIds": [
+        "frm-vrm-q1"
+      ],
+      "vars": [
+        {
+          "sym": "z_\\alpha",
+          "desc": "Quantile unilatéral de la loi normale centrée réduite"
+        },
+        {
+          "sym": "\\sqrt{T}",
+          "desc": "Règle de la racine carrée du temps (valide uniquement si rendements i.i.d. et μ ≈ 0)"
+        }
+      ],
+      "tag": "Part I · VRM"
+    },
+    {
+      "id": "frm-vrm-es",
+      "name": "Expected Shortfall (CVaR) sous loi normale (VRM 1)",
+      "latex": "\\text{ES}_\\alpha = E\\big[L \\mid L > \\text{VaR}_\\alpha\\big] = \\left(-\\mu + \\sigma\\,\\frac{\\phi(z_\\alpha)}{1 - \\alpha}\\right) V",
+      "example": {
+        "given": "À 95 %, φ(1,645)/0,05 = 2,063 (contre z = 1,645 pour la VaR) ; à 99 %, φ(2,326)/0,01 = 2,665.",
+        "result": "À 95 %, φ(1,645)/0,05 = 2,063 (contre z = 1,645 pour la VaR) ; à 99 %, φ(2,326)/0,01 = 2,665."
+      },
+      "qcmIds": [
+        "frm-vrm-q2"
+      ],
+      "vars": [
+        {
+          "sym": "\\phi(z_\\alpha)",
+          "desc": "Densité de la loi normale standard évaluée en z_α"
+        },
+        {
+          "sym": "\\text{Propriété}",
+          "desc": "Mesure cohérente : monotone, homogène, invariante par translation et sous-additive"
+        }
+      ],
+      "tag": "Part I · VRM"
+    },
+    {
+      "id": "frm-vrm-el",
+      "name": "Expected Loss (EL) & Unexpected Loss (UL) de crédit (VRM 6)",
+      "latex": "\\text{EL} = \\text{PD} \\times \\text{EAD} \\times \\text{LGD}, \\qquad \\text{LGD} = 1 - \\text{RR}",
+      "example": {
+        "given": "EAD = 50 M€, PD = 2 %, RR = 40 % (LGD = 60 %)",
+        "result": "EL = 0,02 × 0,60 × 50 M€ = 600 000 €."
+      },
+      "qcmIds": [
+        "frm-vrm-q3"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{PD / EAD}",
+          "desc": "Probabilité de défaut / Exposition au moment du défaut"
+        },
+        {
+          "sym": "\\text{LGD / RR}",
+          "desc": "Perte en cas de défaut / Taux de recouvrement (Recovery Rate)"
+        }
+      ],
+      "tag": "Part I · VRM"
+    },
+    {
+      "id": "frm-vrm-dv01",
+      "name": "DV01, Duration & Couverture de taux (VRM 12)",
+      "latex": "\\text{DV01} = -\\frac{\\Delta P}{10\\,000\\,\\Delta y} \\approx \\text{ModDur} \\times P \\times 0{,}0001, \\qquad F_H = -\\frac{\\text{DV01}_P}{\\text{DV01}_H}",
+      "example": {
+        "given": "Obligation P = 100 M€, ModDur = 6,5",
+        "result": "DV01 ≈ 6,5 × 100 M€ × 0,0001 = 65 000 € / bp."
+      },
+      "qcmIds": [
+        "frm-vrm-q3"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{DV01}",
+          "desc": "Variation de valeur pour un choc de taux de +1 point de base (0,01 %)"
+        },
+        {
+          "sym": "F_H",
+          "desc": "Valeur nominale (ou nombre d'unités) de l'instrument de couverture"
+        }
+      ],
+      "tag": "Part I · VRM"
+    },
+    {
+      "id": "frm-vrm-bsm",
+      "name": "Modèle Black-Scholes-Merton (VRM 15)",
+      "latex": "c = S_0 e^{-qT} N(d_1) - K e^{-rT} N(d_2), \\qquad d_1 = \\frac{\\ln(S_0/K) + (r - q + \\tfrac{1}{2}\\sigma^2)T}{\\sigma\\sqrt{T}}, \\quad d_2 = d_1 - \\sigma\\sqrt{T}",
+      "example": {
+        "given": "Pour un put : p = K e^{−rT} N(−d₂) − S₀ e^{−qT} N(−d₁) ; Delta_put = e^{−qT}[N(d₁) − 1].",
+        "result": "Pour un put : p = K e^{−rT} N(−d₂) − S₀ e^{−qT} N(−d₁) ; Delta_put = e^{−qT}[N(d₁) − 1]."
+      },
+      "qcmIds": [
+        "frm-vrm-q4"
+      ],
+      "vars": [
+        {
+          "sym": "N(d_1)",
+          "desc": "Delta d'un call sans dividende (ratio de couverture instantané)"
+        },
+        {
+          "sym": "N(d_2)",
+          "desc": "Probabilité risque-neutre d'exercice du call (S_T > K)"
+        }
+      ],
+      "tag": "Part I · VRM"
+    },
+    {
+      "id": "frm-vrm-greeks",
+      "name": "Approximation Delta-Gamma & Greeks (VRM 16)",
+      "latex": "\\Delta V \\approx \\Delta\\,\\Delta S + \\frac{1}{2}\\,\\Gamma\\,(\\Delta S)^2 + \\Theta\\,\\Delta t + \\nu\\,\\Delta\\sigma",
+      "example": {
+        "given": "Portefeuille Delta-neutre avec Γ = −40 : un choc ΔS = ±5 € génère ½ × (−40) × 25 = −500 €.",
+        "result": "Portefeuille Delta-neutre avec Γ = −40 : un choc ΔS = ±5 € génère ½ × (−40) × 25 = −500 €."
+      },
+      "qcmIds": [
+        "frm-vrm-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\Delta,\\, \\Gamma",
+          "desc": "Dérivées 1re et 2e par rapport au sous-jacent S (Γ > 0 pour toute option achetée)"
+        },
+        {
+          "sym": "\\Theta,\\, \\nu",
+          "desc": "Sensibilité au temps (Theta) et à la volatilité implicite (Vega > 0 en position longue)"
+        }
+      ],
+      "tag": "Part I · VRM"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-vrm-fc1",
+      "hasNum": true,
+      "question": "Quelles sont les valeurs z de la loi normale pour la VaR unilatérale à 95 % et 99 % ?",
+      "answer": "z_95% = 1,645 et z_99% = 2,326 (attention à ne pas confondre avec les seuils bilatéraux 1,96 et 2,58 !).",
+      "clues": [
+        "Test unilatéral en queue de perte."
+      ]
+    },
+    {
+      "id": "frm-vrm-fc2",
+      "hasNum": true,
+      "question": "Quels sont les 4 axiomes d'une mesure de risque cohérente (Artzner et al.) ?",
+      "answer": "Monotonie, Homogénéité positive, Invariance par translation et Sous-additivité (ρ(X+Y) ≤ ρ(X)+ρ(Y)). La VaR viole la sous-additivité.",
+      "clues": [
+        "M-H-I-S."
+      ]
+    },
+    {
+      "id": "frm-vrm-fc3",
+      "hasNum": false,
+      "question": "Comment sont couvertes Expected Loss (EL) et Unexpected Loss (UL) dans une banque ?",
+      "answer": "L'EL est intégrée dans les marges de crédit / provisions ; l'UL (volatilité au-delà de l'EL) est absorbée par le capital économique / réglementaire.",
+      "clues": [
+        "Provisions vs Capital."
+      ]
+    },
+    {
+      "id": "frm-vrm-fc4",
+      "hasNum": false,
+      "question": "Que représente N(d₂) dans Black-Scholes-Merton ?",
+      "answer": "La probabilité risque-neutre que le call européen expire dans la monnaie (S_T > K).",
+      "clues": [
+        "d₁ → Delta ; d₂ → Probabilité d'exercice."
+      ]
+    },
+    {
+      "id": "frm-vrm-fc5",
+      "hasNum": false,
+      "question": "Pour une position achetée sur option (long call ou long put), quels sont les signes du Gamma et du Vega ?",
+      "answer": "Toujours POSITIFS (Γ > 0 et ν > 0) pour les calls comme pour les puts achetés, avec un maximum at-the-money.",
+      "clues": [
+        "Convexité favorable à l'acheteur."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-vrm-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Un portefeuille de 10 M€ a une volatilité quotidienne de 2 % (μ = 0, rendements i.i.d. normaux). Quelle est sa VaR à 95 % sur 10 jours ?",
+      "o": [
+        "329 000 €",
+        "658 000 €",
+        "1 040 389 €",
+        "1 471 000 €"
+      ],
+      "a": 2,
+      "hint": "VaR_10j = 1,645 × 0,02 × 10 M€ × √10.",
+      "e": "VaR_1j = 329 000 € ; × √10 (3,1623) ≈ 1 040 389 €."
+    },
+    {
+      "id": "frm-vrm-q2",
+      "diff": "E",
+      "num": false,
+      "q": "Quel axiome de cohérence la VaR peut-elle violer pour des distributions asymétriques ou discrètes ?",
+      "o": [
+        "La monotonie",
+        "La sous-additivité",
+        "L'homogénéité positive",
+        "L'invariance par translation"
+      ],
+      "a": 1,
+      "hint": "Combinaison de deux obligations indépendantes à faible PD.",
+      "e": "La VaR ne respecte pas la sous-additivité hors lois elliptiques, contrairement à l'Expected Shortfall."
+    },
+    {
+      "id": "frm-vrm-q3",
+      "diff": "E",
+      "num": true,
+      "q": "Un prêt de 50 M€ présente une PD de 2 % et un taux de recouvrement (Recovery Rate) de 40 %. Quelle est sa perte attendue (EL) ?",
+      "o": [
+        "400 000 €",
+        "600 000 €",
+        "1 000 000 €",
+        "1 200 000 €"
+      ],
+      "a": 1,
+      "hint": "LGD = 1 − Recovery Rate = 60 % ; EL = PD × LGD × EAD.",
+      "e": "EL = 0,02 × (1 − 0,40) × 50 M€ = 600 000 €."
+    },
+    {
+      "id": "frm-vrm-q4",
+      "diff": "M",
+      "num": false,
+      "q": "Dans Black-Scholes-Merton sur une action sans dividende, si N(d₁) = 0,62, quel est le Delta d'un PUT européen de mêmes strike et échéance ?",
+      "o": [
+        "+0,62",
+        "+0,38",
+        "−0,38",
+        "−0,62"
+      ],
+      "a": 2,
+      "hint": "Delta_put = N(d₁) − 1.",
+      "e": "Delta_put = 0,62 − 1 = −0,38."
+    },
+    {
+      "id": "frm-vrm-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Un livre d'options Delta-neutre a un Gamma net de −40. Si le sous-jacent varie brutalement de −5 €, quelle est l'estimation Delta-Gamma du P&L ?",
+      "o": [
+        "−500 €",
+        "−200 €",
+        "+200 €",
+        "+500 €"
+      ],
+      "a": 0,
+      "hint": "ΔV ≈ 0 + ½ × Γ × (ΔS)².",
+      "e": "ΔV ≈ 0,5 × (−40) × (−5)² = −500 €. Être Short Gamma fait perdre sur les gros mouvements dans les deux sens."
+    }
+  ],
+  "index": 3
+}

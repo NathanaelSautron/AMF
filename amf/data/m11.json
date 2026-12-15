@@ -1,0 +1,1898 @@
+{
+  "id": "m11",
+  "index": 10,
+  "number": 11,
+  "name": "Émissions et opérations sur titres",
+  "weights": {
+    "catA": 0,
+    "catC": 2
+  },
+  "sumatra": "Bases comptables financières",
+  "maps": [
+    {
+      "t": "Émissions et introductions en bourse",
+      "r": [
+        "Émissions et introductions en bourse",
+        [
+          [
+            "Marchés",
+            [
+              [
+                "Primaire : émission de titres nouveaux",
+                [
+                  [
+                    "Introductions en bourse, augmentations de capital, emprunts obligataires",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Secondaire : échange de titres déjà émis",
+                []
+              ],
+              [
+                "Gris : entre l'annonce et la première cotation",
+                []
+              ]
+            ]
+          ],
+          [
+            "Introduction en bourse (Euronext)",
+            [
+              [
+                "Au moins 25 % du capital diffusé dans le public",
+                [
+                  [
+                    "Ou 5 % si cela représente au moins 5 M€",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Offre à prix ouvert : les ordres restent révocables",
+                []
+              ],
+              [
+                "Tranche pour les particuliers facultative",
+                [
+                  [
+                    "Offre réservable aux seuls investisseurs professionnels",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Prospectus",
+            [
+              [
+                "Obligatoire dès le premier euro offert au public sur un marché réglementé",
+                []
+              ],
+              [
+                "Permet de juger la situation et les perspectives de l'émetteur",
+                []
+              ],
+              [
+                "Visa AMF : l'information nécessaire est bien disponible",
+                []
+              ],
+              [
+                "Les CAC attestent les données prévisionnelles ou pro forma",
+                []
+              ],
+              [
+                "Diffusé par l'AMF et l'émetteur",
+                []
+              ]
+            ]
+          ],
+          [
+            "Document d'enregistrement universel (URD)",
+            [
+              [
+                "Validé par l'AMF",
+                [
+                  [
+                    "Plus obligatoire après 2 exercices approuvés d'affilée",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "L'AMF transmet le certificat à l'ESMA",
+                []
+              ],
+              [
+                "Actualisable à tout moment",
+                []
+              ],
+              [
+                "Document à part ou rapport financier annuel",
+                []
+              ]
+            ]
+          ],
+          [
+            "Placement",
+            [
+              [
+                "Non garanti : chercher des souscripteurs sans garantir un montant",
+                []
+              ],
+              [
+                "Sondage de marché : information privilégiée transmise avec l'accord des investisseurs",
+                []
+              ]
+            ]
+          ],
+          [
+            "Financement participatif",
+            [
+              [
+                "Actions, prêts ou dons",
+                []
+              ],
+              [
+                "PSFP agréé par l'AMF",
+                [
+                  [
+                    "Avis conforme de l'ACPR s'il facilite des prêts",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Exerce dans l'Union européenne",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Opérations sur titres et offres publiques",
+      "r": [
+        "Opérations sur titres et offres publiques",
+        [
+          [
+            "Opérations sur titres (OST)",
+            [
+              [
+                "Paiement des dividendes",
+                [
+                  [
+                    "En espèces ou en actions si les statuts le permettent",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Augmentation de capital",
+                [
+                  [
+                    "Votée en assemblée générale extraordinaire",
+                    []
+                  ],
+                  [
+                    "En numéraire ou gratuite",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Fusion-absorption",
+                [
+                  [
+                    "Les actionnaires de la société absorbée reçoivent des actions de l'absorbante",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Offres publiques",
+            [
+              [
+                "OPA : rachat payé en espèces, pour prendre le contrôle",
+                []
+              ],
+              [
+                "OPE : paiement en titres",
+                []
+              ],
+              [
+                "Offre mixte : en espèces et en titres",
+                []
+              ],
+              [
+                "Amicale : le conseil de la cible recommande d'apporter les titres",
+                []
+              ],
+              [
+                "Obligatoire au-delà de 30 % du capital ou des droits de vote",
+                []
+              ]
+            ]
+          ],
+          [
+            "Franchissements de seuils",
+            [
+              [
+                "À la hausse comme à la baisse",
+                []
+              ],
+              [
+                "Déclarés à l'AMF sous 4 jours de bourse",
+                []
+              ],
+              [
+                "Action de concert : accord pour mener une politique commune envers la société",
+                []
+              ]
+            ]
+          ],
+          [
+            "Information des sociétés cotées",
+            [
+              [
+                "Obligations périodiques sur l'activité et la situation financière",
+                []
+              ],
+              [
+                "Rapport financier annuel sous 4 mois, déposé à l'AMF",
+                []
+              ],
+              [
+                "Rapport semestriel sous 3 mois",
+                []
+              ],
+              [
+                "Présentations aux analystes en ligne au plus tard au début de la réunion",
+                []
+              ],
+              [
+                "Projet de modification des statuts transmis à l'AMF sans délai",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "10-0-0-0",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Marchés",
+      "question": "Quels sont les points essentiels à retenir sur « Marchés » (Émissions et introductions en bourse) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Primaire : émission [ … (4 mots) ]",
+        "Secondaire : échange [ … (5 mots) ]",
+        "Gris : entre [ … (6 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Primaire : émission de titres nouveaux",
+          "depth": 0
+        },
+        {
+          "text": "Introductions en bourse, augmentations de capital, emprunts obligataires",
+          "depth": 1
+        },
+        {
+          "text": "Secondaire : échange de titres déjà émis",
+          "depth": 0
+        },
+        {
+          "text": "Gris : entre l'annonce et la première cotation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-0-0",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-0-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Primaire : émission de titres nouveaux",
+      "question": "Dans « Marchés », que faut-il retenir sur « Primaire : émission de titres nouveaux » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Introductions en [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse › Marchés",
+      "bullets": [
+        {
+          "text": "Introductions en bourse, augmentations de capital, emprunts obligataires",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-0-1",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-0-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Secondaire",
+      "question": "Dans « Marchés », que faut-il retenir sur : « Secondaire » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Secondaire : échange [ … (5 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Marchés",
+      "bullets": [
+        {
+          "text": "échange de titres déjà émis",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-0-2",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-0-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Gris",
+      "question": "Dans « Marchés », que faut-il retenir sur : « Gris » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Gris : entre [ … (6 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Marchés",
+      "bullets": [
+        {
+          "text": "entre l'annonce et la première cotation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-1",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Introduction en bourse (Euronext)",
+      "question": "Quels sont les points essentiels à retenir sur « Introduction en bourse (Euronext) » (Émissions et introductions en bourse) ?",
+      "expectation": "3 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Au moins [ ___ ] du capital diffusé dans le public",
+        "Offre à prix ouvert : les [ … (4 mots) ]",
+        "Tranche pour [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Au moins 25 % du capital diffusé dans le public",
+          "depth": 0
+        },
+        {
+          "text": "Ou 5 % si cela représente au moins 5 M€",
+          "depth": 1
+        },
+        {
+          "text": "Offre à prix ouvert : les ordres restent révocables",
+          "depth": 0
+        },
+        {
+          "text": "Tranche pour les particuliers facultative",
+          "depth": 0
+        },
+        {
+          "text": "Offre réservable aux seuls investisseurs professionnels",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-1-0",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-1-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Au moins 25 % du capital diffusé dans le public",
+      "question": "Dans « Introduction en bourse (Euronext) », que faut-il retenir sur « Au moins 25 % du capital diffusé dans le public » ?",
+      "expectation": "1 point clé à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Ou [ ___ ] si cela représente au moins [ ___ ]"
+      ],
+      "context": "Émissions et introductions en bourse › Introduction en bourse (Euronext)",
+      "bullets": [
+        {
+          "text": "Ou 5 % si cela représente au moins 5 M€",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-1-1",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-1-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Offre à prix ouvert",
+      "question": "Dans « Introduction en bourse (Euronext) », que faut-il retenir sur : « Offre à prix ouvert » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Offre à prix ouvert : les [ … (4 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Introduction en bourse (Euronext)",
+      "bullets": [
+        {
+          "text": "les ordres restent révocables",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-1-2",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-1-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Tranche pour les particuliers facultative",
+      "question": "Dans « Introduction en bourse (Euronext) », que faut-il retenir sur « Tranche pour les particuliers facultative » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Offre réservable [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse › Introduction en bourse (Euronext)",
+      "bullets": [
+        {
+          "text": "Offre réservable aux seuls investisseurs professionnels",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-2",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Prospectus",
+      "question": "Quels sont les points essentiels à retenir sur « Prospectus » (Émissions et introductions en bourse) ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "Obligatoire dès le [ … ]",
+        "Permet de juger [ … ]",
+        "Visa AMF : l'information [ … (5 mots) ]",
+        "Les CAC attestent [ … ]",
+        "Diffusé par [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Obligatoire dès le premier euro offert au public sur un marché réglementé",
+          "depth": 0
+        },
+        {
+          "text": "Permet de juger la situation et les perspectives de l'émetteur",
+          "depth": 0
+        },
+        {
+          "text": "Visa AMF : l'information nécessaire est bien disponible",
+          "depth": 0
+        },
+        {
+          "text": "Les CAC attestent les données prévisionnelles ou pro forma",
+          "depth": 0
+        },
+        {
+          "text": "Diffusé par l'AMF et l'émetteur",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-2-2",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-2-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Visa AMF",
+      "question": "Dans « Prospectus », que faut-il retenir sur : « Visa AMF » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Visa AMF : l'information [ … (5 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Prospectus",
+      "bullets": [
+        {
+          "text": "l'information nécessaire est bien disponible",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-3",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-3",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Document d'enregistrement universel (URD)",
+      "question": "Quels sont les points essentiels à retenir sur « Document d'enregistrement universel (URD) » (Émissions et introductions en bourse) ?",
+      "expectation": "4 points clés à retrouver",
+      "clues": [
+        "V… p… l…",
+        "L'AMF transmet [ … ]",
+        "Actualisable à [ … ]",
+        "Document à [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Validé par l'AMF",
+          "depth": 0
+        },
+        {
+          "text": "Plus obligatoire après 2 exercices approuvés d'affilée",
+          "depth": 1
+        },
+        {
+          "text": "L'AMF transmet le certificat à l'ESMA",
+          "depth": 0
+        },
+        {
+          "text": "Actualisable à tout moment",
+          "depth": 0
+        },
+        {
+          "text": "Document à part ou rapport financier annuel",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-3-0",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-3-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Validé par l'AMF",
+      "question": "Dans « Document d'enregistrement universel (URD) », que faut-il retenir sur « Validé par l'AMF » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Plus obligatoire [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse › Document d'enregistrement universel (URD)",
+      "bullets": [
+        {
+          "text": "Plus obligatoire après 2 exercices approuvés d'affilée",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-4",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-4",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Placement",
+      "question": "Quels sont les points essentiels à retenir sur « Placement » (Émissions et introductions en bourse) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Non garanti : chercher [ … (7 mots) ]",
+        "Sondage de marché : information [ … (7 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Non garanti : chercher des souscripteurs sans garantir un montant",
+          "depth": 0
+        },
+        {
+          "text": "Sondage de marché : information privilégiée transmise avec l'accord des investisseurs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-4-0",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-4-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Non garanti",
+      "question": "Dans « Placement », que faut-il retenir sur : « Non garanti » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Non garanti : chercher [ … (7 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Placement",
+      "bullets": [
+        {
+          "text": "chercher des souscripteurs sans garantir un montant",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-0-0-4-1",
+      "kind": "precise",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-4-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Sondage de marché",
+      "question": "Dans « Placement », que faut-il retenir sur : « Sondage de marché » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Sondage de marché : information [ … (7 mots) ]"
+      ],
+      "context": "Émissions et introductions en bourse › Placement",
+      "bullets": [
+        {
+          "text": "information privilégiée transmise avec l'accord des investisseurs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-5",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-5",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Financement participatif",
+      "question": "Quels sont les points essentiels à retenir sur « Financement participatif » (Émissions et introductions en bourse) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Actions, prêts [ … ]",
+        "PSFP agréé [ … ]",
+        "Exerce dans [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse",
+      "bullets": [
+        {
+          "text": "Actions, prêts ou dons",
+          "depth": 0
+        },
+        {
+          "text": "PSFP agréé par l'AMF",
+          "depth": 0
+        },
+        {
+          "text": "Avis conforme de l'ACPR s'il facilite des prêts",
+          "depth": 1
+        },
+        {
+          "text": "Exerce dans l'Union européenne",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-0-0-5-1",
+      "kind": "synth",
+      "m": 10,
+      "i": 0,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Émissions et introductions en bourse",
+      "nodeId": "0-5-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "PSFP agréé par l'AMF",
+      "question": "Dans « Financement participatif », que faut-il retenir sur « PSFP agréé par l'AMF » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Avis conforme [ … ]"
+      ],
+      "context": "Émissions et introductions en bourse › Financement participatif",
+      "bullets": [
+        {
+          "text": "Avis conforme de l'ACPR s'il facilite des prêts",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-0-0",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-0-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Paiement des dividendes",
+      "question": "Dans « Opérations sur titres (OST) », que faut-il retenir sur « Paiement des dividendes » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "En espèces ou [ … ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Opérations sur titres (OST)",
+      "bullets": [
+        {
+          "text": "En espèces ou en actions si les statuts le permettent",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-0-1",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-0-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Augmentation de capital",
+      "question": "Dans « Opérations sur titres (OST) », que faut-il retenir sur « Augmentation de capital » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Votée en [ … ]",
+        "En numéraire [ … ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Opérations sur titres (OST)",
+      "bullets": [
+        {
+          "text": "Votée en assemblée générale extraordinaire",
+          "depth": 0
+        },
+        {
+          "text": "En numéraire ou gratuite",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-0-2",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-0-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Fusion-absorption",
+      "question": "Dans « Opérations sur titres (OST) », que faut-il retenir sur « Fusion-absorption » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Les actionnaires de [ … ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Opérations sur titres (OST)",
+      "bullets": [
+        {
+          "text": "Les actionnaires de la société absorbée reçoivent des actions de l'absorbante",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-1",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Offres publiques",
+      "question": "Quels sont les points essentiels à retenir sur « Offres publiques » (Opérations sur titres et offres publiques) ?",
+      "expectation": "5 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "OPA : rachat [ … (8 mots) ]",
+        "OPE : paiement [ … (3 mots) ]",
+        "Offre mixte : en [ … (5 mots) ]",
+        "Amicale : le [ … (9 mots) ]",
+        "Obligatoire au-delà de [ ___ ] du capital ou des droits de vote"
+      ],
+      "context": "Opérations sur titres et offres publiques",
+      "bullets": [
+        {
+          "text": "OPA : rachat payé en espèces, pour prendre le contrôle",
+          "depth": 0
+        },
+        {
+          "text": "OPE : paiement en titres",
+          "depth": 0
+        },
+        {
+          "text": "Offre mixte : en espèces et en titres",
+          "depth": 0
+        },
+        {
+          "text": "Amicale : le conseil de la cible recommande d'apporter les titres",
+          "depth": 0
+        },
+        {
+          "text": "Obligatoire au-delà de 30 % du capital ou des droits de vote",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-1-0-1-0",
+      "kind": "precise",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-1-0",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "OPA",
+      "question": "Dans « Offres publiques », que faut-il retenir sur : « OPA » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "OPA : rachat [ … (8 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Offres publiques",
+      "bullets": [
+        {
+          "text": "rachat payé en espèces, pour prendre le contrôle",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-1-0-1-1",
+      "kind": "precise",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-1-1",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "OPE",
+      "question": "Dans « Offres publiques », que faut-il retenir sur : « OPE » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "OPE : paiement [ … (3 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Offres publiques",
+      "bullets": [
+        {
+          "text": "paiement en titres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-1-0-1-2",
+      "kind": "precise",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-1-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Offre mixte",
+      "question": "Dans « Offres publiques », que faut-il retenir sur : « Offre mixte » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Offre mixte : en [ … (5 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Offres publiques",
+      "bullets": [
+        {
+          "text": "en espèces et en titres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-1-0-1-3",
+      "kind": "precise",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-1-3",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Amicale",
+      "question": "Dans « Offres publiques », que faut-il retenir sur : « Amicale » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Amicale : le [ … (9 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Offres publiques",
+      "bullets": [
+        {
+          "text": "le conseil de la cible recommande d'apporter les titres",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-2",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Franchissements de seuils",
+      "question": "Quels sont les points essentiels à retenir sur « Franchissements de seuils » (Opérations sur titres et offres publiques) ?",
+      "expectation": "3 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "À la [ … ]",
+        "Déclarés à l'AMF sous [ ___ ]",
+        "Action de concert : accord [ … (9 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques",
+      "bullets": [
+        {
+          "text": "À la hausse comme à la baisse",
+          "depth": 0
+        },
+        {
+          "text": "Déclarés à l'AMF sous 4 jours de bourse",
+          "depth": 0
+        },
+        {
+          "text": "Action de concert : accord pour mener une politique commune envers la société",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "p-10-1-0-2-2",
+      "kind": "precise",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-2-2",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Action de concert",
+      "question": "Dans « Franchissements de seuils », que faut-il retenir sur : « Action de concert » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Action de concert : accord [ … (9 mots) ]"
+      ],
+      "context": "Opérations sur titres et offres publiques › Franchissements de seuils",
+      "bullets": [
+        {
+          "text": "accord pour mener une politique commune envers la société",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "10-1-0-3",
+      "kind": "synth",
+      "m": 10,
+      "i": 1,
+      "modName": "Émissions et opérations sur titres",
+      "mapTitle": "Opérations sur titres et offres publiques",
+      "nodeId": "0-3",
+      "catA": false,
+      "catC": true,
+      "catCOnly": true,
+      "prompt": "Information des sociétés cotées",
+      "question": "Quels sont les points essentiels à retenir sur « Information des sociétés cotées » (Opérations sur titres et offres publiques) ?",
+      "expectation": "5 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Obligations périodiques [ … ]",
+        "Rapport financier annuel sous [ ___ ], déposé à l'AMF",
+        "Rapport semestriel sous [ ___ ]",
+        "Présentations aux analystes [ … ]",
+        "Projet de modification [ … ]"
+      ],
+      "context": "Opérations sur titres et offres publiques",
+      "bullets": [
+        {
+          "text": "Obligations périodiques sur l'activité et la situation financière",
+          "depth": 0
+        },
+        {
+          "text": "Rapport financier annuel sous 4 mois, déposé à l'AMF",
+          "depth": 0
+        },
+        {
+          "text": "Rapport semestriel sous 3 mois",
+          "depth": 0
+        },
+        {
+          "text": "Présentations aux analystes en ligne au plus tard au début de la réunion",
+          "depth": 0
+        },
+        {
+          "text": "Projet de modification des statuts transmis à l'AMF sans délai",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m11-q1",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la différence entre le marché primaire, le marché secondaire et le marché gris ?",
+      "o": [
+        "Primaire = échange de titres anciens ; Secondaire = émission de titres nouveaux ; Gris = marché illégal",
+        "Primaire = émission de titres nouveaux (IPO, AK, emprunts) ; Secondaire = échange de titres déjà émis ; Gris = échanges entre l'annonce et la première cotation",
+        "Gris = marché réservé aux PME",
+        "Primaire et secondaire désignent le même compartiment d'Euronext"
+      ],
+      "a": 1,
+      "e": "Le marché primaire sert à l'émission de titres nouveaux (financement de l'émetteur), le marché secondaire à l'échange des titres déjà émis, et le marché gris correspond à la période entre l'annonce d'une opération et la première cotation."
+    },
+    {
+      "id": "amf-m11-q2",
+      "i": 0,
+      "cat": "C",
+      "num": true,
+      "q": "Pour une introduction en bourse (IPO) sur le marché réglementé Euronext, quelle part minimale du capital doit être diffusée dans le public ?",
+      "o": [
+        "Au moins 10 % du capital dans tous les cas",
+        "Au moins 25 % du capital (ou 5 % si cela représente au moins 5 M€)",
+        "Au moins 50 % du capital obligatoirement",
+        "Aucun pourcentage minimal n'est exigé"
+      ],
+      "a": 1,
+      "e": "Une IPO sur Euronext impose de diffuser au moins 25 % du capital dans le public, ou au moins 5 % si cette tranche représente au moins 5 M€. Une tranche particuliers est facultative (l'offre peut être réservée aux pros)."
+    },
+    {
+      "id": "amf-m11-q3",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Que signifie le visa délivré par l'AMF sur un prospectus d'offre au public sur un marché réglementé ?",
+      "o": [
+        "L'AMF garantit la rentabilité future de l'entreprise",
+        "L'AMF atteste que l'information nécessaire pour juger la situation et les perspectives de l'émetteur est bien disponible (sans se prononcer sur l'opportunité financière)",
+        "L'AMF certifie les comptes à la place des commissaires aux comptes",
+        "Le prospectus n'est obligatoire qu'au-delà de 50 M€"
+      ],
+      "a": 1,
+      "e": "Le prospectus est obligatoire dès le premier euro offert au public sur un marché réglementé : le visa AMF vérifie que l'information est complète, compréhensible et cohérente (les CAC attestent les données prévisionnelles ou pro forma)."
+    },
+    {
+      "id": "amf-m11-q4",
+      "i": 0,
+      "cat": "C",
+      "num": true,
+      "q": "Après combien d'exercices consécutifs approuvés un émetteur n'est-il plus obligé de faire valider préalablement son Document d'enregistrement universel (URD) par l'AMF ?",
+      "o": [
+        "Après 1 exercice",
+        "Après 2 exercices approuvés d'affilée",
+        "Après 5 exercices",
+        "L'URD doit toujours être validé préalablement sans exception"
+      ],
+      "a": 1,
+      "e": "La validation préalable de l'URD par l'AMF n'est plus obligatoire après 2 exercices consécutifs approuvés (l'URD reste actualisable à tout moment et l'AMF transmet le certificat à l'ESMA)."
+    },
+    {
+      "id": "amf-m11-q5",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Lors des introductions en bourse et dans le cadre de l'offre à prix ouvert :",
+      "o": [
+        "La quasi-totalité des ordres, particuliers ou professionnels sont révocables",
+        "Seuls les ordres passés par les clients particuliers sont révocables",
+        "Seuls les ordres passés par les professionnels sont révocables"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q6",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Comment est appelé le marché sur lequel sont effectuées les augmentations de capital et les émissions d'obligations ?",
+      "o": [
+        "Marché secondaire",
+        "Marché libre",
+        "Marché primaire"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q7",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle règle s'applique dans le cadre d'un sondage de marché ?",
+      "o": [
+        "Un PSI doit sans réserve diffuser aux futurs investisseurs des informations privilégiées sans avoir besoin de leur accord",
+        "Un PSI peut diffuser aux futurs investisseurs des informations privilégiées, sous réserve de les informer du caractère privilégié et d'obtenir leur accord",
+        "Un PSI n'a pas la possibilité de diffuser aux futurs investisseurs des informations privilégiées"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q8",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le marché \"gris\" est :",
+      "o": [
+        "Un marché en amont du marché primaire",
+        "Un marché en aval du marché secondaire",
+        "Un trait d'union entre le marché primaire et secondaire"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q9",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la bonne définition du service de placement non garanti ?",
+      "o": [
+        "Rechercher des souscripteurs pour le compte d'un émetteur sans lui garantir un montant de souscription",
+        "Rechercher des souscripteurs pour le compte d'un émetteur sans lui garantir le délai de paiement par les souscripteurs",
+        "Rechercher des souscripteurs pour le compte d'un émetteur sans lui garantir le prix que paieront les souscripteurs"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q10",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sur les plateformes de financement participatif, les investisseurs peuvent financer des projets sous forme :",
+      "o": [
+        "D'achat d'actions uniquement",
+        "D'achat d'actions, de prêts ou de dons",
+        "D'achat d'actions ou de dons uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q11",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Lors de l'admission aux négociations sur un marché réglementé, quelle règle le prospectus doit-il respecter ?",
+      "o": [
+        "Il doit contenir les informations nécessaires pour que les investisseurs puissent évaluer la situation financière et les perspectives de l'émetteur",
+        "Il doit rester confidentiel et être réservé exclusivement aux investisseurs qualifiés",
+        "Il doit être validé par l'entreprise de marché (Euronext) avant toute diffusion"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q12",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les contrôleurs légaux (commissaires aux comptes) de l'émetteur doivent-ils attester que les informations prévisionnelles, estimées ou pro forma, éventuellement présentées dans le prospectus ont été adéquatement établies ?",
+      "o": [
+        "Oui, car ces informations sont de sa responsabilité",
+        "Non, car ces informations sont de la responsabilité de l'émetteur",
+        "Non, car ces informations ne font pas partie des comptes annuels"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q13",
+      "i": 0,
+      "cat": "C",
+      "num": true,
+      "q": "Dans le cadre d'une introduction sur Euronext Paris, quel pourcentage de capital la société doit-elle au minimum diffuser ?",
+      "o": [
+        "Au minimum 15% de son capital",
+        "Au minimum 50 % de son capital ou 10 % si cela représente au moins 10 millions d'euros",
+        "Au minimum 25 % de son capital ou 5 % si cela représente au moins 5 millions d'euros"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q14",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi les définitions suivantes de la finance participative, laquelle est correcte ?",
+      "o": [
+        "La finance participative permet de financer des entreprises via des dons, des prêts ou des investissement en actions",
+        "La finance participative permet d'investir dans des titres financiers dont le remboursement en capital est garanti",
+        "La finance participative est un mode de financement direct des entreprises qui est désormais plus important que les émissions obligataires au sein de l'UE"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q15",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Une société qui dépose un document d'enregistrement universel peut actualiser les informations qu'il contient :",
+      "o": [
+        "Une fois par an",
+        "Chaque année à la date anniversaire du dépôt",
+        "A tout moment"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q16",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le Document d'Enregistrement Universel (DEU) doit-il être soumis à la validation de l'AMF ?",
+      "o": [
+        "Non. La soumission du DEU à l'approbation de l'AMF, n'est obligatoire que si la société est cotée au CAC 40",
+        "Oui. Le DEU doit être approuvé par l'AMF systématiquement à chaque exercice",
+        "Oui, mais ce n'est plus obligatoire si deux exercices consécutifs ont déjà été soumis à l'approbation de l'AMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q17",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Le Document d'Enregistrement Universel (DEU) doit être soumis à la fois à l'AMF et à l'AEMF (Autorité Européenne des Marchés Financiers) ?",
+      "o": [
+        "Oui. Cette double approbation est obligatoire pour les sociétés cotées",
+        "Non, puisque l'approbation par l'AMF est facultative",
+        "Non. L'AMF notifie le certificat d'approbation à l'AEMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q18",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Sous quelle forme de publication le document d’enregistrement universel (URD) peut-il être présenté ?",
+      "o": [
+        "Il se présente sous la forme d’un document de 10 pages A4 formaté par l’AMF",
+        "Il doit obligatoirement faire l’objet d’un document spécifique",
+        "Il peut prendre la forme d’un document spécifique ou d’un rapport financier annuel destiné aux actionnaires, lorsque celui-ci contient toutes les informations requises par l’AMF"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q19",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "L'émission de titres financiers à l'occasion d'une introduction en bourse ou d'une augmentation de capital se fait sur un marché :",
+      "o": [
+        "De matières primaires",
+        "Primaire",
+        "Essentiel"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q20",
+      "i": 0,
+      "cat": "C",
+      "num": true,
+      "q": "Le seuil de déclenchement de l'obligation d'établir un prospectus d'offre au public de valeurs mobilières sur un marché réglementé est fixé :",
+      "o": [
+        "À 8 millions d'euros",
+        "À 100 millions d'euros",
+        "Au premier euro"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q21",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les prestataires de services de financement participatif (PSFP) dûment agréés peuvent proposer leurs services :",
+      "o": [
+        "Partout dans le monde",
+        "En France uniquement",
+        "Dans l'Union Européenne uniquement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q22",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Les prestataires de services de financement participatif (PSFP) doivent recevoir un agrément :",
+      "o": [
+        "De l'AMF et de l'ACPR",
+        "De l'AMF uniquement",
+        "De l'ACPR uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q23",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Lorsque le programme d'activité d'un prestataire en services de financement participatif (PSFP) comprend la facilitation de l'octroi de prêts, celui-ci doit recevoir un agrément :",
+      "o": [
+        "De l'AMF et de l'ACPR",
+        "De l'AMF sur avis conforme de l'ACPR",
+        "De l'AMF et de la Banque de France"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q24",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le cas d’une introduction en Bourse sur Euronext Paris :",
+      "o": [
+        "Les émetteurs ne peuvent pas prévoir de tranche à destination des particuliers",
+        "Les émetteurs peuvent, s’ils le souhaitent, prévoir une tranche à destination des investisseurs particuliers",
+        "Les émetteurs doivent prévoir une tranche à destination des investisseurs particuliers"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q25",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "A l’occasion d’une introduction en bourse et de l’admission de leurs actions aux négociations sur le marché réglementé d’Euronext :",
+      "o": [
+        "Les émetteurs doivent prévoir une tranche à destination des investisseurs particuliers",
+        "Les émetteurs peuvent ne pas prévoir de tranche à destination des particuliers",
+        "Les émetteurs doivent prévoir une tranche à destination des investisseurs professionnels"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q26",
+      "i": 1,
+      "cat": "C",
+      "num": true,
+      "q": "À partir de quel seuil de détention du capital ou des droits de vote d'une société cotée le dépôt d'une offre publique (OPA/OPE) devient-il obligatoire ?",
+      "o": [
+        "Au-delà de 20 %",
+        "Au-delà de 30 % du capital ou des droits de vote",
+        "Au-delà de 50 % uniquement",
+        "Dès 10 % du capital"
+      ],
+      "a": 1,
+      "e": "Le dépôt d'une offre publique (OPA en espèces, OPE en titres, ou offre mixte) devient obligatoire dès le franchissement du seuil de 30 % du capital ou des droits de vote (y compris via une action de concert)."
+    },
+    {
+      "id": "amf-m11-q27",
+      "i": 1,
+      "cat": "C",
+      "num": true,
+      "q": "Dans quel délai un investisseur doit-il déclarer à l'AMF un franchissement de seuil légal (à la hausse comme à la baisse) dans une société cotée ?",
+      "o": [
+        "Sous 24 heures",
+        "Sous 4 jours de bourse",
+        "Sous 10 jours ouvrables",
+        "Sous 1 mois"
+      ],
+      "a": 1,
+      "e": "Tout franchissement de seuil légal (à la hausse comme à la baisse) doit être déclaré à l'AMF (et à l'émetteur) sous 4 jours de bourse."
+    },
+    {
+      "id": "amf-m11-q28",
+      "i": 1,
+      "cat": "C",
+      "num": true,
+      "q": "Dans quels délais respectifs une société cotée doit-elle publier son rapport financier annuel et son rapport financier semestriel ?",
+      "o": [
+        "Rapport annuel sous 6 mois ; rapport semestriel sous 4 mois",
+        "Rapport annuel sous 4 mois (déposé à l'AMF) ; rapport semestriel sous 3 mois",
+        "Rapport annuel sous 2 mois ; rapport semestriel sous 1 mois",
+        "Rapport annuel sous 12 mois ; pas de rapport semestriel obligatoire"
+      ],
+      "a": 1,
+      "e": "Les sociétés cotées doivent publier leur rapport financier annuel sous 4 mois (déposé à l'AMF) et leur rapport semestriel sous 3 mois (les présentations aux analystes étant mises en ligne au plus tard au début de la réunion)."
+    },
+    {
+      "id": "amf-m11-q29",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Qui est autorisé à diffuser les documents officiels relatifs à une émission de titres sur le marché ?",
+      "o": [
+        "L'AMF exclusivement",
+        "L'émetteur exclusivement",
+        "L'AMF et l'émetteur"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q30",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Sur quel marché peut-on acheter et vendre des titres déjà créés ?",
+      "o": [
+        "Le marché tertiaire",
+        "Le marché secondaire",
+        "Le marché primaire"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q31",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Dans la liste ci-dessous, quelle affirmation concernant une fusion-absorption est correcte ?",
+      "o": [
+        "Les actionnaires de la société dissoute reçoivent de nouvelles actions de la société absorbante",
+        "Les actionnaires de la société dissoute sont systématiquement indemnisés en espèces",
+        "Les actionnaires de la société absorbante sont indemnisés en espèces"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q32",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Lors d'une OPA (Offre Publique d'Achat), l'initiateur propose aux actionnaires d'échanger leurs titres contre :",
+      "o": [
+        "Des titres de la société initiatrice",
+        "Des liquidités",
+        "Des options d'achat"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q33",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi les offres suivantes, laquelle est une offre publique d'échange (OPE) ?",
+      "o": [
+        "Une offre où l'acquisition des titres est proposée en échange d'autres titres cotés, émis ou à émettre",
+        "Une offre où le règlement s'effectue en partie en titres et en partie en espèces",
+        "Une offre où l'acquisition des titres par l'initiateur est proposée contre une somme en espèces"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q34",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une augmentation de capital doit :",
+      "o": [
+        "Etre approuvée par une assemblée générale extraordinaire",
+        "Etre approuvée par une assemblée générale ordinaire",
+        "Avoir été obligatoirement programmée dans les statuts au moment de la création de la société"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q35",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une offre publique d'achat :",
+      "o": [
+        "Consiste, pour une entreprise, à proposer un rachat d'une autre société par échange de titres avec les actionnaires de cette autre société",
+        "Permet à une entreprise de prendre le contrôle d'une autre entreprise par rachat des actions de cette société auprès de ses actionnaires",
+        "Est obligatoirement exercée par une personne morale"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q36",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Dans quel cas le lancement d'une OPA (Offre Publique d'Achat) / OPE (Offre Publique d'Échange) est-il obligatoire ?",
+      "o": [
+        "En cas de franchissement du seuil de 30 % du capital ou des droits de vote d'une société",
+        "En cas de franchissement du seuil du quart du capital ou des droits de vote d'une société",
+        "En cas de franchissement du seuil de 40 % du capital ou des droits de vote d'une société"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q37",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une augmentation de capital peut avoir lieu :",
+      "o": [
+        "A titre gratuit ou en numéraire",
+        "En espèces uniquement",
+        "En numéraire uniquement"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q38",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "S'agissant des dividendes versés par les sociétés françaises :",
+      "o": [
+        "Leur paiement ne peut s'effectuer qu'en espèces",
+        "Les sociétés peuvent prévoir dans leurs statuts une option entre le paiement du dividende en espèces ou en actions",
+        "Les sociétés doivent obligatoirement proposer aux actionnaires une option entre le paiement du dividende en espèces ou en actions"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q39",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Qu'est-ce que le marché primaire ?",
+      "o": [
+        "Le premier jour de cotation d'un nouveau titre",
+        "Le marché de négociation des entreprises dont le capital social est supérieur à 100 millions d'euros",
+        "Le marché de l'émission de titres nouveaux"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q40",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi les opérations suivantes, laquelle constitue une opération sur titres ?",
+      "o": [
+        "Un achat de titre",
+        "Une vente de titre",
+        "Le paiement des dividendes"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q41",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une OPA est une :",
+      "o": [
+        "Opération publique anticipée",
+        "Opération par laquelle une entreprise achète les actions d'une autre entreprise et en devient propriétaire",
+        "Opération par laquelle la chambre de compensation s'interpose entre l'acheteur et le vendeur de titres"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q42",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une offre publique est qualifiée d'amicale lorsque :",
+      "o": [
+        "L'AMF considère que l'ensemble des procédures requises sont respectées",
+        "L'initiateur de l'offre et la cible ont des administrateurs communs",
+        "Le conseil d'administration de la cible recommande aux actionnaires d'apporter leurs titres à l'offre"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q43",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le cadre des offres publiques, une offre publique \"mixte\" est :",
+      "o": [
+        "Une combinaison d'une Offre Publique d'Acquisition (OPA) et d'une Offre Publique de Vente (OPV)",
+        "Une combinaison d'une Offre Publique d'Echange (OPE) et d'une Offre Publique de Vente (OPV)",
+        "Une offre publique dans laquelle le règlement de l'apport des titres financiers à l'offre est rémunéré en numéraire et en titres financiers"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q44",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Une action de concert est :",
+      "o": [
+        "Le fait pour les actionnaires minoritaires de contraindre les actionnaires majoritaires à acheter leurs titre lors d'un changement substantiels de nature à affecter la rentabilité de ces participations",
+        "L'échange par une société émettrice de titres de créance ne donnant pas accès au capital contre des titres de capital ou donnant accès au capital",
+        "Le fait pour des personnes de conclure un accord en vue d'acquérir, de céder ou d'exercer des droits de vote, pour mettre en œuvre une politique commune vis-à-vis de la société ou pour obtenir le contrôle de cette société"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q45",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "La publication des informations annuelles des sociétés relatives à leur niveau d'activité et à leur situation financière est obligatoire pour :",
+      "o": [
+        "Toutes les sociétés françaises",
+        "Les sociétés de plus de 500 salariés",
+        "Les sociétés françaises cotées sur un marché réglementé"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q46",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Les sociétés candidates à la cotation sur Euronext Paris :",
+      "o": [
+        "Peuvent réserver leurs titres aux seuls investisseurs professionnels",
+        "Doivent consacrer un minimum de 10% du montant global de l’opération aux particuliers",
+        "Doivent consacrer un minimum de 20% du montant global de l’opération aux particuliers"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m11-q47",
+      "i": 1,
+      "cat": "C",
+      "num": true,
+      "q": "En cas de franchissement de seuil de participation dans des actions cotées (et hors période d' \"offre publique\"), l'investisseur doit transmettre sa déclaration à l'AMF dans un délai de :",
+      "o": [
+        "10 jours",
+        "4 jours",
+        "1 jour"
+      ],
+      "a": 1,
+      "e": ""
+    }
+  ],
+  "formulas": [
+    {
+      "id": "amf-fm-dps",
+      "name": "Valeur théorique du Droit Préférentiel de Souscription (DPS)",
+      "tag": "Augmentation de capital · M11",
+      "summary": "Compense la dilution subie par l'actionnaire existant lors d'une augmentation de capital avec prix d'émission décoté.",
+      "latex": "\\text{DPS} = P_{\\text{avant}} - P_{\\text{ex-droit}} \\qquad\\text{avec}\\quad P_{\\text{ex-droit}} = \\frac{N \\cdot P_{\\text{avant}} + n \\cdot P_{\\text{émission}}}{N + n}",
+      "vars": [
+        {
+          "sym": "N, n",
+          "desc": "Nombre d'actions anciennes (N) et nouvelles émises (n)"
+        },
+        {
+          "sym": "P_{\\text{avant}}",
+          "desc": "Cours de l'action avant détachement du DPS"
+        },
+        {
+          "sym": "P_{\\text{émission}}",
+          "desc": "Prix de souscription des actions nouvelles"
+        }
+      ],
+      "example": {
+        "given": "1 action nouvelle à 40 € pour 4 anciennes cotant 50 €.",
+        "calcLatex": "P_{\\text{ex}} = \\frac{4(50) + 1(40)}{5} = 48\\text{ €} \\implies \\text{DPS} = 50 - 48 = 2\\text{ €}",
+        "result": "Valeur théorique du DPS = 2,00 €."
+      },
+      "qcmIds": [
+        "amf-m11-q19",
+        "amf-m11-q34",
+        "amf-m11-q37"
+      ]
+    }
+  ]
+}

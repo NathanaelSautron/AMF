@@ -1,0 +1,296 @@
+{
+  "number": 2,
+  "part": 1,
+  "session": 1,
+  "shortCode": "QTA",
+  "name": "Quantitative Analysis",
+  "weightLabel": "20 % (Part I)",
+  "weightMid": 20,
+  "sectionsRef": "QTA 1–15",
+  "summary": "Probabilités & Bayes, moments (skewness/kurtosis), tests d'hypothèses, régression OLS, séries temporelles stationnaires AR(1) et modèles de volatilité EWMA / GARCH(1,1).",
+  "syntheses": [
+    {
+      "title": "Distributions, asymétrie, queues épaisses et régression OLS (QTA 1–9)",
+      "summary": "Les rendements financiers s'écartent souvent de la loi normale (asymétrie négative et leptokurtose) : mesurer précisément skewness, kurtosis et diagnostics OLS évite les biais de modèle.",
+      "points": [
+        "Loi normale : Skewness = 0, Kurtosis = 3 (Excess Kurtosis = 0). Les actifs risqués présentent typiquement une kurtosis > 3 (fat tails).",
+        "Statistique t de Student : t = (x̄ − μ₀) / (s / √n) ; règle de décision : rejeter H₀ si |t| > valeur critique.",
+        "Régression multiple : R² ajusté pénalise l'ajout de variables non pertinentes ; surveiller multicolinéarité (VIF élevé), hétéroscédasticité (White/Breusch-Pagan) et autocorrélation."
+      ]
+    },
+    {
+      "title": "Séries temporelles stationnaires et volatilité conditionnelle (QTA 10–13)",
+      "summary": "Une série stationnaire en covariance conserve moyenne, variance et autocovariances constantes dans le temps ; EWMA et GARCH(1,1) modélisent le clustering de volatilité.",
+      "points": [
+        "AR(1) stationnaire : |φ| < 1, moyenne inconditionnelle μ = δ / (1 − φ) et variance σ² / (1 − φ²).",
+        "EWMA (RiskMetrics, λ = 0,94 en quotidien) : réactif aux chocs mais sans retour à la moyenne.",
+        "GARCH(1,1) : σ²_n = ω + α u²_{n−1} + β σ²_{n−1}, stationnaire si α + β < 1 avec variance de long terme V_L = ω / (1 − α − β)."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-qta-bayes",
+      "name": "Théorème de Bayes (QTA 1)",
+      "latex": "P(A \\mid B) = \\frac{P(B \\mid A)\\,P(A)}{P(B)} = \\frac{P(B \\mid A)\\,P(A)}{P(B \\mid A)P(A) + P(B \\mid A^c)P(A^c)}",
+      "example": {
+        "given": "P(D)=2 %, P(A|D)=90 %, P(A|D^c)=10 %",
+        "result": "P(D|A) = 0,018 / (0,018 + 0,098) = 15,52 %."
+      },
+      "qcmIds": [
+        "frm-qta-q1"
+      ],
+      "vars": [
+        {
+          "sym": "P(A)",
+          "desc": "Probabilité a priori (prior / base rate)"
+        },
+        {
+          "sym": "P(A \\mid B)",
+          "desc": "Probabilité a posteriori mise à jour après l'observation B"
+        }
+      ],
+      "tag": "Part I · QTA"
+    },
+    {
+      "id": "frm-qta-moments",
+      "name": "Skewness, Kurtosis & Test de Jarque-Bera (QTA 5)",
+      "latex": "S = \\frac{E[(X-\\mu)^3]}{\\sigma^3}, \\quad K = \\frac{E[(X-\\mu)^4]}{\\sigma^4}, \\quad \\text{JB} = \\frac{T}{6}\\left(S^2 + \\frac{(K-3)^2}{4}\\right) \\sim \\chi^2_2",
+      "example": {
+        "given": "T = 240, S = −0,5, K = 5",
+        "result": "JB = 40 × (0,25 + 4/4) = 50 > 5,99 : rejet de la normalité."
+      },
+      "qcmIds": [
+        "frm-qta-q2"
+      ],
+      "vars": [
+        {
+          "sym": "K - 3",
+          "desc": "Excess Kurtosis (> 0 = queues épaisses / leptokurtique)"
+        },
+        {
+          "sym": "\\text{JB}",
+          "desc": "Statistique testant la normalité (valeur critique 5,99 à 5 %)"
+        }
+      ],
+      "tag": "Part I · QTA"
+    },
+    {
+      "id": "frm-qta-ols",
+      "name": "Régression linéaire OLS & R² ajusté (QTA 7–8)",
+      "latex": "\\hat{\\beta}_1 = \\frac{\\text{Cov}(X,Y)}{\\text{Var}(X)}, \\qquad \\bar{R}^2 = 1 - (1 - R^2)\\frac{n - 1}{n - k - 1}",
+      "example": {
+        "given": "n = 50, k = 3, R² = 0,60",
+        "result": "R² ajusté = 1 − 0,40 × (49/46) = 0,5739."
+      },
+      "qcmIds": [
+        "frm-qta-q3"
+      ],
+      "vars": [
+        {
+          "sym": "k",
+          "desc": "Nombre de variables explicatives (régresseurs)"
+        },
+        {
+          "sym": "\\bar{R}^2",
+          "desc": "R² ajusté qui n'augmente que si |t| > 1 pour la nouvelle variable"
+        }
+      ],
+      "tag": "Part I · QTA"
+    },
+    {
+      "id": "frm-qta-ar1",
+      "name": "Processus AR(1) stationnaire (QTA 10)",
+      "latex": "y_t = \\delta + \\phi y_{t-1} + \\varepsilon_t, \\qquad |\\phi| < 1 \\implies \\mu = \\frac{\\delta}{1 - \\phi}, \\quad \\text{Var}(y_t) = \\frac{\\sigma_\\varepsilon^2}{1 - \\phi^2}",
+      "example": {
+        "given": "δ = 0,02, φ = 0,60",
+        "result": "moyenne de long terme μ = 0,02 / 0,40 = 0,05 (5 %)."
+      },
+      "qcmIds": [
+        "frm-qta-q3"
+      ],
+      "vars": [
+        {
+          "sym": "\\phi",
+          "desc": "Coefficient autorégressif (si |φ| = 1 : marche aléatoire non stationnaire)"
+        },
+        {
+          "sym": "\\rho_k = \\phi^k",
+          "desc": "Autocorrélation d'ordre k décroissant géométriquement"
+        }
+      ],
+      "tag": "Part I · QTA"
+    },
+    {
+      "id": "frm-qta-ewma",
+      "name": "Volatilité EWMA — RiskMetrics (QTA 12 / VRM 3)",
+      "latex": "\\sigma_n^2 = \\lambda\\,\\sigma_{n-1}^2 + (1 - \\lambda)\\,u_{n-1}^2",
+      "example": {
+        "given": "λ = 0,94, σ_{n−1} = 1,0 % (σ² = 0,0001), u_{n−1} = 2,0 % (u² = 0,0004)",
+        "result": "σ²_n = 0,000118 → σ_n = 1,086 %."
+      },
+      "qcmIds": [
+        "frm-qta-q4"
+      ],
+      "vars": [
+        {
+          "sym": "\\lambda",
+          "desc": "Facteur de décroissance (0,94 en données quotidiennes RiskMetrics)"
+        },
+        {
+          "sym": "u_{n-1}",
+          "desc": "Rendement observé la veille"
+        }
+      ],
+      "tag": "Part I · QTA"
+    },
+    {
+      "id": "frm-qta-garch",
+      "name": "Modèle GARCH(1,1) & Variance long terme (QTA 12 / VRM 3)",
+      "latex": "\\sigma_n^2 = \\omega + \\alpha u_{n-1}^2 + \\beta \\sigma_{n-1}^2, \\qquad V_L = \\frac{\\omega}{1 - \\alpha - \\beta} \\;\\;(\\alpha + \\beta < 1)",
+      "example": {
+        "given": "ω = 0,000004, α = 0,08, β = 0,90",
+        "result": "V_L = 0,000004 / 0,02 = 0,0002 → σ_L = 1,414 % par jour."
+      },
+      "qcmIds": [
+        "frm-qta-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\alpha + \\beta",
+          "desc": "Persistance de la volatilité (< 1 requis pour la stationnarité)"
+        },
+        {
+          "sym": "V_L",
+          "desc": "Variance inconditionnelle de long terme (mean reversion)"
+        }
+      ],
+      "tag": "Part I · QTA"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-qta-fc1",
+      "hasNum": true,
+      "question": "Quelle est la kurtosis d'une loi normale et que signifie une excess kurtosis positive ?",
+      "answer": "Kurtosis normale = 3 (excess kurtosis = 0). Une excess kurtosis > 0 indique une distribution leptokurtique à queues épaisses (fat tails), donc plus d'événements extrêmes.",
+      "clues": [
+        "Normale = 3."
+      ]
+    },
+    {
+      "id": "frm-qta-fc2",
+      "hasNum": true,
+      "question": "Quelle condition assure la stationnarité en covariance d'un processus AR(1) ?",
+      "answer": "|φ| < 1. Si φ = 1, on obtient une marche aléatoire (random walk) non stationnaire à variance infinie.",
+      "clues": [
+        "Module du coefficient φ."
+      ]
+    },
+    {
+      "id": "frm-qta-fc3",
+      "hasNum": false,
+      "question": "Dans un modèle GARCH(1,1), comment s'exprime la variance de long terme V_L ?",
+      "answer": "V_L = ω / (1 − α − β), à condition que la persistance α + β soit strictement inférieure à 1.",
+      "clues": [
+        "Diviser la constante ω par γ = 1 − α − β."
+      ]
+    },
+    {
+      "id": "frm-qta-fc4",
+      "hasNum": false,
+      "question": "Quel est le principal défaut d'EWMA par rapport à GARCH(1,1) ?",
+      "answer": "EWMA ne comporte aucun retour à la moyenne (mean reversion) : sa prévision de variance reste figée au niveau courant quel que soit l'horizon.",
+      "clues": [
+        "Cas limite ω = 0 et α + β = 1."
+      ]
+    },
+    {
+      "id": "frm-qta-fc5",
+      "hasNum": false,
+      "question": "En Machine Learning (QTA 14–15), comment distinguer sur-apprentissage (overfitting) et sous-apprentissage ?",
+      "answer": "Overfitting = erreur très faible en échantillon (train) mais élevée hors échantillon (variance élevée) ; Underfitting = erreur élevée partout (biais élevé). La régularisation (Ridge/Lasso) réduit la variance.",
+      "clues": [
+        "Compromis biais-variance."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-qta-q1",
+      "diff": "M",
+      "num": true,
+      "q": "Un test de normalité de Jarque-Bera porte sur T = 240 observations avec Skewness = −0,50 et Kurtosis = 5,00. Quelle est la statistique JB ?",
+      "o": [
+        "10,0",
+        "25,0",
+        "50,0",
+        "62,5"
+      ],
+      "a": 2,
+      "hint": "JB = (T/6) × [S² + (K − 3)²/4].",
+      "e": "JB = (240/6) × [0,25 + (2²/4)] = 40 × 1,25 = 50,0 (très supérieur à 5,99 → rejet de la normalité)."
+    },
+    {
+      "id": "frm-qta-q2",
+      "diff": "E",
+      "num": false,
+      "q": "Dans une régression multiple, l'ajout d'une variable explicative supplémentaire fait TOUJOURS :",
+      "o": [
+        "Augmenter le R² ajusté",
+        "Augmenter ou laisser inchangé le R² non ajusté",
+        "Réduire le nombre de degrés de liberté au numérateur",
+        "Éliminer l'hétéroscédasticité"
+      ],
+      "a": 1,
+      "hint": "Distingue R² brut et R² ajusté.",
+      "e": "Le R² brut ne peut jamais diminuer quand on ajoute un régresseur ; seul le R² ajusté pénalise la perte de degrés de liberté."
+    },
+    {
+      "id": "frm-qta-q3",
+      "diff": "M",
+      "num": true,
+      "q": "Un processus AR(1) suit y_t = 0,02 + 0,60 y_{t−1} + ε_t. Quelle est sa moyenne de long terme ?",
+      "o": [
+        "0,020",
+        "0,033",
+        "0,050",
+        "0,080"
+      ],
+      "a": 2,
+      "hint": "μ = δ / (1 − φ).",
+      "e": "Comme |φ| = 0,60 < 1, le processus est stationnaire et μ = 0,02 / (1 − 0,60) = 0,050."
+    },
+    {
+      "id": "frm-qta-q4",
+      "diff": "M",
+      "num": true,
+      "q": "Dans un modèle EWMA (λ = 0,94), la volatilité estimée hier était 1,00 % et le rendement réalisé hier est −2,00 %. Quelle est la nouvelle volatilité quotidienne ?",
+      "o": [
+        "1,000 %",
+        "1,086 %",
+        "1,414 %",
+        "1,940 %"
+      ],
+      "a": 1,
+      "hint": "Calcule d'abord la variance σ²_n = 0,94×(0,01)² + 0,06×(−0,02)², puis prends la racine carrée.",
+      "e": "σ²_n = 0,94×0,0001 + 0,06×0,0004 = 0,000094 + 0,000024 = 0,000118 → σ_n = √0,000118 ≈ 1,086 %."
+    },
+    {
+      "id": "frm-qta-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Pour un GARCH(1,1) avec ω = 0,000004, α = 0,08 et β = 0,90, quelle est la volatilité quotidienne de long terme σ_L ?",
+      "o": [
+        "0,89 %",
+        "1,12 %",
+        "1,41 %",
+        "2,00 %"
+      ],
+      "a": 2,
+      "hint": "V_L = ω / (1 − α − β), puis σ_L = √V_L.",
+      "e": "V_L = 0,000004 / (1 − 0,08 − 0,90) = 0,0002 → σ_L = √0,0002 ≈ 1,414 %."
+    }
+  ],
+  "index": 1
+}

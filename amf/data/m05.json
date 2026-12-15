@@ -1,0 +1,3599 @@
+{
+  "id": "m05",
+  "index": 4,
+  "number": 5,
+  "name": "Commercialisation, démarchage et conseil",
+  "weights": {
+    "catA": 4,
+    "catC": 2
+  },
+  "sumatra": "Relations client",
+  "maps": [
+    {
+      "t": "Démarchage bancaire et financier",
+      "r": [
+        "Démarchage bancaire et financier",
+        [
+          [
+            "Ce qui constitue du démarchage",
+            [
+              [
+                "Contact non sollicité, par tout moyen",
+                [
+                  [
+                    "Téléphone, courrier proposant un rendez-vous",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Visite au domicile, même à la demande du client",
+                []
+              ],
+              [
+                "Contact hors des locaux du prestataire",
+                []
+              ],
+              [
+                "Personnes physiques et morales",
+                [
+                  [
+                    "Entreprises de moins de 5 M€ de chiffre d'affaires",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Ce qui n'en est pas",
+            [
+              [
+                "Sollicitation dans les locaux du PSI",
+                []
+              ],
+              [
+                "Opération habituelle pour ce client",
+                []
+              ]
+            ]
+          ],
+          [
+            "Les règles",
+            [
+              [
+                "S'ajoutent aux autres règles applicables",
+                []
+              ],
+              [
+                "Couvrent tous les produits d'épargne",
+                []
+              ]
+            ]
+          ],
+          [
+            "Qui peut démarcher",
+            [
+              [
+                "Établissements limitativement énumérés par la loi",
+                []
+              ],
+              [
+                "Démarcheurs mandatés",
+                [
+                  [
+                    "Mandat précisant les produits autorisés",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Conditions pour le démarcheur",
+                [
+                  [
+                    "Majeur",
+                    []
+                  ],
+                  [
+                    "Bac ou 2 ans d'expérience",
+                    []
+                  ],
+                  [
+                    "Assurance responsabilité civile professionnelle",
+                    []
+                  ],
+                  [
+                    "Carte de démarchage",
+                    [
+                      [
+                        "Délivrée par son établissement",
+                        []
+                      ],
+                      [
+                        "Porte le nom du démarcheur",
+                        []
+                      ],
+                      [
+                        "Valable 3 ans pour un salarié de PSI",
+                        []
+                      ],
+                      [
+                        "Présentée lors de tout acte de démarchage",
+                        []
+                      ]
+                    ]
+                  ],
+                  [
+                    "Sans carte : 6 mois et 7 500 € (personne physique)",
+                    []
+                  ],
+                  [
+                    "Sanctions par l'AMF ou l'ACPR selon le démarcheur",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Produits",
+            [
+              [
+                "Autorisés : OPCVM, y compris une SICAV étrangère autorisée en France",
+                []
+              ],
+              [
+                "Interdits : produits dont la perte maximale est inconnue à la souscription",
+                []
+              ]
+            ]
+          ],
+          [
+            "Obligations",
+            [
+              [
+                "Se renseigner sur la situation, l'expérience et les objectifs du client",
+                []
+              ],
+              [
+                "Information claire et compréhensible",
+                []
+              ],
+              [
+                "Support papier ou autre support durable si le client l'accepte",
+                []
+              ]
+            ]
+          ],
+          [
+            "Délais",
+            [
+              [
+                "Rétractation : 14 jours calendaires",
+                [
+                  [
+                    "Sans motif ni pénalité",
+                    []
+                  ],
+                  [
+                    "Restitution des sommes sous 30 jours",
+                    []
+                  ],
+                  [
+                    "Vaut aussi pour la gestion de portefeuille et l'ouverture de compte de dépôt",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "RTO et exécution d'ordres : pas de rétractation",
+                [
+                  [
+                    "Délai de réflexion de 48 heures",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Démarchage téléphonique",
+            [
+              [
+                "Interdit vers les inscrits sur la liste d'opposition",
+                [
+                  [
+                    "Sauf en lien avec un contrat en cours",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Jours, horaires et fréquence fixés par décret",
+                []
+              ]
+            ]
+          ],
+          [
+            "Vente à distance",
+            [
+              [
+                "Rétractation de 14 jours",
+                []
+              ],
+              [
+                "La preuve de l'information incombe au vendeur",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "Gouvernance produits et MIF 2",
+      "r": [
+        "Gouvernance produits et MIF 2",
+        [
+          [
+            "Marché cible",
+            [
+              [
+                "Producteur",
+                [
+                  [
+                    "Définit le marché cible",
+                    []
+                  ],
+                  [
+                    "Et un marché cible négatif",
+                    []
+                  ],
+                  [
+                    "Stratégie de distribution cohérente",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Distributeur",
+                [
+                  [
+                    "Adapte le marché cible à sa propre clientèle",
+                    []
+                  ],
+                  [
+                    "Obtient du producteur les informations sur le produit",
+                    []
+                  ],
+                  [
+                    "Producteur et distributeur à la fois : une seule évaluation",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Contenu",
+                [
+                  [
+                    "Besoins, profils et objectifs des clients, pas seulement leur catégorie",
+                    []
+                  ],
+                  [
+                    "Peut inclure l'âge, parmi d'autres critères",
+                    []
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "Conseil en investissement",
+            [
+              [
+                "Recommandation personnalisée sur un instrument financier",
+                [
+                  [
+                    "Achat, vente, souscription, détention, etc.",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "À la demande du client ou à l'initiative du conseiller",
+                []
+              ],
+              [
+                "Peut être automatisé (robo-advisor)",
+                []
+              ],
+              [
+                "Adapté au profil de chaque client",
+                []
+              ],
+              [
+                "Préférences de durabilité, que le client peut réviser",
+                []
+              ]
+            ]
+          ],
+          [
+            "Coûts et frais",
+            [
+              [
+                "Communiqués avant l'opération, en euros",
+                [
+                  [
+                    "Détail par poste sur demande",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Rappelés au moins une fois par an pour un service suivi",
+                []
+              ]
+            ]
+          ],
+          [
+            "Clients vulnérables",
+            [
+              [
+                "Personnes âgées : contrôle systématique au-delà d'un âge fixé en interne",
+                []
+              ]
+            ]
+          ],
+          [
+            "Communication",
+            [
+              [
+                "Information claire, exacte et non trompeuse",
+                []
+              ],
+              [
+                "L'information précontractuelle doit permettre de mesurer les risques",
+                []
+              ],
+              [
+                "Réseaux sociaux (ESMA) : ne pas induire en erreur",
+                [
+                  [
+                    "Sanctions pécuniaires ou poursuites",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Crypto : publicité claire, parrainages signalés",
+                []
+              ],
+              [
+                "AMC : vérifier l'adéquation au client",
+                []
+              ],
+              [
+                "Intermédiaire en biens divers : intérêt exclusif des investisseurs",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "t": "DIC (PRIIPs)",
+      "r": [
+        "DIC, Document d'informations clés (PRIIPs)",
+        [
+          [
+            "Objectif",
+            [
+              [
+                "Aider les non-professionnels à comprendre et comparer les produits",
+                []
+              ],
+              [
+                "Document précontractuel, pas publicitaire",
+                []
+              ]
+            ]
+          ],
+          [
+            "Remise",
+            [
+              [
+                "Avant la souscription",
+                []
+              ],
+              [
+                "Obligatoire pour tous les fonds commercialisés dans l'UE",
+                []
+              ],
+              [
+                "Un DIC par catégorie de parts",
+                []
+              ],
+              [
+                "Prospectus remis sur demande",
+                []
+              ],
+              [
+                "Approuvé par l'AMF",
+                []
+              ]
+            ]
+          ],
+          [
+            "Contenu",
+            [
+              [
+                "Informations correctes, claires et non trompeuses",
+                []
+              ],
+              [
+                "Indicateur de risque sur une échelle de 1 à 7",
+                [
+                  [
+                    "1 = risque et rendement potentiel les plus faibles",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "4 scénarios de performance",
+                [
+                  [
+                    "Favorable, intermédiaire, défavorable, de tensions",
+                    []
+                  ]
+                ]
+              ],
+              [
+                "Frais en % et en euros",
+                []
+              ],
+              [
+                "Effet des coûts sur le rendement selon la durée de détention",
+                []
+              ],
+              [
+                "Frais courants (fonctionnement et gestion, nets de rétrocessions)",
+                []
+              ]
+            ]
+          ],
+          [
+            "Autres documents",
+            [
+              [
+                "Prospectus : catégories d'actifs autorisées",
+                []
+              ],
+              [
+                "Les principes comptables des OPC sont fixés par l'ANC",
+                []
+              ],
+              [
+                "VL = actif net ÷ nombre de parts, validée par la SGP",
+                []
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "4-0-0-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Ce qui constitue du démarchage",
+      "question": "Ce qui constitue du démarchage dans « Démarchage bancaire et financier » ?",
+      "expectation": "4 points clés à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Contact non [ … ]",
+        "Visite au domicile, [ … ]",
+        "Contact hors [ … ]",
+        "Personnes physiques [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Contact non sollicité, par tout moyen",
+          "depth": 0
+        },
+        {
+          "text": "Téléphone, courrier proposant un rendez-vous",
+          "depth": 1
+        },
+        {
+          "text": "Visite au domicile, même à la demande du client",
+          "depth": 0
+        },
+        {
+          "text": "Contact hors des locaux du prestataire",
+          "depth": 0
+        },
+        {
+          "text": "Personnes physiques et morales",
+          "depth": 0
+        },
+        {
+          "text": "Entreprises de moins de 5 M€ de chiffre d'affaires",
+          "depth": 1
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-0-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Contact non sollicité, par tout moyen",
+      "question": "Dans « Ce qui constitue du démarchage », que faut-il retenir sur « Contact non sollicité, par tout moyen » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Téléphone, courrier [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Ce qui constitue du démarchage",
+      "bullets": [
+        {
+          "text": "Téléphone, courrier proposant un rendez-vous",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-0-3",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Personnes physiques et morales",
+      "question": "Dans « Ce qui constitue du démarchage », que faut-il retenir sur « Personnes physiques et morales » ?",
+      "expectation": "1 point clé à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Entreprises de moins de [ ___ ] de chiffre d'affaires"
+      ],
+      "context": "Démarchage bancaire et financier › Ce qui constitue du démarchage",
+      "bullets": [
+        {
+          "text": "Entreprises de moins de 5 M€ de chiffre d'affaires",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Ce qui n'en est pas",
+      "question": "Ce qui n'en est pas dans « Démarchage bancaire et financier » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Sollicitation dans [ … ]",
+        "Opération habituelle [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Sollicitation dans les locaux du PSI",
+          "depth": 0
+        },
+        {
+          "text": "Opération habituelle pour ce client",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Les règles",
+      "question": "Quels sont les principes et règles clés de « Démarchage bancaire et financier » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "S'ajoutent aux [ … ]",
+        "Couvrent tous [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "S'ajoutent aux autres règles applicables",
+          "depth": 0
+        },
+        {
+          "text": "Couvrent tous les produits d'épargne",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-3",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Qui peut démarcher",
+      "question": "Qui peut démarcher (Démarchage bancaire et financier) ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Établissements limitativement [ … ]",
+        "D… m…",
+        "Conditions pour [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Établissements limitativement énumérés par la loi",
+          "depth": 0
+        },
+        {
+          "text": "Démarcheurs mandatés",
+          "depth": 0
+        },
+        {
+          "text": "Mandat précisant les produits autorisés",
+          "depth": 1
+        },
+        {
+          "text": "Conditions pour le démarcheur",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-3-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-3-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Démarcheurs mandatés",
+      "question": "Dans « Qui peut démarcher », que faut-il retenir sur « Démarcheurs mandatés » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Mandat précisant [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Qui peut démarcher",
+      "bullets": [
+        {
+          "text": "Mandat précisant les produits autorisés",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-3-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-3-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Conditions pour le démarcheur",
+      "question": "Quelles sont les conditions pour le démarcheur (Qui peut démarcher) ?",
+      "expectation": "6 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "M…",
+        "Bac ou [ ___ ] d'expérience",
+        "Assurance responsabilité [ … ]",
+        "C… de d…",
+        "Sans carte : [ ___ ] et [ ___ ] (personne physique)",
+        "Sanctions par [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Qui peut démarcher",
+      "bullets": [
+        {
+          "text": "Majeur",
+          "depth": 0
+        },
+        {
+          "text": "Bac ou 2 ans d'expérience",
+          "depth": 0
+        },
+        {
+          "text": "Assurance responsabilité civile professionnelle",
+          "depth": 0
+        },
+        {
+          "text": "Carte de démarchage",
+          "depth": 0
+        },
+        {
+          "text": "Sans carte : 6 mois et 7 500 € (personne physique)",
+          "depth": 0
+        },
+        {
+          "text": "Sanctions par l'AMF ou l'ACPR selon le démarcheur",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-3-2-3",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-3-2-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Carte de démarchage",
+      "question": "Dans « Conditions pour le démarcheur », que faut-il retenir sur « Carte de démarchage » ?",
+      "expectation": "4 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Délivrée par [ … ]",
+        "Porte le [ … ]",
+        "Valable [ ___ ] pour un salarié de PSI",
+        "Présentée lors [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Qui peut démarcher › Conditions pour le démarcheur",
+      "bullets": [
+        {
+          "text": "Délivrée par son établissement",
+          "depth": 0
+        },
+        {
+          "text": "Porte le nom du démarcheur",
+          "depth": 0
+        },
+        {
+          "text": "Valable 3 ans pour un salarié de PSI",
+          "depth": 0
+        },
+        {
+          "text": "Présentée lors de tout acte de démarchage",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-0-0-3-2-4",
+      "kind": "precise",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-3-2-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Sans carte",
+      "question": "Dans « Conditions pour le démarcheur », que faut-il retenir sur : « Sans carte » ?",
+      "expectation": "1 règle précise à restituer · délai / durée exacte",
+      "clues": [
+        "Sans carte : [ ___ ] et [ ___ ] (personne physique)"
+      ],
+      "context": "Démarchage bancaire et financier › Qui peut démarcher › Conditions pour le démarcheur",
+      "bullets": [
+        {
+          "text": "6 mois et 7 500 € (personne physique)",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-4",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Produits",
+      "question": "Quels produits sont autorisés ou interdits pour « Démarchage bancaire et financier » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Autorisés : OPCVM, [ … (9 mots) ]",
+        "Interdits : produits [ … (10 mots) ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Autorisés : OPCVM, y compris une SICAV étrangère autorisée en France",
+          "depth": 0
+        },
+        {
+          "text": "Interdits : produits dont la perte maximale est inconnue à la souscription",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-0-0-4-0",
+      "kind": "precise",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-4-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Autorisés",
+      "question": "Dans « Démarchage bancaire et financier », que faut-il retenir sur : « Autorisés » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Autorisés : OPCVM, [ … (9 mots) ]"
+      ],
+      "context": "Démarchage bancaire et financier › Produits",
+      "bullets": [
+        {
+          "text": "OPCVM, y compris une SICAV étrangère autorisée en France",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-0-0-4-1",
+      "kind": "precise",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-4-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Interdits",
+      "question": "Dans « Démarchage bancaire et financier », que faut-il retenir sur : « Interdits » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Interdits : produits [ … (10 mots) ]"
+      ],
+      "context": "Démarchage bancaire et financier › Produits",
+      "bullets": [
+        {
+          "text": "produits dont la perte maximale est inconnue à la souscription",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-5",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-5",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Obligations",
+      "question": "Quelles obligations clés pèsent sur « Démarchage bancaire et financier » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Se renseigner sur [ … ]",
+        "Information claire [ … ]",
+        "Support papier ou [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Se renseigner sur la situation, l'expérience et les objectifs du client",
+          "depth": 0
+        },
+        {
+          "text": "Information claire et compréhensible",
+          "depth": 0
+        },
+        {
+          "text": "Support papier ou autre support durable si le client l'accepte",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-6-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-6-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Rétractation : 14 jours calendaires",
+      "question": "Dans « Délais », que faut-il retenir sur « Rétractation : 14 jours calendaires » ?",
+      "expectation": "3 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Sans motif [ … ]",
+        "Restitution des sommes sous [ ___ ]",
+        "Vaut aussi pour [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Délais",
+      "bullets": [
+        {
+          "text": "Sans motif ni pénalité",
+          "depth": 0
+        },
+        {
+          "text": "Restitution des sommes sous 30 jours",
+          "depth": 0
+        },
+        {
+          "text": "Vaut aussi pour la gestion de portefeuille et l'ouverture de compte de dépôt",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-6-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-6-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "RTO et exécution d'ordres : pas de rétractation",
+      "question": "Dans « Délais », que faut-il retenir sur « RTO et exécution d'ordres : pas de rétractation » ?",
+      "expectation": "1 point clé à retrouver · délai ou durée précise",
+      "clues": [
+        "Délai de réflexion de [ ___ ]"
+      ],
+      "context": "Démarchage bancaire et financier › Délais",
+      "bullets": [
+        {
+          "text": "Délai de réflexion de 48 heures",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-7",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-7",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Démarchage téléphonique",
+      "question": "Quels sont les points essentiels à retenir sur « Démarchage téléphonique » (Démarchage bancaire et financier) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Interdit vers [ … ]",
+        "Jours, horaires [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Interdit vers les inscrits sur la liste d'opposition",
+          "depth": 0
+        },
+        {
+          "text": "Sauf en lien avec un contrat en cours",
+          "depth": 1
+        },
+        {
+          "text": "Jours, horaires et fréquence fixés par décret",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-7-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-7-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Interdit vers les inscrits sur la liste d'opposition",
+      "question": "Dans « Démarchage téléphonique », que faut-il retenir sur « Interdit vers les inscrits sur la liste d'opposition » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Sauf en [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier › Démarchage téléphonique",
+      "bullets": [
+        {
+          "text": "Sauf en lien avec un contrat en cours",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-0-0-8",
+      "kind": "synth",
+      "m": 4,
+      "i": 0,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Démarchage bancaire et financier",
+      "nodeId": "0-8",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Vente à distance",
+      "question": "Quels sont les points essentiels à retenir sur « Vente à distance » (Démarchage bancaire et financier) ?",
+      "expectation": "2 points clés à retrouver · délai ou durée précise",
+      "clues": [
+        "Rétractation de [ ___ ]",
+        "La preuve [ … ]"
+      ],
+      "context": "Démarchage bancaire et financier",
+      "bullets": [
+        {
+          "text": "Rétractation de 14 jours",
+          "depth": 0
+        },
+        {
+          "text": "La preuve de l'information incombe au vendeur",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": true,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-0-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Producteur",
+      "question": "Dans « Marché cible », que faut-il retenir sur « Producteur » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Définit le [ … ]",
+        "Et un [ … ]",
+        "Stratégie de [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Marché cible",
+      "bullets": [
+        {
+          "text": "Définit le marché cible",
+          "depth": 0
+        },
+        {
+          "text": "Et un marché cible négatif",
+          "depth": 0
+        },
+        {
+          "text": "Stratégie de distribution cohérente",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-0-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Distributeur",
+      "question": "Dans « Marché cible », que faut-il retenir sur « Distributeur » ?",
+      "expectation": "3 points clés à retrouver",
+      "clues": [
+        "Adapte le [ … ]",
+        "Obtient du [ … ]",
+        "Producteur et distributeur à la fois : une [ … (3 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Marché cible",
+      "bullets": [
+        {
+          "text": "Adapte le marché cible à sa propre clientèle",
+          "depth": 0
+        },
+        {
+          "text": "Obtient du producteur les informations sur le produit",
+          "depth": 0
+        },
+        {
+          "text": "Producteur et distributeur à la fois : une seule évaluation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-1-0-0-1-2",
+      "kind": "precise",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-0-1-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Producteur et distributeur à la fois",
+      "question": "Dans « Distributeur », que faut-il retenir sur : « Producteur et distributeur à la fois » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Producteur et distributeur à la fois : une [ … (3 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Marché cible › Distributeur",
+      "bullets": [
+        {
+          "text": "une seule évaluation",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-0-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Contenu",
+      "question": "Que doit obligatoirement contenir « Marché cible » ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Besoins, profils et [ … ]",
+        "Peut inclure [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Marché cible",
+      "bullets": [
+        {
+          "text": "Besoins, profils et objectifs des clients, pas seulement leur catégorie",
+          "depth": 0
+        },
+        {
+          "text": "Peut inclure l'âge, parmi d'autres critères",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Conseil en investissement",
+      "question": "Quels sont les points essentiels à retenir sur « Conseil en investissement » (Gouvernance produits et MIF 2) ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "Recommandation personnalisée [ … ]",
+        "À la demande [ … ]",
+        "Peut être [ … ]",
+        "Adapté au [ … ]",
+        "Préférences de [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2",
+      "bullets": [
+        {
+          "text": "Recommandation personnalisée sur un instrument financier",
+          "depth": 0
+        },
+        {
+          "text": "Achat, vente, souscription, détention, etc.",
+          "depth": 1
+        },
+        {
+          "text": "À la demande du client ou à l'initiative du conseiller",
+          "depth": 0
+        },
+        {
+          "text": "Peut être automatisé (robo-advisor)",
+          "depth": 0
+        },
+        {
+          "text": "Adapté au profil de chaque client",
+          "depth": 0
+        },
+        {
+          "text": "Préférences de durabilité, que le client peut réviser",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-1-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-1-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Recommandation personnalisée sur un instrument financier",
+      "question": "Dans « Conseil en investissement », que faut-il retenir sur « Recommandation personnalisée sur un instrument financier » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Achat, vente, [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Conseil en investissement",
+      "bullets": [
+        {
+          "text": "Achat, vente, souscription, détention, etc.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Coûts et frais",
+      "question": "Quels sont les points essentiels à retenir sur « Coûts et frais » (Gouvernance produits et MIF 2) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Communiqués avant [ … ]",
+        "Rappelés au moins [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2",
+      "bullets": [
+        {
+          "text": "Communiqués avant l'opération, en euros",
+          "depth": 0
+        },
+        {
+          "text": "Détail par poste sur demande",
+          "depth": 1
+        },
+        {
+          "text": "Rappelés au moins une fois par an pour un service suivi",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-2-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-2-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Communiqués avant l'opération, en euros",
+      "question": "Dans « Coûts et frais », que faut-il retenir sur « Communiqués avant l'opération, en euros » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Détail par [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Coûts et frais",
+      "bullets": [
+        {
+          "text": "Détail par poste sur demande",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-3",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Clients vulnérables",
+      "question": "Quels sont les points essentiels à retenir sur « Clients vulnérables » (Gouvernance produits et MIF 2) ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Personnes âgées : contrôle [ … (8 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2",
+      "bullets": [
+        {
+          "text": "Personnes âgées : contrôle systématique au-delà d'un âge fixé en interne",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-1-0-3-0",
+      "kind": "precise",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-3-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Personnes âgées",
+      "question": "Dans « Clients vulnérables », que faut-il retenir sur : « Personnes âgées » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Personnes âgées : contrôle [ … (8 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Clients vulnérables",
+      "bullets": [
+        {
+          "text": "contrôle systématique au-delà d'un âge fixé en interne",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-4",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Communication",
+      "question": "Quels sont les points essentiels à retenir sur « Communication » (Gouvernance produits et MIF 2) ?",
+      "expectation": "6 points clés à retrouver",
+      "clues": [
+        "Information claire, [ … ]",
+        "L'information précontractuelle [ … ]",
+        "Réseaux sociaux (ESMA) : ne [ … (5 mots) ]",
+        "Crypto : publicité [ … (4 mots) ]",
+        "AMC : vérifier [ … (4 mots) ]",
+        "Intermédiaire en biens divers : intérêt [ … (4 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2",
+      "bullets": [
+        {
+          "text": "Information claire, exacte et non trompeuse",
+          "depth": 0
+        },
+        {
+          "text": "L'information précontractuelle doit permettre de mesurer les risques",
+          "depth": 0
+        },
+        {
+          "text": "Réseaux sociaux (ESMA) : ne pas induire en erreur",
+          "depth": 0
+        },
+        {
+          "text": "Sanctions pécuniaires ou poursuites",
+          "depth": 1
+        },
+        {
+          "text": "Crypto : publicité claire, parrainages signalés",
+          "depth": 0
+        },
+        {
+          "text": "AMC : vérifier l'adéquation au client",
+          "depth": 0
+        },
+        {
+          "text": "Intermédiaire en biens divers : intérêt exclusif des investisseurs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-1-0-4-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-4-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Réseaux sociaux (ESMA) : ne pas induire en erreur",
+      "question": "Dans « Communication », que faut-il retenir sur « Réseaux sociaux (ESMA) : ne pas induire en erreur » ?",
+      "expectation": "1 point clé à retrouver",
+      "clues": [
+        "Sanctions pécuniaires [ … ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Communication",
+      "bullets": [
+        {
+          "text": "Sanctions pécuniaires ou poursuites",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-1-0-4-3",
+      "kind": "precise",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-4-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Crypto",
+      "question": "Dans « Communication », que faut-il retenir sur : « Crypto » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Crypto : publicité [ … (4 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Communication",
+      "bullets": [
+        {
+          "text": "publicité claire, parrainages signalés",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-1-0-4-4",
+      "kind": "precise",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-4-4",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "AMC",
+      "question": "Dans « Communication », que faut-il retenir sur : « AMC » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "AMC : vérifier [ … (4 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Communication",
+      "bullets": [
+        {
+          "text": "vérifier l'adéquation au client",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-1-0-4-5",
+      "kind": "precise",
+      "m": 4,
+      "i": 1,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "Gouvernance produits et MIF 2",
+      "nodeId": "0-4-5",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Intermédiaire en biens divers",
+      "question": "Dans « Communication », que faut-il retenir sur : « Intermédiaire en biens divers » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Intermédiaire en biens divers : intérêt [ … (4 mots) ]"
+      ],
+      "context": "Gouvernance produits et MIF 2 › Communication",
+      "bullets": [
+        {
+          "text": "intérêt exclusif des investisseurs",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-2-0-0",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Objectif",
+      "question": "Quel est l'objectif principal de DIC (PRIIPs) ?",
+      "expectation": "2 points clés à retrouver",
+      "clues": [
+        "Aider les non-professionnels [ … ]",
+        "Document précontractuel, [ … ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs)",
+      "bullets": [
+        {
+          "text": "Aider les non-professionnels à comprendre et comparer les produits",
+          "depth": 0
+        },
+        {
+          "text": "Document précontractuel, pas publicitaire",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-2-0-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Remise",
+      "question": "Quand et comment s'effectue la remise de « DIC (PRIIPs) » ?",
+      "expectation": "5 points clés à retrouver",
+      "clues": [
+        "A… la s…",
+        "Obligatoire pour [ … ]",
+        "Un DIC [ … ]",
+        "Prospectus remis [ … ]",
+        "A… p… l…"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs)",
+      "bullets": [
+        {
+          "text": "Avant la souscription",
+          "depth": 0
+        },
+        {
+          "text": "Obligatoire pour tous les fonds commercialisés dans l'UE",
+          "depth": 0
+        },
+        {
+          "text": "Un DIC par catégorie de parts",
+          "depth": 0
+        },
+        {
+          "text": "Prospectus remis sur demande",
+          "depth": 0
+        },
+        {
+          "text": "Approuvé par l'AMF",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-2-0-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Contenu",
+      "question": "Que doit obligatoirement contenir « DIC (PRIIPs) » ?",
+      "expectation": "6 points clés à retrouver · formule / calcul · chiffres / seuils précis",
+      "clues": [
+        "Informations correctes, [ … ]",
+        "Indicateur de risque [ … ]",
+        "4 scénarios [ … ]",
+        "Frais en [ … ]",
+        "Effet des coûts [ … ]",
+        "Frais courants [ … ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs)",
+      "bullets": [
+        {
+          "text": "Informations correctes, claires et non trompeuses",
+          "depth": 0
+        },
+        {
+          "text": "Indicateur de risque sur une échelle de 1 à 7",
+          "depth": 0
+        },
+        {
+          "text": "1 = risque et rendement potentiel les plus faibles",
+          "depth": 1
+        },
+        {
+          "text": "4 scénarios de performance",
+          "depth": 0
+        },
+        {
+          "text": "Favorable, intermédiaire, défavorable, de tensions",
+          "depth": 1
+        },
+        {
+          "text": "Frais en % et en euros",
+          "depth": 0
+        },
+        {
+          "text": "Effet des coûts sur le rendement selon la durée de détention",
+          "depth": 0
+        },
+        {
+          "text": "Frais courants (fonctionnement et gestion, nets de rétrocessions)",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": true
+    },
+    {
+      "id": "4-2-0-2-1",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-2-1",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Indicateur de risque sur une échelle de 1 à 7",
+      "question": "Dans « Contenu », que faut-il retenir sur « Indicateur de risque sur une échelle de 1 à 7 » ?",
+      "expectation": "1 point clé à retrouver · formule / calcul",
+      "clues": [
+        "1 = risque [ … (7 mots) ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs) › Contenu",
+      "bullets": [
+        {
+          "text": "1 = risque et rendement potentiel les plus faibles",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": true
+    },
+    {
+      "id": "4-2-0-2-2",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-2-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "4 scénarios de performance",
+      "question": "Dans « Contenu », que faut-il retenir sur « 4 scénarios de performance » ?",
+      "expectation": "1 point clé à retrouver · chiffres / seuils précis",
+      "clues": [
+        "Favorable, intermédiaire, [ … ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs) › Contenu",
+      "bullets": [
+        {
+          "text": "Favorable, intermédiaire, défavorable, de tensions",
+          "depth": 0
+        }
+      ],
+      "hasNum": true,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "4-2-0-3",
+      "kind": "synth",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-3",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Autres documents",
+      "question": "Quels autres documents faut-il connaître dans « DIC (PRIIPs) » ?",
+      "expectation": "3 points clés à retrouver · formule / calcul",
+      "clues": [
+        "Prospectus : catégories [ … (3 mots) ]",
+        "Les principes comptables [ … ]",
+        "VL = actif [ … (10 mots) ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs)",
+      "bullets": [
+        {
+          "text": "Prospectus : catégories d'actifs autorisées",
+          "depth": 0
+        },
+        {
+          "text": "Les principes comptables des OPC sont fixés par l'ANC",
+          "depth": 0
+        },
+        {
+          "text": "VL = actif net ÷ nombre de parts, validée par la SGP",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": true
+    },
+    {
+      "id": "p-4-2-0-3-0",
+      "kind": "precise",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-3-0",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "Prospectus",
+      "question": "Dans « DIC (PRIIPs) », que faut-il retenir sur : « Prospectus » ?",
+      "expectation": "1 règle précise à restituer",
+      "clues": [
+        "Prospectus : catégories [ … (3 mots) ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs) › Autres documents",
+      "bullets": [
+        {
+          "text": "catégories d'actifs autorisées",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": false
+    },
+    {
+      "id": "p-4-2-0-3-2",
+      "kind": "precise",
+      "m": 4,
+      "i": 2,
+      "modName": "Commercialisation, démarchage et conseil",
+      "mapTitle": "DIC (PRIIPs)",
+      "nodeId": "0-3-2",
+      "catA": true,
+      "catC": true,
+      "catCOnly": false,
+      "prompt": "VL",
+      "question": "Quelle est la formule exacte de « VL » (DIC (PRIIPs)) ?",
+      "expectation": "1 formule précise à retrouver",
+      "clues": [
+        "VL = actif [ … (10 mots) ]"
+      ],
+      "context": "DIC, Document d'informations clés (PRIIPs) › Autres documents",
+      "bullets": [
+        {
+          "text": "VL = actif net ÷ nombre de parts, validée par la SGP",
+          "depth": 0
+        }
+      ],
+      "hasNum": false,
+      "hasDeadline": false,
+      "hasFormula": true
+    }
+  ],
+  "qcm": [
+    {
+      "id": "amf-m05-q1",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les situations suivantes, laquelle constitue un acte de démarchage bancaire et financier au sens de la loi ?",
+      "o": [
+        "Une proposition faite à un client dans les locaux de son agence bancaire",
+        "Une visite au domicile d'un client particulier, même réalisée à sa demande",
+        "L'exécution d'une opération habituelle pour un client existant",
+        "Un contact auprès d'une grande entreprise réalisant 60 M€ de chiffre d'affaires"
+      ],
+      "a": 1,
+      "e": "Constitue un démarchage tout contact non sollicité (téléphone, courrier…), tout contact hors des locaux du prestataire, ainsi que toute visite au domicile du client même à sa demande (y compris pour les personnes morales de moins de 5 M€ de CA)."
+    },
+    {
+      "id": "amf-m05-q2",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Quelle est la durée de validité de la carte de démarchage délivrée à un salarié d'un PSI, et quelle sanction pénale encourt une personne physique qui démarche sans carte ?",
+      "o": [
+        "Valable 1 an ; sans carte : 1 500 € d'amende",
+        "Valable 3 ans ; sans carte : 6 mois d'emprisonnement et 7 500 € d'amende",
+        "Valable 5 ans ; sans carte : 1 an d'emprisonnement et 15 000 € d'amende",
+        "Valable sans limite de durée ; sans carte : simple avertissement"
+      ],
+      "a": 1,
+      "e": "La carte de démarchage (portant le nom du démarcheur, présentée à chaque acte) est valable 3 ans pour un salarié de PSI. Démarcher sans carte est puni de 6 mois d'emprisonnement et 7 500 € d'amende pour une personne physique."
+    },
+    {
+      "id": "amf-m05-q3",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quels produits sont strictement interdits au démarchage bancaire et financier ?",
+      "o": [
+        "Les OPCVM et SICAV étrangères autorisées en France",
+        "Les produits dont la perte maximale n'est pas connue au moment de la souscription",
+        "Les contrats d'assurance-vie en unités de compte",
+        "Les comptes de dépôt bancaire"
+      ],
+      "a": 1,
+      "e": "Sont interdits au démarchage les produits dont le risque de perte maximale est inconnu au moment de la souscription. Les OPCVM (y compris une SICAV étrangère autorisée en France) sont autorisés."
+    },
+    {
+      "id": "amf-m05-q4",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "En cas de démarchage bancaire et financier, quel est le délai légal de rétractation et dans quel délai les sommes doivent-elles être restituées ?",
+      "o": [
+        "Rétractation de 7 jours ouvrables et restitution sous 15 jours",
+        "Rétractation de 14 jours calendaires sans motif ni pénalité, et restitution des sommes sous 30 jours",
+        "Rétractation de 30 jours calendaires et restitution sous 60 jours",
+        "Délai de réflexion de 48 heures uniquement, sans rétractation"
+      ],
+      "a": 1,
+      "e": "Le démarchage ouvre un droit de rétractation de 14 jours calendaires (sans motif ni pénalité, y compris pour la gestion de portefeuille et l'ouverture d'un compte de dépôt) avec restitution des sommes sous 30 jours."
+    },
+    {
+      "id": "amf-m05-q5",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Pour les services de réception-transmission d'ordres (RTO) et d'exécution d'ordres conclus par démarchage, quel délai spécifique s'applique ?",
+      "o": [
+        "Un délai de rétractation de 14 jours calendaires",
+        "Pas de droit de rétractation, mais un délai de réflexion préalable de 48 heures",
+        "Un délai de rétractation de 7 jours ouvrables",
+        "Aucun délai de réflexion ni de rétractation"
+      ],
+      "a": 1,
+      "e": "En RTO et exécution d'ordres après démarchage, il n'existe pas de droit de rétractation (les cours variant en permanence), mais un délai de réflexion obligatoire de 48 heures."
+    },
+    {
+      "id": "amf-m05-q6",
+      "i": 0,
+      "cat": "C",
+      "num": true,
+      "q": "En matière de vente à distance de services financiers, qui supporte la charge de la preuve que l'information précontractuelle a bien été fournie au client ?",
+      "o": [
+        "Le client consommateur",
+        "Le vendeur (prestataire)",
+        "L'AMF lors d'un contrôle",
+        "Le médiateur financier"
+      ],
+      "a": 1,
+      "e": "En vente à distance (qui ouvre un droit de rétractation de 14 jours), la charge de la preuve de la remise de l'information précontractuelle incombe au vendeur."
+    },
+    {
+      "id": "amf-m05-q7",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La personne démarchée et qui a signé un contrat pour la fourniture d'un service d'investissement dispose d'un délai de :",
+      "o": [
+        "Sept jours calendaires révolus pour exercer son droit de rétractation, sans avoir à justifier de motifs ni à supporter de pénalités",
+        "Quarante-huit heures pour exercer son droit de rétractation, sans avoir à justifier de motifs ni à supporter de pénalités",
+        "Quatorze jours calendaires révolus pour exercer son droit de rétractation, sans avoir à justifier de motifs ni à supporter de pénalités"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q8",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le démarcheur bancaire et financier doit :",
+      "o": [
+        "Faire signer un contrat de décharge en cas de perte pécuniaire sur les produits financiers proposés",
+        "Recommander tout type de produit à tous ses clients",
+        "Informer de manière claire et compréhensible la personne démarchée sur les produits ou services proposés"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q9",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Tout démarcheur détient à ce titre une carte. Quelle affirmation est exacte ?",
+      "o": [
+        "Il doit systématiquement présenter sa carte lors de tout acte de démarchage",
+        "Cette carte ne peut être vérifiée que par l'AMF ou l'ACPR",
+        "Il doit sur simple demande pouvoir présenter sa carte dans les 48 h"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q10",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quels sont les produits pour lesquels le démarchage est interdit ?",
+      "o": [
+        "Les produits dont le risque maximum n'est pas connu au moment de la souscription",
+        "Les actions des pays émergents",
+        "Les obligations convertibles en action"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q11",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Qu'est-ce qu'un démarcheur mandaté par un établissement de crédit peut proposer à son client ?",
+      "o": [
+        "Les opérations et services pour lesquels il a reçu mandat",
+        "Tous types de produits à son client uniquement au domicile du client",
+        "Tous types de produits"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q12",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quels sont les principaux objectifs de la réglementation en matière de vente à distance ?",
+      "o": [
+        "Elle vise notamment à limiter les risques de blanchiment de capitaux",
+        "Elle vise notamment à encadrer de manière plus stricte le statut et les obligations des personnes habilitées à effectuer du démarchage",
+        "Elle vise notamment à limiter les situations de conflit d'intérêts"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q13",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Sont autorisés au démarchage les produits financiers suivants :",
+      "o": [
+        "Les ventes d'options d'achat",
+        "Les parts ou actions d'OPCVM",
+        "Les actions de sociétés non cotées"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q14",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les règles du démarchage bancaire et financier :",
+      "o": [
+        "Sont incompatibles avec les règles relatives à la vente à distance",
+        "S'ajoutent à toutes les autres règles en vigueur, lorsque le vendeur a recours à ce mode de commercialisation",
+        "Dispensent le démarcheur d'avoir à respecter la réglementation spécifique au produit vendu"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q15",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Lorsque la personne démarchée exerce son droit de rétractation, elle dispose d'un délai maximum de :",
+      "o": [
+        "15 jours pour restituer toute somme et tout bien qu'elle a reçus du démarcheur",
+        "45 jours pour restituer toute somme et tout bien qu'elle a reçus du démarcheur",
+        "30 jours pour restituer toute somme et tout bien qu'elle a reçus du démarcheur"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q16",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les situations suivantes, laquelle constitue un acte de démarchage financier ?",
+      "o": [
+        "Envoyer à tous les clients une communication les informant de la création d'une nouvelle marque suite à la fusion de deux établissements bancaires",
+        "Réaliser une prise de contact sur simple demande du client et le rejoindre sur son lieu de travail pour souscrire un crédit auto",
+        "Adresser à son client un courrier lui proposant un rendez-vous afin de faire un point sur sa situation financière"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q17",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "En cas de démarchage physique, le démarcheur doit obligatoirement être en possession de :",
+      "o": [
+        "Sa carte d'identité",
+        "Sa carte de démarcheur",
+        "Sa carte de visite"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q18",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre d'un démarchage à domicile, les informations concernant les produits ou services peuvent être fournies :",
+      "o": [
+        "Sur support électronique sans l'accord du client",
+        "Sur support papier ou sur un autre support durable après accord du client",
+        "Par tout moyen (oral ou écrit)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q19",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La carte de démarchage :",
+      "o": [
+        "Doit être présentée par le démarcheur à toute personne démarchée à son domicile, sur demande de cette dernière",
+        "Est délivrée par la Banque de France",
+        "Est valable sans limitation de durée"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q20",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "En cas de démarchage et dans le cadre d'un service de réception-transmission d'ordres (RTO), le délai de réflexion est de :",
+      "o": [
+        "48 heures",
+        "7 jours",
+        "24 heures"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q21",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La réglementation en matière de démarchage bancaire et financier s'applique :",
+      "o": [
+        "Aux vendeurs de contrats d'assurance vie non titulaires de la carte assurance",
+        "Uniquement aux PSI",
+        "A tous les produits d'épargne (produits bancaires, assurance vie, actions, obligations, OPCVM, etc.)"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q22",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le fait de se rendre physiquement au domicile des personnes constitue un acte de démarchage :",
+      "o": [
+        "Quelle que soit la personne à l'initiative de la démarche",
+        "Uniquement si c'est à l'initiative du démarcheur",
+        "Uniquement si c'est à la demande du client"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q23",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les propositions suivantes, laquelle peut caractériser un potentiel acte de démarchage ?",
+      "o": [
+        "Le fait de souscrire un produit d'épargne à la suite d'une campagne publicitaire générale",
+        "Le fait d'être sollicité au guichet d'un prestataire de services d'investissement sans l'avoir demandé",
+        "Le fait pour une personne d'être contactée en dehors des locaux du prestataire de services d'investissement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q24",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le fait de solliciter une personne dans les locaux du prestataire de services d'investissement dans le but de lui proposer un produit financier :",
+      "o": [
+        "Ne constitue pas un acte de démarchage",
+        "Ne constitue pas un acte de démarchage, si le client est un client \"de détail\"",
+        "Constitue un acte de démarchage"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q25",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un prestataire de services d'investissement contacte l'un de ses clients pour lui proposer une opération de placement qui correspond à une opération habituelle pour ce dernier (en termes de nature d'opérations, de risques, de montants), s’agit-il d’un démarchage bancaire et financier ?",
+      "o": [
+        "Les règles en matière de démarchage bancaire s'appliquent même s'il s'agit d'un client connu et d'une opération habituelle",
+        "Cette action est soumise à la réglementation spécifique du démarchage bancaire et financier",
+        "Il s'agit d'une opération qui n'entre pas dans le champ d'application du démarchage"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q26",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les propositions suivantes relatives à la recommandation personnalisée, laquelle est exacte ?",
+      "o": [
+        "Une recommandation personnalisée doit porter sur l'achat, la vente, la souscription, l'échange, le remboursement, la détention ou la prise ferme d'un instrument financier particulier",
+        "Une recommandation personnalisée ne doit jamais porter sur l'exercice ou le non-exercice du droit conféré par un instrument financier particulier d'acheter, de vendre, de souscrire, d'échanger ou de rembourser un instrument financier",
+        "Une recommandation personnalisée peut être produite par un journaliste professionnel qui recommande directement une stratégie d'investissement et la diffuse publiquement"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q27",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Pour être démarcheur, il faut justifier :",
+      "o": [
+        "D'une expérience professionnelle minimum de 5 ans",
+        "D'un baccalauréat (ou diplôme équivalent) ou d'une expérience minimum de 2 ans",
+        "D'une expérience professionnelle minimum de 2 ans et d'une formation supérieure (bac +5)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q28",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le mandat délivré dans le cadre d'un démarchage bancaire et financier :",
+      "o": [
+        "Mentionne la nature des produits et services qui en sont l'objet",
+        "Peut être, ou non, nominatif",
+        "A une durée limitée à deux ans non renouvelable"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q29",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La loi prévoit des exceptions à l'application des règles concernant le démarchage bancaire et financier.",
+      "o": [
+        "Lorsqu'il s'agit d'un client pour lequel l'opération constitue une opération habituelle",
+        "Lorsqu'il s'agit d'un client \"banque de détail\"",
+        "Lorsqu'il s'agit d'un client pour lequel l'opération constitue une opération inhabituelle"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q30",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les affirmations suivantes concernant la connaissance du consommateur démarché, laquelle est exacte ?",
+      "o": [
+        "Avant de formuler une offre, le démarcheur doit s'informer sur la situation financière du consommateur démarché ainsi que sur son expérience et ses objectifs de placement ou de financement",
+        "Le démarcheur peut formuler une offre type à tous les démarchés, mais il doit vérifier avant la signature du contrat certaines informations comme la situation financière du consommateur",
+        "Avant de formuler une offre, le démarcheur doit uniquement s'informer sur la situation financière du consommateur démarché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q31",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Il y a démarchage bancaire et financier lorsqu'un contact commercial auprès d'un prospect s'exerce :",
+      "o": [
+        "Par téléphone",
+        "Par campagne publicitaire dans la presse spécialisée",
+        "Par sollicitation au sein de l'agence bancaire"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q32",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Les règles concernant le démarchage bancaire ou financier s'appliquent:",
+      "o": [
+        "Aux prises de contact avec les personnes morales dont le chiffre d'affaires est inférieur à 5 millions d'euros",
+        "Aux prises de contact avec des personnes morales portant exclusivement sur la recherche en investissements et l'analyse financière",
+        "Aux démarches effectuées dans les locaux professionnels d'une personne morale à la demande de cette dernière"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q33",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle autorité est compétente pour prononcer des sanctions disciplinaires en cas de non-respect des règles de démarchage ?",
+      "o": [
+        "Quelle que soit la nature du démarcheur, les sanctions disciplinaires sont toujours prononcées par l'ACPR",
+        "Selon la nature du démarcheur, les sanctions peuvent être prononcées par l'AMF ou par l'ACPR",
+        "Quelle que soit la nature du démarcheur, les sanctions disciplinaires sont toujours prononcées par l'AMF"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q34",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les 3 services d'investissement listés ci-dessous et proposés à des clients démarchés à leur domicile, lequel ouvre droit à un \"délai de rétractation\" ?",
+      "o": [
+        "La fourniture de conseil en investissement",
+        "Le service de gestion de portefeuille pour compte de tiers",
+        "Le service d'exécution d'ordres"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q35",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est l'obligation d'un démarcheur ?",
+      "o": [
+        "Suivre une formation obligatoire sur les produits financiers",
+        "Être titulaire d'une carte spéciale de démarchage délivrée par son établissement",
+        "Avoir une certification de conseiller en investissement financier"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q36",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Les produits dont le risque maximal n'est pas connu au moment de la souscription :",
+      "o": [
+        "Ne peuvent pas être proposés dans le cadre du démarchage",
+        "Peuvent être proposés dans le cadre du démarchage, après une mise en garde formalisée",
+        "Peuvent être proposés dans le cadre du démarchage"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q37",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'un client est démarché à son domicile, quel document d'identification le démarcheur doit-il obligatoirement lui présenter ?",
+      "o": [
+        "Un formulaire de rétractation",
+        "Sa carte de démarcheur",
+        "Un extrait de fichier de l'ORIAS"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q38",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quels acteurs peuvent pratiquer le démarchage bancaire et financier ?",
+      "o": [
+        "Les établissements bancaires ou financiers limitativement énumérés par la loi",
+        "Toutes entreprises commerciales lorsqu'elles se limitent à proposer des produits ne présentant aucun risque pour le souscripteur",
+        "Les compagnies d'assurance, uniquement pour la vente de contrats d'assurance-vie"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q39",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles obligations doivent remplir les personnes mandatées pour pratiquer des activités de démarchage financier ?",
+      "o": [
+        "Les démarcheurs financiers doivent disposer d'un agrément spécifique de l'AMF",
+        "Les démarcheurs financiers doivent pouvoir justifier d'une assurance responsabilité civile professionnelle et posséder une carte de démarchage",
+        "Les démarcheurs financiers doivent se faire enregistrer auprès de la Direction Départementale de la Protection des Populations (DDPP)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q40",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Aucun démarchage ne peut être réalisé pour la commercialisation des produits :",
+      "o": [
+        "Dont le risque maximum n'est pas connu au moment de la souscription",
+        "Dont le risque est nul",
+        "Dont le risque est supérieur au risque du marché des actions"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q41",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est le délai de rétractation dont dispose un client qui aurait signé un contrat d'ouverture de compte de dépôt à la suite d'une action de démarchage à domicile ?",
+      "o": [
+        "Sept jours",
+        "Quatorze jours",
+        "Trente jours"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q42",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est la condition d'âge requise pour être démarcheur ?",
+      "o": [
+        "Il n'y a pas de condition d'âge",
+        "Avoir 21 ans",
+        "Avoir la majorité légale"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q43",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Laquelle des situations suivantes est-elle du démarchage bancaire et financier ?",
+      "o": [
+        "Contacter des personnes, sans sollicitation préalable, par tout moyen pour leur proposer une opération financière",
+        "Proposer des instruments financiers à un prospect, dans l'agence bancaire",
+        "Contacter des personnes clientes de la banque pour faire le point sur leur situation"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q44",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "A l'égard de quels types de personnes le démarchage bancaire et financier peut-il s'exercer ?",
+      "o": [
+        "Il ne peut s'exercer qu'envers des personnes physiques, que ce soit à leur domicile ou dans l'agence bancaire",
+        "Il ne peut s'exercer qu'envers des personnes physiques et uniquement à leur domicile",
+        "Il peut s'exercer aussi bien envers des personnes physiques que des personnes morales"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q45",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "A qui incombe la charge de la preuve en cas de litige sur les informations relatives à une vente à distance de produit ou service financier ?",
+      "o": [
+        "Au vendeur",
+        "Au client",
+        "A l'AMF"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q46",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Lorsque le démarcheur est salarié d'un prestataire de services d'investissement, la durée de validité de sa carte est :",
+      "o": [
+        "De 3 ans",
+        "De 10 ans",
+        "Illimitée tant qu'il est salarié"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q47",
+      "i": 0,
+      "cat": "C",
+      "num": false,
+      "q": "Quel acteur a la responsabilité de la validation de la valeur liquidative d'un OPC ?",
+      "o": [
+        "La société de gestion",
+        "Le dépositaire",
+        "Le commissaire aux comptes"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q48",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les actions suivantes, laquelle constitue un acte de démarchage ?",
+      "o": [
+        "Le fait de distribuer, au sein d 'une agence bancaire, des documents sur un produit d'investissement",
+        "Le fait d'adresser par email une documentation sur un produit ou un service financier sur demande d'un client potentiel",
+        "Le fait de se rendre au domicile d'un particulier à sa demande en vue de conclure un accord de gestion sous mandat"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q49",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les démarches suivantes, réalisées auprès d'une PME, laquelle constitue un acte de démarchage bancaire ou financier ?",
+      "o": [
+        "Une rencontre réalisée à la demande du représentant légal dans ses bureaux",
+        "Un entretien dans une agence bancaire avec le représentant légal",
+        "Un appel téléphonique non sollicité à destination du représentant légal"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q50",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Parmi les instruments financiers suivants, lequel peut faire l'objet d'un acte de démarchage auprès d'une personne physique en vue de son acquisition ?",
+      "o": [
+        "Une part d'un organisme de titrisation",
+        "Une action d'une entreprise non admise à la négociation sur un marché réglementé",
+        "Une action d'une Société d'Investissement à Capital Variable (SICAV) luxembourgeoise autorisée à la commercialisation en France"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q51",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une personne démarchée qui exerce ensuite son droit de rétractation :",
+      "o": [
+        "Peut supporter des pénalités quels que soient les motifs invoqués",
+        "N'a pas à justifier les motifs de sa rétractation, ni à subir des pénalités",
+        "Peut supporter des pénalités si sa rétractation n'est pas suffisamment justifiée"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q52",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Si une personne démarchée pour des services bancaires ou financiers exerce son droit de rétractation :",
+      "o": [
+        "Elle doit motiver sa décision par écrit",
+        "Elle doit motiver sa décision par tous moyens",
+        "Elle n'est pas tenue de motiver sa décision"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q53",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Dans le cadre du démarchage, le délai de rétractation de 14 jours s'applique à tous les services, sauf un. Lequel ?",
+      "o": [
+        "Le conseil en investissements",
+        "La gestion de portefeuille",
+        "Le service de réception-transmission et d'exécution d'ordres"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q54",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le démarchage téléphonique d'un consommateur inscrit sur une liste d'opposition au démarchage téléphonique est :",
+      "o": [
+        "Autorisé sauf lorsqu'il s'agit de sollicitations intervenant dans le cadre de l'exécution d'un contrat en cours et ayant un rapport avec l'objet de ce contrat",
+        "Interdit sauf lorsqu'il s'agit de sollicitations intervenant dans le cadre de l'exécution d'un contrat en cours et ayant un rapport avec l'objet de ce contrat",
+        "Interdit en toute circonstance"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q55",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Une entreprise peut recourir au démarchage téléphonique :",
+      "o": [
+        "Aux jours et horaires et selon la fréquence déterminée par décret",
+        "Aux jours et horaires et selon la fréquence de son choix",
+        "Du lundi au samedi de 9h à 19h"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q56",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "En matière de démarchage bancaire, la personne démarchée dispose d'un délai de rétractation de :",
+      "o": [
+        "3 jours",
+        "30 jours",
+        "14 jours"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q57",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "La carte de démarcheur doit obligatoirement comporter :",
+      "o": [
+        "La date de délivrance de la carte",
+        "Le nom du démarcheur",
+        "Le numéro de téléphone du démarcheur"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q58",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "Le démarchage sans avoir obtenu de carte est puni, pour une personne physique, de :",
+      "o": [
+        "5 ans d'emprisonnement et 375 000 euros",
+        "6 mois d'emprisonnement et 7 500 euros d'amende",
+        "37 500 euros d'amende"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q59",
+      "i": 0,
+      "cat": "A",
+      "num": true,
+      "q": "En matière de vente à distance, le délai de rétractation est, en principe, de :",
+      "o": [
+        "5 jours",
+        "14 jours",
+        "30 jours"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q60",
+      "i": 0,
+      "cat": "A",
+      "num": false,
+      "q": "Le recueil des préférences en matière de durabilité d’un client conseillé autorise :",
+      "o": [
+        "La sélection de solutions d’investissement dont le marché cible exclut (d’ordinaire) le profil général du client",
+        "Le prestataire de service financier à proposer au client de réviser ses préférences initiales en matière de durabilité",
+        "La sélection de solutions d’investissement en dehors du profil général du client"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q61",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le dispositif de gouvernance produits (MIF 2), qui définit le marché cible positif et le marché cible négatif d'un instrument financier ?",
+      "o": [
+        "Le distributeur seul",
+        "Le producteur (puis le distributeur l'adapte à sa propre clientèle)",
+        "L'AMF lors du visa du prospectus",
+        "L'ESMA pour tous les produits vendus dans l'UE"
+      ],
+      "a": 1,
+      "e": "Le producteur définit le marché cible et le marché cible négatif ainsi qu'une stratégie de distribution cohérente ; le distributeur recueille ces informations et adapte le marché cible à sa propre clientèle (une seule évaluation s'il est à la fois producteur et distributeur)."
+    },
+    {
+      "id": "amf-m05-q62",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Selon MIF 2, le conseil en investissement peut-il être fourni de manière automatisée (robo-advisor) ?",
+      "o": [
+        "Non, il nécessite obligatoirement un entretien physique",
+        "Oui, une recommandation personnalisée peut être automatisée (robo-advisor), à condition d'être adaptée au profil et aux préférences de durabilité du client",
+        "Oui, uniquement pour les clients professionnels",
+        "Non, sauf pour les produits monétaires"
+      ],
+      "a": 1,
+      "e": "Le conseil en investissement (recommandation personnalisée sur un instrument financier) peut être automatisé (robo-advisor) dès lors qu'il reste adapté au profil et aux préférences de durabilité du client."
+    },
+    {
+      "id": "amf-m05-q63",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Comment et quand les coûts et frais liés à un service d'investissement suivi doivent-ils être communiqués au client sous MIF 2 ?",
+      "o": [
+        "Uniquement en pourcentage, après l'exécution",
+        "Communiqués avant l'opération en euros (avec détail par poste sur demande), puis rappelés au moins une fois par an",
+        "Uniquement sur demande écrite du client",
+        "Uniquement lors de la clôture du compte"
+      ],
+      "a": 1,
+      "e": "Les coûts et frais doivent être communiqués avant l'opération en euros (détail par poste sur demande) et rappelés au moins une fois par an dans le cadre d'un service suivi."
+    },
+    {
+      "id": "amf-m05-q64",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les règles en matière de communication à caractère précontractuel ?",
+      "o": [
+        "Les communications à caractère promotionnel ne doivent pas être clairement identifiables dans les communications précontractuelles",
+        "Les communications précontractuelles sont facultatives et laissées à l'appréciation du prestataire de services d'investissement",
+        "Les communications précontractuelles doivent permettre au client d'apprécier les risques des services ou instruments financiers proposés"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q65",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Un service de conseil en investissement :",
+      "o": [
+        "Peut être fourni par un système automatisé",
+        "Ne peut être fourni au téléphone",
+        "Doit être obligatoirement fourni suite à un contact de visu avec un collaborateur du PSI"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q66",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Les documents commerciaux faisant la promotion des produits financiers :",
+      "o": [
+        "Doivent délivrer une information claire, exacte et non trompeuse",
+        "Ne sont pas encadrés, car le PSI doit remettre également au client le document d'information clé sur le produit",
+        "Doivent respecter une maquette très stricte avec un contenu-type et un nombre de pages maximum"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q67",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Selon la réglementation MIF2, lorsqu'un distributeur décide de commercialiser un instrument financier auprès de sa clientèle, il doit :",
+      "o": [
+        "Attendre que ses clients se manifestent avant de leur parler de cet instrument financier",
+        "Proposer cet instrument financier à tous ses clients sans aucune distinction",
+        "Définir un marché cible pour ne proposer l'instrument financier qu'à certains clients"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q68",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le cadre de la remise d'un support d'information aux clients, certaines des informations ci-dessous doivent être présentes lesquelles ?",
+      "o": [
+        "Les coûts et frais liés à la souscription",
+        "Le nom du Directeur financier du prestataire de services d'investissement",
+        "La rentabilité certaine sur 12 et 24 mois"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q69",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Le conseiller en investissement doit communiquer les coûts et frais liés d'une opération envisagée par l'épargnant avant le déclenchement de celle-ci. Ces frais sont présentés :",
+      "o": [
+        "En euros uniquement",
+        "En euros et, si le client le demande, sous forme d'une ventilation par poste",
+        "Sous forme de ventilation par poste uniquement"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q70",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "Quand un épargnant souscrit un service comme la gestion de son portefeuille auprès d'un prestataire, l'information concernant les coûts et frais liés est à donner :",
+      "o": [
+        "A l'achat et à la clôture de la prestation",
+        "Uniquement à l'achat de la prestation",
+        "Régulièrement et au moins une fois par an"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q71",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "La directive européenne sur les marchés d'instruments financiers 2 (MIF 2) :",
+      "o": [
+        "Impose aux producteurs de produits financiers de déterminer un marché cible, avec une stratégie de distribution compatible avec ce dernier",
+        "Permet aux commercialisateurs d'étendre librement le marché cible défini par les producteurs dès que des opportunités se présentent",
+        "Détermine dorénavant le marché cible associé à chaque nature de produits financiers"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q72",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'il recommande des produits financiers, le conseiller :",
+      "o": [
+        "Doit proposer les mêmes produits quels que soient les clients",
+        "Doit proposer des produits en adéquation avec le profil de chaque client",
+        "Doit imposer à ses clients de souscrire à des produits financiers\"sans risque\""
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q73",
+      "i": 1,
+      "cat": "C",
+      "num": false,
+      "q": "L'objectif du règlement PRIIPs (produits d'investissement packagés de détail et fondés sur l'assurance) est :",
+      "o": [
+        "De favoriser l'investissement dans les fonds en euros",
+        "D'interdire la commercialisation de produits risqués aux clients non professionnels",
+        "De faciliter la compréhension des caractéristiques des produits par les clients non professionnels et leur comparaison par la mise en place d'un document d'information standardisé"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q74",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la gouvernance des instruments financiers, qui doit définir le marché cible ?",
+      "o": [
+        "Le client",
+        "L'Autorité des Marchés Financiers",
+        "L'entreprise d'investissement"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q75",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsqu'une entreprise d'investissement agit à la fois en tant que producteur et distributeur :",
+      "o": [
+        "Aucune évaluation du marché cible n'est requise",
+        "Deux évaluations du marché cible sont requises en tant que producteur et distributeur",
+        "Une seule évaluation du marché cible est requise"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q76",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Dans le cadre de la vente de produits et services financiers, la réglementation prévoit que des documents d'information soient fournis :",
+      "o": [
+        "Après la souscription",
+        "Au plus tard un jour franc après la souscription",
+        "Avant la souscription"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q77",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Lorsque qu'un producteur d'instruments financiers définit le marché cible vers lequel les produits financiers doivent être orientés, il définit également :",
+      "o": [
+        "Un marché cible négatif identifiant les clients vers lesquels il ne faut pas proposer ces produits",
+        "Un marché super-cible identifiant les clients qui doivent souscrire à ces produits",
+        "Un marché anti-cible correspondant aux personnes qui ont l'interdiction de souscrire ces produits pour des raisons de réglementation sur les abus de marché"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q78",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de définition du marché cible, quel comportement le distributeur d'instruments financiers doit-il adopter ?",
+      "o": [
+        "Il doit définir son propre Marché Cible sans prendre en compte les préconisations du producteur",
+        "Il doit adapter les préconisations du producteur sur le marché cible par rapport à la réalité de sa clientèle",
+        "Il n'a pas d'obligation particulière tant que la définition du Marché Cible est communiquée aux prospects et clients avant leur souscription"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q79",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Une obligation structurée est destinée à être commercialisée auprès de toutes les catégories de clients, professionnels et non-professionnels. Son producteur doit-il définir un marché cible ?",
+      "o": [
+        "Il doit uniquement communiquer un marché cible dit \"blanc\" précisant que le produit peut convenir à tous types de clients aux distributeurs qui calibreront eux-mêmes leur ciblage commercial",
+        "Pour les obligations structurées, il n 'y a pas de marché cible à définir puisque leur Document d'Information Clé (DIC) est suffisamment explicite sur les critères de choix",
+        "C'est impératif car le marché cible ne se limite pas à la catégorie de clients mais précise les besoins, les profils et les objectifs des clients auxquels est destinée l'obligation"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q80",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "D’après les exigences en matière de « gouvernance des produits » au titre de la directive MIF2, la définition du marché cible :",
+      "o": [
+        "Doit inclure uniquement des critères financiers",
+        "Ne peut en aucun cas inclure l'âge",
+        "Peut inclure l’âge, tout en tenant compte des autres critères pertinents"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q81",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "En matière de commercialisation de produits financiers à des personnes âgées vulnérables, les mesures de vigilance renforcée peuvent prévoir :",
+      "o": [
+        "Une procédure d'examen systématique des souscriptions, désinvestissements et arbitrages au-delà d'un âge de référence défini en interne",
+        "La saisine obligatoire d'un juge des tutelles pour approuver leurs opérations",
+        "L'interdiction totale faite aux clients d'effectuer toutes ces opérations au-delà de cet âge de référence"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q82",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le distributeur d'un instrument financier obtient du producteur des informations nécessaires à la compréhension et la connaissance de l'instrument financier qu'il a l'intention de recommander ou vendre afin que la distribution soit conforme :",
+      "o": [
+        "Aux intérêts du producteur",
+        "Aux besoins, caractéristiques et objectifs du marché cible défini",
+        "Au bon fonctionnement du marché financier"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q83",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le conseil en investissement est le fait de fournir des recommandations personnalisées à un tiers :",
+      "o": [
+        "A l'initiative de l'entreprise qui fournit le conseil uniquement",
+        "A sa demande exclusivement",
+        "Soit à sa demande, soit à l'initiative de l'entreprise qui fournit le conseil"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q84",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Le service de conseil en investissement consiste à fournir à un client :",
+      "o": [
+        "Des recommandations personnalisées relatives à une ou plusieurs transactions portant sur des instruments financiers",
+        "Des conseils sur le fonctionnement des marchés financiers",
+        "Des conseils d’ordre général concernant un type d’instrument financier"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q85",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "L'intermédiaire en biens divers doit :",
+      "o": [
+        "Agir dans l'intérêt exclusif des investisseurs",
+        "Agir dans l'intérêt exclusif du marché",
+        "Agir dans son propre intérêt"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q86",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quel est l'un des objectifs prioritaires de l'ESMA dans ses recommandations sur les investissements proposés sur les réseaux sociaux ?",
+      "o": [
+        "Diminuer les frais de transactions",
+        "Limiter au maximum le risque d'induire en erreur les investisseurs",
+        "Supprimer le démarchage via internet"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q87",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelles sont les sanctions applicables en cas de non respect des recommandations ESMA d'investissement sur les réseaux sociaux?",
+      "o": [
+        "Des sanctions pécuniaires et/ou des procédures judiciaires",
+        "Uniquement des sanctions administratives",
+        "Il n'y a pas de sanctions"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q88",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle obligation s’applique à la publicité et au parrainage sur les crypto-actifs ?",
+      "o": [
+        "Les messages publicitaires doivent être compréhensibles, ne pas induire en erreur et, les éventuels parrainages doivent être clairement indiqués",
+        "Les parrainages sont interdits",
+        "La publicité peut contenir des messages incitatifs, sans obligation de transparence, puisqu'ils ne s'agit pas d'instruments financiers"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q89",
+      "i": 1,
+      "cat": "A",
+      "num": false,
+      "q": "Quelle est l’une des principales obligations d’un distributeur de certificats à gestion active ou actively managed certificates (AMC) vis-à-vis de ses clients non professionnels ?",
+      "o": [
+        "Évaluer l’adéquation de l’AMC au profil du client et lui fournir une information claire",
+        "Envoyer un simple récapitulatif annuel de l’investissement",
+        "Demander au client de procéder à son auto-évaluation"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q90",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle est la nature juridique du Document d'informations clés (DIC / PRIIPs) et quand doit-il être remis ?",
+      "o": [
+        "Un document publicitaire remis après la souscription",
+        "Un document précontractuel (non publicitaire), approuvé par l'AMF et remis obligatoirement avant la souscription",
+        "Un rapport annuel réservé aux clients professionnels",
+        "Un document facultatif si le client consulte le site internet du fonds"
+      ],
+      "a": 1,
+      "e": "Le DIC (un par catégorie de parts) est un document précontractuel — et non publicitaire — destiné à aider les non-professionnels à comprendre et comparer les produits ; il doit être remis avant la souscription."
+    },
+    {
+      "id": "amf-m05-q91",
+      "i": 2,
+      "cat": "C",
+      "num": true,
+      "q": "Dans un DIC (PRIIPs), sur quelle échelle figure l'indicateur synthétique de risque et combien de scénarios de performance sont présentés ?",
+      "o": [
+        "Échelle de 1 à 5 ; 3 scénarios de performance",
+        "Échelle de 1 à 7 (1 = risque et rendement potentiel les plus faibles) ; 4 scénarios (favorable, intermédiaire, défavorable, de tensions)",
+        "Échelle de 1 à 10 ; 2 scénarios (haussier et baissier)",
+        "Échelle de A à G ; 5 scénarios"
+      ],
+      "a": 1,
+      "e": "Le DIC comporte un indicateur de risque de 1 à 7 et 4 scénarios de performance : favorable, intermédiaire, défavorable et de tensions."
+    },
+    {
+      "id": "amf-m05-q92",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quelle autorité fixe les principes comptables applicables aux OPC en France ?",
+      "o": [
+        "L'Autorité des normes comptables (ANC)",
+        "L'ACPR",
+        "L'ORIAS",
+        "La Banque de France"
+      ],
+      "a": 0,
+      "e": "Les principes comptables applicables aux OPC sont fixés par l'Autorité des normes comptables (ANC), tandis que la valeur liquidative (actif net ÷ nombre de parts) est validée par la SGP."
+    },
+    {
+      "id": "amf-m05-q93",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le document d'information clé (DIC) établi par les SICAV et sociétés de gestion pour chacun des OPCVM gérés :",
+      "o": [
+        "Doit être fourni aux investisseurs uniquement s'ils en font la demande expresse",
+        "Ne doit jamais être fourni aux investisseurs car il s'agit d'un document interne couvert par le secret professionnel",
+        "Doit être fourni aux investisseurs préalablement à la souscription"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q94",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Qu'est-ce que le DIC - document d'informations clés ?",
+      "o": [
+        "Un document pré-contractuel qui doit être remis à l'investisseur préalablement à sa souscription",
+        "Le document descriptif d'un OPCVM produit par l'AMF",
+        "Un document promotionnel simple remis aux investisseurs potentiels"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q95",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Les catégories d'actifs dans lesquels l'OPCVM est habilité à investir :",
+      "o": [
+        "Doivent être portées à la connaissance des investisseurs uniquement s'ils en font la demande expresse",
+        "Ne doivent pas être portées à la connaissance des investisseurs car cette information relève du secret des affaires",
+        "Doivent être précisées dans le prospectus"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q96",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le document d'informations clés (DIC) d'un produit d'investissement proposé à un client non professionnel (ex : parts ou actions d'OPCVM), l'affichage du niveau de risque est :",
+      "o": [
+        "Obligatoire et présenté sous forme d'un indicateur synthétique de risque, selon une échelle allant de 1 à 7",
+        "Facultatif, à la discrétion du producteur",
+        "Obligatoire seulement si le produit existe depuis plus de 5 ans"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q97",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le document d'informations clés (DIC) doit être approuvé par :",
+      "o": [
+        "L'Autorité de contrôle prudentiel et de résolution (ACPR)",
+        "L'Autorité des marchés financiers (AMF)",
+        "La Fédération bancaire française (FBF)"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q98",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quelles informations une société de gestion de portefeuille doit-elle obligatoirement fournir lors de la commercialisation d'un OPC à travers le DIC (document d'informations clés) ?",
+      "o": [
+        "Le montant des dividendes, intérêts et droits, à venir",
+        "L'ensemble des frais exprimés en pourcentage et en euros",
+        "Une comparaison de la performance avec deux autres fonds similaires"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q99",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "L'information précontractuelle remise au client non professionnel avant la souscription d'un produit d'investissement (ex : parts ou actions d'OPCVM) comprend :",
+      "o": [
+        "Obligatoirement le prospectus, sachant que le DIC peut lui être remis sur simple demande",
+        "Obligatoirement deux documents : le document d'informations clés (DIC) et le prospectus du produit",
+        "Obligatoirement le DIC, sachant que le prospectus peut lui être remis sur simple demande"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q100",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Parmi les affirmations suivantes relatives au document d'informations clés (DIC) d'un OPCVM, laquelle est correcte ?",
+      "o": [
+        "Il ne comprend pas de déclaration relative à la politique de rémunération",
+        "Il est rédigé dans un langage technique",
+        "Il contient des informations correctes, claires et non trompeuses"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q101",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quel organisme élabore les principes comptables d'évaluation des actifs des OPCVM ?",
+      "o": [
+        "Le conseil d'administration ou le directoire de l'OPCVM",
+        "L'AMF",
+        "L'Autorité des normes comptables (ANC), dans le plan comptable OPC"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q102",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le cadre de la réglementation européenne PRIIPS (Packaged Retail Investment and Insurance-based Products), relative à la commercialisation des produits dit d'investissement packagés de détail et fondés sur l'assurance, le document d'informations clés (DIC) doit être remis à tout acheteur :",
+      "o": [
+        "D'actions",
+        "D'obligations à formule",
+        "D'obligations"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q103",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le cadre de la réglementation européenne PRIIPS (Packaged Retail Investment and Insurance-based Products), le document d'informations clés (DIC) :",
+      "o": [
+        "N'est pas un document publicitaire",
+        "Est un document publicitaire gratuit",
+        "Est un document publicitaire payant"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q104",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Dans le document d'Informations clés (DIC) encadré par le règlement PRIIPs (produits d'investissement packagés de détail et fondés sur l'assurance), les scénarios de performances futures sont, sauf cas particulier, au nombre de :",
+      "o": [
+        "Quatre (scénarios favorable, intermédiaire, défavorable et de tensions)",
+        "Trois (scénarios positif, neutre et négatif)",
+        "Sept (scénarios correspondant aux niveaux de risques de 1 à 7)"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q105",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le document d'informations clés (DIC) d'un produit d'investissement (ex : parts ou actions d'OPCVM) proposé à un client non professionnel :",
+      "o": [
+        "Comporte des informations sur l'incidence des coûts totaux sur le rendement du produit, ceci pour différentes périodes de détention",
+        "Ne traite pas des coûts, ceux-ci figurant dans les dispositions tarifaires du commercialisateur diffusés sur internet",
+        "Ne mentionne que les droits d'entrée et les droits de sortie, les frais courants étant difficiles à estimer"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q106",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Comment s'appelle le document d'information précontractuelle pour les OPCVM ?",
+      "o": [
+        "Le Document d'information des actionnaires",
+        "Le Prospectus",
+        "Le Document d'informations clés"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q107",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "L'affichage du niveau de risque et de rendement d'un produit dans le Document d'informations clés (DIC) est présenté :",
+      "o": [
+        "Sur une échelle allant de 1 à 7",
+        "Sur une échelle allant de 1 à 10",
+        "Sur une échelle allant de 1 à 5"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q108",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Combien de scénarios de performances figurent dans un document d'informations clés (DIC) ?",
+      "o": [
+        "Trois scénarios de performances",
+        "Deux scénarios de performances",
+        "Quatre scénarios de performances"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q109",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quel document d'information doit-on obligatoirement remettre à un souscripteur d'OPC ?",
+      "o": [
+        "Le document d'informations clés de l'OPC (DIC)",
+        "Le document d'information détaillé de l'OPC",
+        "Le rapport annuel de la société de gestion"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q110",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Que recouvrent les frais courants d'un OPC ?",
+      "o": [
+        "Les frais de négociation du portefeuille",
+        "L’ensemble des frais de fonctionnement et de gestion facturés à l’OPC net de rétrocessions",
+        "Les commissions de souscription et de sortie de l'OPC"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q111",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "La valeur liquidative d'un OPCVM est égale :",
+      "o": [
+        "Au capital initial de l'OPCVM divisé par le nombre d'actions ou de parts initiales",
+        "A l'actif net de l'OPCVM divisé par le nombre de parts ou d'actions existantes",
+        "Au capital initial de l'OPCVM divisé par le nombre d'actions ou de parts existantes"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q112",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Quels sont les produits concernés par le DIC (Document d'Informations Clés) ?",
+      "o": [
+        "Le DIC est obligatoire pour les fonds d'investissement commercialisés au sein de tous les pays membres de l'OCDE (Organisation de Coopération et de Développement Économiques) non européens",
+        "Le DIC est obligatoire pour tous les fonds d'investissement commercialisés en Union européenne",
+        "Le DIC est uniquement obligatoire pour les fonds d'investissement commercialisés en France"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q113",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Comment est symbolisé le profil de risque et de rendement des OPCVM dans le document d’informations clés (DIC) ?",
+      "o": [
+        "Par une échelle allant de 1 à 10, le niveau 1 correspondant aux niveaux de risque et de performance potentielle les plus faibles",
+        "Par une échelle allant de 1 à 5, le niveau 5 correspondant aux niveaux de risque et de performance potentielle les plus faibles",
+        "Par une échelle allant de 1 à 7, le niveau 1 correspondant aux niveaux de risque et de performance potentielle les plus faibles"
+      ],
+      "a": 2,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q114",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Lorsqu’un OPCVM ou un FIA se compose de plusieurs catégories de parts ou d’actions, le document d’informations clés doit être produit pour :",
+      "o": [
+        "Chacune de ces catégories de parts ou d’actions",
+        "La société de gestion est libre de choisir un document reprenant l'ensemble des catégories ou par catégorie",
+        "L'ensemble des catégories d'actions ou de parts"
+      ],
+      "a": 0,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q115",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le Document d'informations clés (DIC) est communiqué :",
+      "o": [
+        "Aux investisseurs après la souscription",
+        "Aux investisseurs préalablement à la souscription",
+        "Aux seuls investisseurs qui le requièrent"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q116",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le DIC est l’acronyme de :",
+      "o": [
+        "Document d’information pour le conseil",
+        "Document d’informations clés",
+        "Document international du conseiller"
+      ],
+      "a": 1,
+      "e": ""
+    },
+    {
+      "id": "amf-m05-q117",
+      "i": 2,
+      "cat": "C",
+      "num": false,
+      "q": "Le DIC (Document d'Informations Clés) est obligatoire pour :",
+      "o": [
+        "Tous les OPCVM commercialisés en Europe",
+        "Tous les fonds d’investissement commercialisés dans le monde",
+        "Les seuls OPCVM commercialisés en France"
+      ],
+      "a": 0,
+      "e": ""
+    }
+  ],
+  "formulas": []
+}

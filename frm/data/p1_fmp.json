@@ -1,0 +1,296 @@
+{
+  "number": 3,
+  "part": 1,
+  "session": 1,
+  "shortCode": "FMP",
+  "name": "Financial Markets and Products",
+  "weightLabel": "30 % (Part I)",
+  "weightMid": 30,
+  "sectionsRef": "FMP 2–20",
+  "summary": "Couverture par futures (hedge ratio optimal), marché FX (CIRP), pricing forwards/commodités, options & parité Put-Call, MBS (CPR/SMM) et swaps de taux.",
+  "syntheses": [
+    {
+      "title": "Couverture par futures, forwards financiers et matières premières (FMP 8–11)",
+      "summary": "Le hedge ratio de variance minimale minimise le risque de base ; le pricing des forwards repose sur le coût de portage (taux, dividendes, stockage et convenience yield).",
+      "points": [
+        "Ratio de couverture optimal : h* = ρ × (σ_S / σ_F). Pour couvrir un portefeuille actions avec des futures sur indice, ajuster par le bêta : N* = (β_T − β_P) × (V_P / V_F).",
+        "Change à terme (CIRP) : F₀ = S₀ × e^{(r_dom − r_for)T} (en composition continue) ou S₀(1+r_P)/(1+r_B).",
+        "Matières premières : F₀ = S₀ e^{(r + u − y)T} où u = coût de stockage et y = convenience yield."
+      ]
+    },
+    {
+      "title": "Options, MBS (remboursement anticipé) et Swaps de taux (FMP 12–20)",
+      "summary": "Les options européennes obéissent à la parité Put-Call ; les MBS subissent le risque de remboursement anticipé (CPR/SMM) et les swaps se valorisent comme deux obligations.",
+      "points": [
+        "Parité Put-Call continue : c + K e^{−rT} = p + S₀ e^{−qT}.",
+        "MBS : SMM = 1 − (1 − CPR)^{1/12} ; une baisse des taux accélère les refinancements (risque de contraction).",
+        "Swap de taux payeur fixe : V_swap = B_fl − B_fix (et inversement pour le receveur fixe)."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-fmp-hedge",
+      "name": "Ratio de couverture de variance minimale (FMP 8)",
+      "latex": "h^* = \\rho_{S,F}\\,\\frac{\\sigma_S}{\\sigma_F}, \\qquad N^* = h^*\\,\\frac{Q_A}{Q_F} \\;\\;\\Big(\\text{Actions : } N^* = (\\beta^* - \\beta_P)\\frac{V_P}{V_F}\\Big)",
+      "example": {
+        "given": "ρ = 0,80, σ_S = 20 %, σ_F = 25 %",
+        "result": "h* = 0,80 × (20/25) = 0,64."
+      },
+      "qcmIds": [
+        "frm-fmp-q1"
+      ],
+      "vars": [
+        {
+          "sym": "\\rho_{S,F}",
+          "desc": "Corrélation entre variations du spot et du future"
+        },
+        {
+          "sym": "Q_A / Q_F",
+          "desc": "Quantité à couvrir / taille d'un contrat future"
+        }
+      ],
+      "tag": "Part I · FMP"
+    },
+    {
+      "id": "frm-fmp-cirp",
+      "name": "Forward FX — Parité des taux couverte (FMP 9)",
+      "latex": "F_0 = S_0\\,e^{(r_{\\text{quote}} - r_{\\text{base}})T} \\quad \\text{ou} \\quad F_0 = S_0\\,\\frac{1 + r_{\\text{quote}} T}{1 + r_{\\text{base}} T}",
+      "example": {
+        "given": "S₀ = 1,10 USD/EUR, r_USD = 5 %, r_EUR = 2 %, T = 1",
+        "result": "F₀ ≈ 1,10 × e^{0,03} = 1,1335 USD/EUR."
+      },
+      "qcmIds": [
+        "frm-fmp-q2"
+      ],
+      "vars": [
+        {
+          "sym": "r_{\\text{quote}}",
+          "desc": "Taux sans risque de la devise de cotation (numérateur)"
+        },
+        {
+          "sym": "r_{\\text{base}}",
+          "desc": "Taux sans risque de la devise de base (dénominateur)"
+        }
+      ],
+      "tag": "Part I · FMP"
+    },
+    {
+      "id": "frm-fmp-fwd",
+      "name": "Prix Forward — Actifs financiers & Commodités (FMP 10–11)",
+      "latex": "F_0 = S_0\\,e^{(r - q)T} \\qquad \\text{Commodité : } F_0 = S_0\\,e^{(r + u - y)T}",
+      "example": {
+        "given": "S₀ = 100 €, r = 5 %, q = 2 %, T = 1 an",
+        "result": "F₀ = 100 × e^{0,03} = 103,05 €."
+      },
+      "qcmIds": [
+        "frm-fmp-q3"
+      ],
+      "vars": [
+        {
+          "sym": "q",
+          "desc": "Taux de dividende continu (ou rendement de portage)"
+        },
+        {
+          "sym": "u,\\, y",
+          "desc": "Coût de stockage continu u et convenience yield y"
+        }
+      ],
+      "tag": "Part I · FMP"
+    },
+    {
+      "id": "frm-fmp-pcp",
+      "name": "Parité Put-Call européenne continue (FMP 13)",
+      "latex": "c + K e^{-rT} = p + S_0 e^{-qT}",
+      "example": {
+        "given": "S₀ = 50, K e^{−rT} = 48, q = 0, c = 6",
+        "result": "p = 6 + 48 − 50 = 4 €."
+      },
+      "qcmIds": [
+        "frm-fmp-q4"
+      ],
+      "vars": [
+        {
+          "sym": "c,\\, p",
+          "desc": "Primes du Call et du Put européens de même strike K et échéance T"
+        },
+        {
+          "sym": "S_0 e^{-qT}",
+          "desc": "Prix spot ajusté de la valeur actuelle des dividendes"
+        }
+      ],
+      "tag": "Part I · FMP"
+    },
+    {
+      "id": "frm-fmp-mbs",
+      "name": "MBS : Conversion CPR en SMM (FMP 18)",
+      "latex": "\\text{SMM} = 1 - (1 - \\text{CPR})^{1/12}",
+      "example": {
+        "given": "CPR = 6 % (100 % PSA à partir du mois 30)",
+        "result": "SMM = 1 − (0,94)^{1/12} = 0,5143 % par mois."
+      },
+      "qcmIds": [
+        "frm-fmp-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{CPR}",
+          "desc": "Conditional Prepayment Rate (taux annuel de remboursement anticipé)"
+        },
+        {
+          "sym": "\\text{SMM}",
+          "desc": "Single Monthly Mortality (taux mensuel équivalent)"
+        }
+      ],
+      "tag": "Part I · FMP"
+    },
+    {
+      "id": "frm-fmp-swap",
+      "name": "Valorisation d'un Swap de taux (FMP 20)",
+      "latex": "V_{\\text{payeur fixe}} = B_{\\text{fl}} - B_{\\text{fix}}, \\qquad V_{\\text{receveur fixe}} = B_{\\text{fix}} - B_{\\text{fl}}",
+      "example": {
+        "given": "Si les taux montent après l'initiation, B_fix baisse",
+        "result": "le payeur fixe gagne (V_payeur > 0)."
+      },
+      "qcmIds": [
+        "frm-fmp-q3"
+      ],
+      "vars": [
+        {
+          "sym": "B_{\\text{fix}}",
+          "desc": "Valeur actuelle de la jambe fixe (coupons fixes + nominal)"
+        },
+        {
+          "sym": "B_{\\text{fl}}",
+          "desc": "Valeur actuelle de la jambe variable (= pair juste après un reset)"
+        }
+      ],
+      "tag": "Part I · FMP"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-fmp-fc1",
+      "hasNum": false,
+      "question": "Comment ajuste-t-on le bêta d'un portefeuille actions de β_P à β* avec des futures sur indice ?",
+      "answer": "N* = (β* − β_P) × (V_P / V_F). Si β* < β_P (réduction de bêta), N* est négatif → vendre des contrats futures.",
+      "clues": [
+        "V_F = prix future × multiplicateur."
+      ]
+    },
+    {
+      "id": "frm-fmp-fc2",
+      "hasNum": false,
+      "question": "Qu'est-ce que le convenience yield (y) sur une matière première ?",
+      "answer": "L'avantage implicite lié à la détention physique immédiate de la matière (éviter une rupture de stock ou profiter d'une pénurie locale) ; il réduit le prix forward.",
+      "clues": [
+        "Explique la backwardation (F < S)."
+      ]
+    },
+    {
+      "id": "frm-fmp-fc3",
+      "hasNum": true,
+      "question": "Comment convertit-on un CPR annuel en SMM mensuel pour un MBS ?",
+      "answer": "SMM = 1 − (1 − CPR)^{1/12} (composition géométrique, jamais simplement CPR / 12).",
+      "clues": [
+        "Racine douzième de (1 − CPR)."
+      ]
+    },
+    {
+      "id": "frm-fmp-fc4",
+      "hasNum": false,
+      "question": "Un payeur taux fixe sur un swap de taux gagne-t-il ou perd-il quand les taux d'intérêt montent ?",
+      "answer": "Il gagne : V_payeur = B_fl − B_fix augmente car la valeur de l'obligation fixe B_fix (qu'il doit payer) diminue lorsque les taux montent.",
+      "clues": [
+        "Payeur fixe = Short obligation fixe."
+      ]
+    },
+    {
+      "id": "frm-fmp-fc5",
+      "hasNum": false,
+      "question": "Quelle est la valeur intrinsèque minimale d'un call européen sans dividende ?",
+      "answer": "max(0, S₀ − K e^{−rT}). On n'exerce jamais prématurément un call américain sur action sans dividende car sa valeur marché dépasse toujours S₀ − K.",
+      "clues": [
+        "Actualiser le strike K."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-fmp-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Une compagnie aérienne couvre du kérosène (σ_S = 20 %) avec des futures fioul (σ_F = 25 %, ρ = 0,80). Quel est le ratio de couverture optimal h* ?",
+      "o": [
+        "0,50",
+        "0,64",
+        "0,80",
+        "1,00"
+      ],
+      "a": 1,
+      "hint": "h* = ρ × (σ_S / σ_F).",
+      "e": "h* = 0,80 × (0,20 / 0,25) = 0,64."
+    },
+    {
+      "id": "frm-fmp-q2",
+      "diff": "E",
+      "num": false,
+      "q": "Si le taux sans risque en USD (5 %) dépasse celui en EUR (2 %), alors selon la parité des taux couverte (CIRP) :",
+      "o": [
+        "L'USD cote en report (forward premium) contre l'EUR",
+        "L'USD cote en déport (forward discount) contre l'EUR",
+        "Le taux forward égale forcément le taux spot",
+        "Un arbitrage sans risque est garanti"
+      ],
+      "a": 1,
+      "hint": "Taux fort = forward discount pour empêcher l'arbitrage.",
+      "e": "La devise offrant le taux le plus élevé (USD) cote en déport à terme d'environ 3 % face à l'EUR."
+    },
+    {
+      "id": "frm-fmp-q3",
+      "diff": "M",
+      "num": true,
+      "q": "Une action cote S₀ = 100 €, r = 5 % continu et rendement de dividende q = 2 % continu. Quel est le prix forward à 1 an ?",
+      "o": [
+        "102,02 €",
+        "103,05 €",
+        "105,13 €",
+        "107,25 €"
+      ],
+      "a": 1,
+      "hint": "F₀ = S₀ · e^{(r − q)T}.",
+      "e": "F₀ = 100 × e^{0,05 − 0,02} = 100 × e^{0,03} ≈ 103,05 €."
+    },
+    {
+      "id": "frm-fmp-q4",
+      "diff": "E",
+      "num": true,
+      "q": "Pour une action sans dividende à 50 €, K e^{−rT} = 48 € et un call européen vaut 6 €. Quel est le prix sans arbitrage du put européen de mêmes caractéristiques ?",
+      "o": [
+        "2 €",
+        "4 €",
+        "6 €",
+        "8 €"
+      ],
+      "a": 1,
+      "hint": "p = c + K e^{−rT} − S₀.",
+      "e": "p = 6 + 48 − 50 = 4 €."
+    },
+    {
+      "id": "frm-fmp-q5",
+      "diff": "M",
+      "num": true,
+      "q": "Un pool MBS présente un CPR annuel de 6 %. Quel est le taux mensuel SMM correspondant ?",
+      "o": [
+        "0,5000 %",
+        "0,5143 %",
+        "0,6000 %",
+        "0,4850 %"
+      ],
+      "a": 1,
+      "hint": "SMM = 1 − (1 − 0,06)^{1/12}.",
+      "e": "SMM = 1 − (0,94)^{1/12} ≈ 0,005143 = 0,5143 %."
+    }
+  ],
+  "index": 2
+}

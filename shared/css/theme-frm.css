@@ -1,0 +1,98 @@
+/* ============================================================
+   finance-prep · shared/css/theme-frm.css
+   Identité visuelle dédiée FRM® Part I & II (2026) :
+   "Risk Desk Crimson & Slate"
+   - Palette : Carmin quantitatif (#9f1239 / #fb7185) + Ardoise acier (#334155 / #94a3b8)
+   - Typo : Space Grotesk (titres techniques) + Inter + JetBrains Mono
+   - Géométrie : Angles techniques nets (4px), liséré carmin supérieur, badge part I/II
+   ============================================================ */
+
+html[data-platform="frm"] {
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --card-radius: 4px;
+  --btn-radius: 4px;
+  --card-accent-width: 3px;
+}
+
+html[data-platform="frm"][data-theme="light"] {
+  --bg: #f6f6f7;
+  --card: #ffffff;
+  --sidebar: #fcfcfd;
+  --border: #dfe2e8;
+  --fg: #14171f;
+  --muted: #586070;
+  --primary: #9f1239;
+  --primary-fg: #ffffff;
+  --accent-2: #334155;
+  --link: #9f1239;
+  --success: #15803d;
+  --warning: #b45309;
+  --error: #be123c;
+}
+
+html[data-platform="frm"][data-theme="dark"] {
+  --bg: #0c0e13;
+  --card: #141720;
+  --sidebar: #10131a;
+  --border: #272c3a;
+  --fg: #eef1f6;
+  --muted: #96a0b5;
+  --primary: #fb7185;
+  --primary-fg: #14070b;
+  --accent-2: #94a3b8;
+  --link: #fda4af;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --error: #fb7185;
+}
+
+/* FRM signature geometry & technical desk touches */
+html[data-platform="frm"] .fp-card {
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.06);
+}
+
+html[data-platform="frm"] .fp-card-accent {
+  border-left: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+}
+
+html[data-platform="frm"] .fp-emblem {
+  border-radius: 4px;
+  background: linear-gradient(135deg, #881337, #be123c);
+  color: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+html[data-platform="frm"][data-theme="dark"] .fp-emblem {
+  background: linear-gradient(135deg, #be123c, #fb7185);
+  color: #14070b;
+}
+
+html[data-platform="frm"] .fp-nav-btn {
+  border-radius: 4px;
+}
+
+html[data-platform="frm"] .fp-nav-btn.is-active {
+  background: color-mix(in srgb, var(--primary) 12%, transparent);
+  border-left: 3px solid var(--primary);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+html[data-platform="frm"] .fp-h1,
+html[data-platform="frm"] .fp-h2,
+html[data-platform="frm"] .fp-h3 {
+  letter-spacing: -0.025em;
+}
+
+html[data-platform="frm"] .frm-domain-card {
+  border-top: 2px solid var(--border);
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+html[data-platform="frm"] .frm-domain-card:hover {
+  border-top-color: var(--primary);
+  transform: translateY(-2px);
+}

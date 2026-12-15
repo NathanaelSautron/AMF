@@ -1,0 +1,812 @@
+{
+  "id": "t02-quant",
+  "index": 1,
+  "number": 2,
+  "name": "Quantitative Methods",
+  "session": 1,
+  "weightLabel": "11–14 %",
+  "weightMid": 12.5,
+  "tabs": [
+    "synthesis",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Valeur temps de l'argent (TVM), taux effectifs, statistiques descriptives, probabilités, Bayes, tests d'hypothèses, régression linéaire et bases de data science financière (poids relevé en 2027).",
+  "los": [
+    "Calculer et interpréter les taux équivalents (EAR), la capitalisation continue, la VAN (NPV) et le TRI (IRR).",
+    "Mesurer la tendance centrale, la dispersion, l'asymétrie (skewness) et l'aplatissement (kurtosis) d'une distribution de rendements.",
+    "Appliquer la formule de Bayes, la loi normale et les intervalles de confiance.",
+    "Conduire un test d'hypothèse (erreurs de Type I et II, p-value) et interpréter une régression linéaire simple ainsi que les concepts de base en data science / ML."
+  ],
+  "maps": [],
+  "calculations": [
+    {
+      "id": "cfa-t02-calc1",
+      "category": "Taux & TVM",
+      "title": "Taux annuel effectif (EAR) : trimestriel vs continu",
+      "prompt": "Un placement affiche un taux nominal annuel (stated annual rate) de 8 %. Calculez l'EAR avec capitalisation trimestrielle, puis avec capitalisation continue.",
+      "inputs": [
+        {
+          "label": "Taux nominal r",
+          "value": "8 % (0,08)"
+        },
+        {
+          "label": "Fréquence m",
+          "value": "4 (trimestriel) puis continu"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Taux périodique trimestriel",
+          "detail": "On divise le taux nominal par le nombre de périodes par an : 0,08 / 4 = 0,02 (2 % par trimestre).",
+          "latex": "r_{\\text{trim}} = \\frac{0{,}08}{4} = 0{,}02"
+        },
+        {
+          "title": "EAR en capitalisation trimestrielle",
+          "detail": "On compose le taux périodique sur 4 trimestres puis on soustrait 1.",
+          "latex": "\\text{EAR} = (1 + 0{,}02)^4 - 1 = 1{,}082432 - 1 = 8{,}243\\%"
+        },
+        {
+          "title": "EAR en capitalisation continue",
+          "detail": "On utilise l'exponentielle e^r − 1.",
+          "latex": "\\text{EAR}_{\\text{cont}} = e^{0{,}08} - 1 = 1{,}083287 - 1 = 8{,}329\\%"
+        }
+      ],
+      "answer": "EAR trimestriel = 8,24 % · EAR continu = 8,33 %",
+      "trap": "Plus la fréquence m augmente, plus l'EAR croît, mais de manière bornée vers e^r − 1."
+    },
+    {
+      "id": "cfa-t02-calc2",
+      "category": "Budget d'investissement",
+      "title": "Calcul de la Valeur Actuelle Nette (NPV)",
+      "prompt": "Un projet requiert un décaissement initial de 1 000 € en t=0 et génère 400 € en t=1, 450 € en t=2 et 500 € en t=3. Le coût du capital est de 10 %. Quelle est la NPV ?",
+      "inputs": [
+        {
+          "label": "CF0",
+          "value": "−1 000 €"
+        },
+        {
+          "label": "CF1 / CF2 / CF3",
+          "value": "400 € / 450 € / 500 €"
+        },
+        {
+          "label": "Taux d'actualisation r",
+          "value": "10 %"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Actualisation de chaque flux",
+          "detail": "PV(CF1) = 400 / 1,10 = 363,64 € · PV(CF2) = 450 / 1,21 = 371,90 € · PV(CF3) = 500 / 1,331 = 375,66 €.",
+          "latex": "\\text{PV} = \\frac{400}{1{,}1} + \\frac{450}{1{,}1^2} + \\frac{500}{1{,}1^3} = 1\\,111{,}19"
+        },
+        {
+          "title": "Soustraction de l'investissement initial",
+          "detail": "NPV = 1 111,19 − 1 000 = +111,19 €.",
+          "latex": "\\text{NPV} = 1\\,111{,}19 - 1\\,000 = +111{,}19\\text{ €}"
+        }
+      ],
+      "answer": "NPV = +111,19 € (projet créateur de valeur : à accepter car NPV > 0)",
+      "trap": "En cas de conflit entre NPV et IRR sur des projets mutuellement exclusifs, toujours privilégier la NPV."
+    },
+    {
+      "id": "cfa-t02-calc3",
+      "category": "Probabilités · Bayes",
+      "title": "Mise à jour bayésienne d'une probabilité de surperformance",
+      "prompt": "A priori, 30 % des fonds surperforment leur indice. Un filtre quantitatif émet un signal positif dans 80 % des cas pour un fonds surperformant, mais aussi dans 20 % des cas pour un fonds non surperformant. Si un fonds reçoit un signal positif, quelle est la probabilité qu'il surperforme ?",
+      "inputs": [
+        {
+          "label": "P(Surperf)",
+          "value": "0,30"
+        },
+        {
+          "label": "P(Positif | Surperf)",
+          "value": "0,80"
+        },
+        {
+          "label": "P(Positif | Non-Surperf)",
+          "value": "0,20"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Probabilité totale d'un signal positif",
+          "detail": "P(Positif) = 0,30 × 0,80 + 0,70 × 0,20 = 0,24 + 0,14 = 0,38.",
+          "latex": "P(+) = 0{,}30(0{,}80) + 0{,}70(0{,}20) = 0{,}38"
+        },
+        {
+          "title": "Formule de Bayes",
+          "detail": "P(Surperf | Positif) = 0,24 / 0,38 = 0,6316 (63,16 %).",
+          "latex": "P(S \\mid +) = \\frac{0{,}24}{0{,}38} = 63{,}16\\%"
+        }
+      ],
+      "answer": "63,16 %",
+      "trap": "Ne jamais confondre P(Positif | Surperf) = 80 % avec la probabilité a posteriori P(Surperf | Positif) = 63,16 % (base-rate neglect)."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t02-fc1",
+      "question": "Quelle est la relation d'ordre entre moyenne arithmétique, géométrique et harmonique pour des observations positives distinctes ?",
+      "expectation": "Inégalité fondamentale des moyennes",
+      "clues": [
+        "H < G < A"
+      ],
+      "bullets": [
+        {
+          "text": "Moyenne harmonique < Moyenne géométrique < Moyenne arithmétique.",
+          "depth": 0
+        },
+        {
+          "text": "La moyenne géométrique sert à mesurer un taux de croissance composé multi-périodes.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc2",
+      "question": "Que signifie une distribution de rendements présentant une asymétrie négative (negative skewness) ?",
+      "expectation": "Queue de distribution et ordre moyenne/médiane",
+      "clues": [
+        "Où se situe la longue queue ?"
+      ],
+      "bullets": [
+        {
+          "text": "Longue queue vers la gauche (pertes extrêmes plus fréquentes que dans une loi normale).",
+          "depth": 0
+        },
+        {
+          "text": "En général : Moyenne < Médiane < Mode.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc3",
+      "question": "Que mesure l'excès de kurtosis (excess kurtosis > 0, distribution leptokurtique) ?",
+      "expectation": "Forme des queues par rapport à la loi normale (kurtosis = 3)",
+      "clues": [
+        "Fat tails"
+      ],
+      "bullets": [
+        {
+          "text": "Excess kurtosis = Kurtosis − 3.",
+          "depth": 0
+        },
+        {
+          "text": "Une distribution leptokurtique (excess kurtosis > 0) a des queues plus épaisses (fat tails) et un pic plus pointu : risque d'événements extrêmes sous-estimé par la loi normale.",
+          "depth": 0
+        }
+      ],
+      "hasNum": true
+    },
+    {
+      "id": "cfa-t02-fc4",
+      "question": "Distinguez erreur de Type I et erreur de Type II dans un test d'hypothèse.",
+      "expectation": "Définitions et liens avec α et la puissance (power)",
+      "clues": [
+        "Type I = faux positif sur H0"
+      ],
+      "bullets": [
+        {
+          "text": "Erreur de Type I (α) : rejeter H0 alors qu'elle est vraie (seuil de significativité).",
+          "depth": 0
+        },
+        {
+          "text": "Erreur de Type II (β) : ne pas rejeter H0 alors qu'elle est fausse.",
+          "depth": 0
+        },
+        {
+          "text": "Puissance du test (Power of a test) = 1 − β.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc5",
+      "question": "Comment décider de rejeter ou non H0 à l'aide de la p-value ?",
+      "expectation": "Règle de décision immédiate",
+      "clues": [
+        "Comparer p-value et α"
+      ],
+      "bullets": [
+        {
+          "text": "Si p-value < α : on rejette l'hypothèse nulle H0.",
+          "depth": 0
+        },
+        {
+          "text": "La p-value est le plus petit seuil de significativité auquel H0 serait rejetée.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc6",
+      "question": "Quelle différence entre Time-Weighted Rate of Return (TWR) et Money-Weighted Rate of Return (MWR) ?",
+      "expectation": "Sensibilité aux apports/retraits de cash",
+      "clues": [
+        "Le MWR est un IRR"
+      ],
+      "bullets": [
+        {
+          "text": "TWR : composé période par période, insensible aux dépôts/retraits clients → mesure la performance du gérant.",
+          "depth": 0
+        },
+        {
+          "text": "MWR : équivalent à l'IRR du portefeuille → sensible au timing des flux, mesure l'expérience réelle de l'investisseur.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc7",
+      "question": "Dans une régression linéaire simple Y = b0 + b1·X + ε, que représente le coefficient de détermination R² ?",
+      "expectation": "Interprétation et lien avec r",
+      "clues": [
+        "Part de variance expliquée"
+      ],
+      "bullets": [
+        {
+          "text": "Proportion de la variance totale de Y expliquée par la variable indépendante X.",
+          "depth": 0
+        },
+        {
+          "text": "En régression simple, R² = r² (carré du coefficient de corrélation).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t02-fc8",
+      "question": "Quelle distinction entre apprentissage supervisé (supervised learning) et non supervisé (unsupervised learning) en finance ?",
+      "expectation": "Présence ou absence de variable cible labellisée",
+      "clues": [
+        "Régression/classification vs clustering/PCA"
+      ],
+      "bullets": [
+        {
+          "text": "Supervisé : données étiquetées (prévision de défaut, régression de rendements).",
+          "depth": 0
+        },
+        {
+          "text": "Non supervisé : pas de cible prédéfinie (clustering de régimes de marché, réduction de dimension PCA).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-ear",
+      "name": "Taux annuel effectif (EAR) — Discret & Continu",
+      "tag": "TVM · Indispensable",
+      "summary": "Convertit un taux nominal annuel en taux réellement capitalisé sur un an.",
+      "latex": "\\text{EAR} = \\left(1 + \\frac{r_s}{m}\\right)^m - 1 \\qquad;\\qquad \\text{EAR}_{\\text{cont}} = e^{r_s} - 1",
+      "vars": [
+        {
+          "sym": "r_s",
+          "desc": "Taux nominal annuel annoncé (stated annual rate)"
+        },
+        {
+          "sym": "m",
+          "desc": "Nombre de périodes de capitalisation par an (2, 4, 12…)"
+        },
+        {
+          "sym": "e",
+          "desc": "Base du logarithme naturel (≈ 2,71828)"
+        }
+      ],
+      "example": {
+        "given": "Taux nominal r_s = 8 % avec capitalisation trimestrielle (m = 4), puis continue.",
+        "calcLatex": "\\text{EAR} = (1 + 0{,}08/4)^4 - 1 = 8{,}243\\% \\quad;\\quad e^{0{,}08} - 1 = 8{,}329\\%",
+        "result": "8,24 % en trimestriel (vs 8,33 % en continu)."
+      },
+      "qcmIds": [
+        "cfa-t02-q1"
+      ]
+    },
+    {
+      "id": "cfa-fm-npv",
+      "name": "Valeur Actuelle Nette (Net Present Value — NPV)",
+      "tag": "Capital Allocation",
+      "summary": "Mesure la création de valeur absolue d'un projet en actualisant tous les flux futurs au coût du capital.",
+      "latex": "\\text{NPV} = \\sum_{t=0}^{N} \\frac{CF_t}{(1 + r)^t}",
+      "vars": [
+        {
+          "sym": "CF_t",
+          "desc": "Flux de trésorerie net à la date t (négatif en t = 0 pour l'investissement initial)"
+        },
+        {
+          "sym": "r",
+          "desc": "Coût d'opportunité du capital (taux d'actualisation)"
+        },
+        {
+          "sym": "N",
+          "desc": "Horizon de vie du projet"
+        }
+      ],
+      "example": {
+        "given": "CF0 = −1 000 €, CF1 = 400 €, CF2 = 450 €, CF3 = 500 € à r = 10 %.",
+        "calcLatex": "\\text{NPV} = -1000 + \\frac{400}{1{,}1} + \\frac{450}{1{,}1^2} + \\frac{500}{1{,}1^3} = +111{,}19\\text{ €}",
+        "result": "+111,19 € > 0 → projet créateur de valeur (à accepter)."
+      },
+      "qcmIds": [
+        "cfa-t02-q2"
+      ]
+    },
+    {
+      "id": "cfa-fm-geom",
+      "name": "Rendement moyen géométrique (Geometric Mean Return)",
+      "tag": "Statistiques",
+      "summary": "Taux de rendement composé annuel équivalent sur plusieurs périodes (utilisé pour le TWR).",
+      "latex": "R_G = \\left[\\prod_{t=1}^{T}(1 + R_t)\\right]^{1/T} - 1",
+      "vars": [
+        {
+          "sym": "R_t",
+          "desc": "Rendement observé sur la période t"
+        },
+        {
+          "sym": "T",
+          "desc": "Nombre total de périodes"
+        }
+      ],
+      "example": {
+        "given": "Rendements annuels sur 3 ans : +10 %, −5 %, +15 %.",
+        "calcLatex": "R_G = (1{,}10 \\times 0{,}95 \\times 1{,}15)^{1/3} - 1 = (1{,}20175)^{1/3} - 1 = 6{,}32\\%",
+        "result": "6,32 % par an (inférieur à la moyenne arithmétique de 6,67 %)."
+      },
+      "qcmIds": [
+        "cfa-t02-q3"
+      ]
+    },
+    {
+      "id": "cfa-fm-bayes",
+      "name": "Formule de Bayes (Probabilité a posteriori)",
+      "tag": "Probabilités",
+      "summary": "Met à jour une probabilité a priori à la lumière d'une nouvelle information observée.",
+      "latex": "P(E \\mid I) = \\frac{P(I \\mid E) \\cdot P(E)}{P(I)} = \\frac{P(I \\mid E) \\cdot P(E)}{P(I \\mid E)P(E) + P(I \\mid E^c)P(E^c)}",
+      "vars": [
+        {
+          "sym": "P(E)",
+          "desc": "Probabilité a priori (prior) de l'événement E"
+        },
+        {
+          "sym": "P(I \\mid E)",
+          "desc": "Vraisemblance d'observer l'information I sachant E"
+        },
+        {
+          "sym": "P(I)",
+          "desc": "Probabilité totale d'observer I"
+        }
+      ],
+      "example": {
+        "given": "P(Surperf) = 30 %, P(+ | Surperf) = 80 %, P(+ | Non-Surperf) = 20 %.",
+        "calcLatex": "P(S \\mid +) = \\frac{0{,}80 \\times 0{,}30}{0{,}80(0{,}30) + 0{,}20(0{,}70)} = \\frac{0{,}24}{0{,}38} = 63{,}16\\%",
+        "result": "63,16 % de probabilité révisée."
+      },
+      "qcmIds": [
+        "cfa-t02-q4"
+      ]
+    },
+    {
+      "id": "cfa-fm-r2",
+      "name": "Coefficient de détermination (R²) en régression simple",
+      "tag": "Régression",
+      "summary": "Part de la variance de la variable dépendante Y expliquée par la variable explicative X.",
+      "latex": "R^2 = \\frac{\\text{SSR}}{\\text{SST}} = 1 - \\frac{\\text{SSE}}{\\text{SST}} = r_{X,Y}^2",
+      "vars": [
+        {
+          "sym": "\\text{SSR}",
+          "desc": "Sum of Squares Regression (variation expliquée)"
+        },
+        {
+          "sym": "\\text{SSE}",
+          "desc": "Sum of Squared Errors (variation résiduelle)"
+        },
+        {
+          "sym": "r_{X,Y}",
+          "desc": "Coefficient de corrélation linéaire entre X et Y"
+        }
+      ],
+      "example": {
+        "given": "Corrélation r = −0,70 entre deux séries en régression simple.",
+        "calcLatex": "R^2 = (-0{,}70)^2 = 0{,}49 = 49\\%",
+        "result": "49 % de la variance de Y est expliquée par X."
+      },
+      "qcmIds": [
+        "cfa-t02-q8"
+      ]
+    }
+  ],
+  "qcmCount": 998,
+  "syntheses": [
+    {
+      "title": "Sommaire et mode d’emploi",
+      "summary": "MÉTHODES QUANTITATIVES 3–22",
+      "points": [
+        "Taux, rendements, actualisation, statistiques, probabilités, portefeuille, simulation, inférence, tests, régression et données.",
+        "ÉCONOMIE 23–37",
+        "Production, concurrence, cycles, politiques publiques, géopolitique, commerce, devises et arbitrage de change.",
+        "ÉMETTEURS ET FINANCE D’ENTREPRISE 38–50",
+        "Structures, parties prenantes, gouvernance, liquidité, investissement, coût du capital et modèles économiques.",
+        "ANALYSE DES ÉTATS FINANCIERS 51–78",
+        "États financiers, résultat, bilan, flux, stocks, immobilisations, contrats de location, impôts, qualité, ratios et prévisions.",
+        "INVESTISSEMENTS EN ACTIONS 79–98",
+        "Organisation des marchés, indices, efficience, titres, analyse de société et de secteur, prévisions et valorisation.",
+        "RÉVISION TRANSVERSALE 99–100",
+        "Formules essentielles et questions corrigées pour relier les cinq matières.",
+        "Utiliser ce volume",
+        "Pour chaque notion, relier l’explication à la formule, refaire le calcul sans regarder sa solution, puis expliquer le sens économique du résultat. Les sigles anglais usuels restent indiqués afin de reconnaître le vocabulaire de l’examen. Périmètre et attribution",
+        "Ce volume constitue la partie 1 de la révision. Les autres matières du CFA niveau I se travaillent avec les volumes correspondants. Traduction et synthèse de travail, sans statut de publication officielle. Les illustrations reprises proviennent du curriculum 2026 fourni ; les exemples pédagogiques ont été condensés ou recalculés."
+      ],
+      "example": ""
+    },
+    {
+      "title": "Taux d’intérêt et rémunération du risque",
+      "summary": "Interpréter un taux comme rendement exigé, taux d’actualisation et coût d’opportunité ; identifier les primes qui le composent.",
+      "points": [
+        "Un euro disponible aujourd’hui permet de consommer ou d’investir immédiatement. Reporter son encaissement doit donc être rémunéré. Le rendement exigé exprime la compensation minimale demandée par l’investisseur ; le taux d’actualisation transforme un flux futur en valeur présente ; le coût d’opportunité est le rendement de la meilleure solution comparable abandonnée. Ces trois lectures décrivent le même arbitrage entre dates et risques.",
+        "Taux nominal exigé ≈ taux réel sans risque + inflation anticipée + primes de risque.",
+        "Le taux réel sans risque rémunère le report de consommation dans un monde sans inflation. La prime d’inflation préserve le pouvoir d’achat attendu. Les autres primes dépendent des caractéristiques du titre et de l’emprunteur. Une prime ne constitue pas une perte certaine : elle rémunère l’exposition à un risque qui peut ou non se matérialiser.",
+        "Composante Interprétation économique",
+        "Inflation Compensation de l’érosion anticipée du pouvoir d’achat.",
+        "Défaut Risque de montant impayé ou de paiement tardif.",
+        "Liquidité Coût potentiel d’une revente rapide à un prix défavorable.",
+        "Maturité Sensibilité aux variations de taux et à l’incertitude sur une longue durée.",
+        "Comparer des titres sur une base homogène",
+        "Comparer deux rendements suppose de tenir constants la devise, la maturité, le risque de crédit, la fiscalité et les conventions de calcul. Une obligation plus rémunératrice n’est pas automatiquement plus attractive : l’écart peut simplement compenser sa moindre liquidité ou une probabilité de défaut plus élevée. Les primes et le taux réel varient avec les conditions économiques et les anticipations.",
+        "Un taux coté annuellement sur un titre à trois mois n’est pas le gain effectivement encaissé sur ces trois mois. Il faut d’abord repérer la période et la convention de capitalisation. À l’examen, l’unité du taux doit toujours correspondre à l’unité des périodes utilisées dans le calcul."
+      ],
+      "example": "EXEMPLE 1 — Décomposer un taux — Le taux réel est de 1,5 %, l’inflation anticipée de 2 %, la prime de défaut de 1,2 %, la prime de liquidité de 0,3 % et celle de maturité de 0,5 %. Le taux exigé est approximativement 5,5 %. Un titre identique mais parfaitement liquide offrirait environ 5,2 %, toutes choses égales par ailleurs."
+    },
+    {
+      "title": "Mesurer les rendements et la performance",
+      "summary": "Le rendement de détention additionne le revenu reçu et la variation de prix, puis rapporte ce gain au capital initial. Il peut concerner une journée ou plusieurs années : sans annualisation, deux périodes de longueurs différentes ne sont pas directement comparables.",
+      "points": [
+        "R = (P1 − P0 + D1) / P0.",
+        "La moyenne arithmétique résume des observations de même durée et sert notamment à estimer un rendement sur une période. La moyenne géométrique mesure le rythme composé effectivement obtenu sur plusieurs périodes : elle tient compte de l’effet multiplicatif des gains et pertes. Lorsque les rendements fluctuent, elle est inférieure ou égale à la moyenne arithmétique.",
+        "Rg = [(1 + R1) × … × (1 + RT)]1/T − 1.",
+        "Le rendement pondéré par le temps, ou TWR, chaînant les rendements entre apports et retraits externes, isole davantage la performance du gérant. Le rendement pondéré par les capitaux, ou MWR, est le taux interne de rentabilité des flux de l’investisseur : leur montant et leur date influencent le résultat. Il est pertinent pour l’expérience réellement vécue par cet investisseur.",
+        "Mesure Utilisation et précaution",
+        "Arithmétique Moyenne d’une période ; ne mesure pas la croissance composée.",
+        "Géométrique / TWR Performance composée ; neutraliser les flux externes dans le TWR.",
+        "MWR / TRI Performance des capitaux effectivement engagés ; dépend du calendrier des flux.",
+        "Brut / net Le net déduit les frais pris en compte dans sa définition.",
+        "Annualiser et corriger l’inflation",
+        "Pour une période de longueur h année, le rendement annualisé vaut (1 + R)1/h − 1. Un taux nominal j capitalisé m fois donne un taux annuel effectif (1 + j/m)m − 1. Le rendement continu est ln(1 + R) ; les rendements continus s’additionnent au fil du temps.",
+        "Rendement réel = (1 + rendement nominal après impôt) / (1 + inflation) − 1.",
+        "L’effet de levier amplifie également les pertes. Pour des capitaux propres E et une dette D au taux rd, le rendement des fonds propres est RA + (D/E)(RA − rd), avant autres frais et impôts. Son intérêt dépend donc du rendement de l’actif par rapport au coût de l’emprunt."
+      ],
+      "example": "EXEMPLE 2 — La volatilité coûte en capital — Un placement gagne 20 %, puis perd 20 %. Sa moyenne arithmétique est nulle, mais 100 devient 96. Le rendement géométrique annuel est √0,96 − 1 = −2,02 %. Avec un gain nominal de 8 % et une inflation de 3 %, le gain réel exact est 1,08/1,03 − 1 = 4,85 %."
+    },
+    {
+      "title": "Actualiser les obligations et les actions",
+      "summary": "Calculer une valeur actuelle à partir des flux attendus et retrouver le taux ou la croissance implicites dans un prix.",
+      "points": [
+        "La valeur d’un instrument financier est la somme des flux qu’il procure, actualisés à un taux cohérent avec leur risque et leur calendrier. Un montant futur certain n’a pas la même valeur qu’un bénéfice d’entreprise incertain. Pour un taux r par période, PV = FV/(1 + r)T. L’actualisation est d’autant plus forte que le taux et l’échéance sont élevés.",
+        "Illustration 1 — Obligation zéro coupon : décaissement puis remboursement",
+        "FV FV",
+        "(FV–PV) représente",
+        "l’intérêt sur la période investie",
+        "PV",
+        "L’investisseur reçoit",
+        "le remboursement du principal à l’échéance",
+        "5.0 Années",
+        "L’investisseur paie",
+        "la valeur actualisée du titre",
+        "à l’origine",
+        "PV",
+        "Une obligation zéro coupon ne verse qu’un remboursement à l’échéance. Une obligation à coupon ajoute des paiements intermédiaires : chacun doit être actualisé à sa propre date. Pour des coupons constants C et un nominal F, le prix s’écrit comme la valeur d’une annuité, augmentée du remboursement actualisé.",
+        "P = Σ C/(1 + r)t + F/(1 + r)T.",
+        "Si le rendement requis monte, le prix baisse, toutes choses égales par ailleurs. Avec un rendement négatif, le prix d’un zéro coupon peut dépasser son remboursement. Le rendement implicite d’un zéro coupon est (F/P)1/T − 1 ; celui d’un titre à plusieurs flux se détermine généralement par résolution numérique.",
+        "Les mêmes principes pour les actions",
+        "Une action privilégiée à dividende fixe perpétuel vaut D/r lorsque les conditions de perpétuité sont appropriées. Une action ordinaire peut être valorisée à partir de ses dividendes futurs. Avec une croissance constante g et r > g, P0 = D1/(r − g). Le dividende attendu D1, et non le dernier dividende D0, figure au numérateur.",
+        "Le modèle n’est fiable que si les hypothèses sont cohérentes. Une croissance perpétuelle supérieure au taux d’actualisation rend la formule de Gordon inapplicable ; elle ne fournit pas une valeur économique négative exploitable."
+      ],
+      "example": "EXEMPLE 3 — Rendements implicites — Un zéro coupon remboursant 1 000 dans trois ans et vendu 863,84 implique un rendement de 5 % par an. Une action vaut 50, son prochain dividende est 2 et sa croissance durable attendue 3 % : le rendement exigé implicite est 2/50 + 3 % = 7 %."
+    },
+    {
+      "title": "Additivité des flux et absence d’arbitrage",
+      "summary": "Deux stratégies procurant exactement les mêmes flux futurs, aux mêmes dates et dans les mêmes états du monde, doivent avoir le même prix. Sinon, acheter la moins chère et vendre la plus chère crée un arbitrage, sous les hypothèses de transactions et de financement retenues. L’additivité des flux permet ainsi de construire ou de décomposer la valeur d’un instrument.",
+      "points": [
+        "Illustration 2 — Deux chemins de placement doivent aboutir au même capital",
+        "Temps",
+        "GBP100",
+        "GBP100",
+        "GBP107.12 GBP100(1+r2)2",
+        "Placer pendant deux ans au taux spot à deux ans doit être équivalent à placer un an, puis réinvestir au taux à terme d’un an fixé aujourd’hui. Ce taux à terme est un prix d’équilibre d’arbitrage ; il n’est pas nécessairement la meilleure prévision du futur taux spot.",
+        "(1 + s2)2 = (1 + s1)(1 + f1,1).",
+        "Avec s1 = 2,5 % et s2 = 3,5 %, le taux à terme est 1,0352/1,025 − 1 = 4,51 %. Plus généralement, des facteurs d’actualisation permettent de reproduire des échéanciers de flux et de comparer des stratégies sans introduire de rendement gratuit.",
+        "Illustration 3 — Deux états futurs dans un arbre binomial",
+        "Répliquer un paiement conditionnel",
+        "Dans un modèle à une période, un actif risqué et un placement sans risque peuvent reproduire les deux paiements d’un contrat. Le nombre d’unités de l’actif, ou ratio de couverture, vaut la différence entre les paiements du contrat divisée par la différence entre les prix futurs de l’actif. La trésorerie complète ensuite le portefeuille répliquant.",
+        "Figures de la page 6 :"
+      ],
+      "example": "EXEMPLE 4 — Valoriser un call — L’arbitrage de change applique exactement la même logique à des placements dans deux devises couverts par un contrat à terme. La cohérence des unités de cotation est décisive ; les calculs détaillés sont repris dans le bloc économie."
+    },
+    {
+      "title": "Statistiques de position et de dispersion",
+      "summary": "Une statistique est utile lorsqu’elle répond à la question d’investissement posée. La moyenne arithmétique utilise toutes les observations, mais réagit fortement aux valeurs extrêmes. La médiane sépare les données classées en deux groupes égaux et résiste mieux à ces extrêmes. Le mode correspond à la valeur ou à la catégorie la plus fréquente. La moyenne harmonique, n/Σ(1/xi), intervient notamment pour certaines moyennes de prix ou de multiples positifs lorsque les montants investis sont identiques. On ne choisit pas une moyenne uniquement parce qu’elle donne un résultat plus flatteur : sa pondération doit correspondre au problème économique.",
+      "points": [
+        "Figures de la page 7 :"
+      ],
+      "example": "EXEMPLE 5 — Variance d’un échantillon — Une moyenne tronquée retire des observations extrêmes ; une moyenne winsorisée les remplace par des valeurs limites. Ces traitements réduisent leur influence, mais modifient la distribution analysée et doivent être expliqués."
+    },
+    {
+      "title": "Forme des distributions et corrélation",
+      "summary": "Deux séries peuvent partager la même moyenne et le même écart-type tout en présentant des risques très différents. L’asymétrie décrit la dissymétrie des queues. Dans une distribution unimodale à asymétrie positive, la longue queue est à droite et l’ordre habituel est mode < médiane < moyenne. L’asymétrie négative place la longue queue à gauche, du côté des pertes extrêmes. La kurtosis renseigne sur l’importance des queues par rapport à la normale. La normale a une kurtosis de 3, soit un excès de kurtosis nul. Une distribution leptokurtique présente davantage de risque dans les queues. Une hypothèse de normalité peut donc sous-estimer des événements extrêmes observés sur les marchés. La covariance indique le sens de variation conjointe de deux variables. Sa valeur dépend de leurs unités. La corrélation de Pearson la normalise : ρXY = Cov(X,Y)/(σXσY) et reste comprise entre −1 et +1. Elle décrit une relation linéaire, sans démontrer une causalité.",
+      "points": [
+        "Illustration 5 — Corrélation linéaire et relation non linéaire",
+        "A. Corrélation égale à +1 B. Corrélation égale à –1",
+        "Variable Y",
+        "Variable Y",
+        "Variable X",
+        "Variable X",
+        "C. Corrélation égale à 0 D. Forte association",
+        "non linéaire",
+        "Variable Y",
+        "Variable Y",
+        "Variable X",
+        "Variable X",
+        "Une corrélation nulle peut coexister avec une relation non linéaire forte, comme le montre le dernier panneau. Les valeurs aberrantes, une rupture de régime ou le mélange de populations peuvent modifier fortement le coefficient. Un nuage de points accompagne donc utilement la statistique.",
+        "INTERPRÉTER AVANT DE CONCLURE",
+        "Une corrélation de 0,8 ne signifie ni que X explique 80 % de Y, ni qu’une hausse de 1 % de X entraîne une hausse de 0,8 % de Y. Dans une régression simple avec constante, le coefficient de détermination est le carré de la corrélation : ici 0,64.",
+        "Figures de la page 8 :"
+      ],
+      "example": ""
+    },
+    {
+      "title": "Probabilités conditionnelles et formule de bayes",
+      "summary": "Construire un arbre, calculer une espérance et réviser une probabilité à partir d’une information nouvelle.",
+      "points": [
+        "L’espérance d’une variable discrète pondère chaque résultat par sa probabilité : E(X) = Σpixi. Sa variance vaut Σpi[xi − E(X)]². Une distribution complète exige des probabilités non négatives dont la somme est égale à un. L’espérance n’est pas nécessairement un résultat qui pourra être observé. La probabilité conjointe combine deux événements : P(A et B) = P(A) × P(B sachant A). L’indépendance permet de remplacer la probabilité conditionnelle par P(B), mais elle ne doit pas être supposée par facilité. Deux événements mutuellement exclusifs, de probabilités positives, ne sont pas indépendants.",
+        "Illustration 6 — Un arbre relie scénario de taux et bénéfice par action",
+        "L’arbre du curriculum distingue une baisse des taux, de probabilité 0,60, et une stabilité, de probabilité 0,40. Les probabilités terminales sont les produits le long des branches. Elles permettent de calculer une espérance globale ou une espérance conditionnelle. Si l’on apprend que les taux baissent, seules les branches correspondantes subsistent et leurs probabilités sont renormalisées.",
+        "Mettre à jour une croyance",
+        "La formule de Bayes inverse le conditionnement : elle part de la probabilité d’observer un signal dans un scénario et retrouve la probabilité du scénario après observation du signal. Son dénominateur inclut toutes les manières de produire ce signal.",
+        "P(A sachant B) = P(B sachant A)P(A) / P(B).",
+        "Il faut conserver le taux de base : un signal même précis n’implique pas automatiquement une très forte probabilité finale lorsque l’événement recherché est initialement rare. Ce raisonnement s’applique aux défauts de crédit, aux surprises de résultats et aux changements de régime économique.",
+        "Figures de la page 9 :"
+      ],
+      "example": "EXEMPLE 6 — Signal et scénario — La probabilité initiale d’une récession est 20 %. Un signal négatif apparaît dans 70 % des récessions et dans 10 % des périodes sans récession. Sa probabilité totale est 0,70 × 0,20 + 0,10 × 0,80 = 22 %. Après ce signal, la probabilité de récession devient 0,14/0,22 = 63,64 %."
+    },
+    {
+      "title": "Rendement et risque d’un portefeuille",
+      "summary": "Le rendement d’un portefeuille est une moyenne pondérée des rendements de ses actifs. Les poids correspondent aux valeurs investies au début de la période et leur somme vaut un pour un portefeuille entièrement investi. Une position vendeuse peut produire un poids négatif ; les poids positifs peuvent alors dépasser un au total.",
+      "points": [
+        "E(Rp) = ΣwiE(Ri).",
+        "Le risque n’est pas, en général, la moyenne pondérée des écarts-types. La variance additionne les contributions propres des actifs et toutes les contributions de leurs covariances. Pour deux actifs, elle vaut :",
+        "σp² = w1²σ1² + w2²σ2² + 2w1w2ρ12σ1σ2.",
+        "La diversification dépend donc de la corrélation. Avec des poids positifs, elle réduit le risque dès que la corrélation est inférieure à +1. Une corrélation négative peut réduire fortement l’écart-type ; une corrélation parfaitement négative permet, pour des pondérations particulières, une couverture complète dans ce modèle à deux actifs.",
+        "Corrélation Conséquence pour deux positions longues",
+        "+1 Aucun gain de diversification : σp = w1σ1 + w2σ2.",
+        "0 Le terme de covariance disparaît, mais les variances propres subsistent.",
+        "−1 Le risque dépend de la différence entre les contributions pondérées.",
+        "Entre −1 et +1 Le calcul de variance précède toujours la racine carrée.",
+        "Lire une matrice de covariance",
+        "Sur la diagonale figurent les variances ; hors diagonale, les covariances, symétriques. Dans une distribution de probabilités conjointes, la covariance se calcule par Σpij[RA,i − E(RA)][RB,j − E(RB)]. Les probabilités marginales se retrouvent en additionnant une ligne ou une colonne. Une corrélation historique est une estimation susceptible de changer en période de stress. La cohérence mathématique d’une matrice ne garantit pas que ses hypothèses resteront économiquement valables."
+      ],
+      "example": "EXEMPLE 7 — Deux actifs — Le portefeuille investit 60 % dans A, rendement attendu 8 % et volatilité 10 %, et 40 % dans B, rendement 12 % et volatilité 20 %. Avec une corrélation de 0,25, le rendement attendu est 9,6 %. La variance est 0,0036 + 0,0064 + 0,0024 = 0,0124 ; l’écart-type vaut 11,14 %, contre 14 % de moyenne pondérée des volatilités."
+    },
+    {
+      "title": "Loi normale et critère de sécurité de roy",
+      "summary": "La loi normale est symétrique et déterminée par sa moyenne μ et son écart-type σ. La variable standardisée Z = (X − μ)/σ suit une normale centrée réduite lorsque X est normale. Cela permet de lire des probabilités dans une table commune plutôt que de disposer d’une table pour chaque combinaison de paramètres.",
+      "points": [
+        "Illustration 7 — Loi normale : symétrie autour de la moyenne",
+        "Écart-type",
+        "Environ 68 % des observations se situent à moins d’un écart-type de la moyenne, 95 % à moins de deux et 99,7 % à moins de trois. Ces repères sont approximatifs ; un calcul précis utilise la fonction de répartition Φ. Pour une loi continue, la probabilité d’une valeur exactement égale à un nombre donné est nulle : seules les probabilités d’intervalles ont une masse positive.",
+        "Quantile normal Valeur de z approximative",
+        "Borne supérieure unilatérale à 95 %",
+        "Intervalle central à 95 % −1,960 à +1,960",
+        "Intervalle central à 99 % −2,576 à +2,576",
+        "Minimiser le risque de manquer un objectif",
+        "Le risque de shortfall est la probabilité que le rendement tombe sous un seuil RL. Sous normalité, le ratio de sécurité de Roy mesure la distance entre le rendement moyen et ce seuil en unités d’écart-type : SFR = [E(Rp) − RL]/σp. Maximiser ce ratio minimise la probabilité de shortfall pour un seuil commun.",
+        "Le meilleur portefeuille selon Roy n’est pas forcément celui au rendement attendu maximal. Le seuil représente un besoin concret : dépenses à financer, préservation du capital ou rendement minimum. Si les rendements présentent une forte asymétrie ou des queues épaisses, le seul ratio moyenne–écart-type ne décrit plus exactement la probabilité de shortfall.",
+        "Figures de la page 11 :"
+      ],
+      "example": "EXEMPLE 8 — Choisir selon un besoin minimal — Le seuil annuel est 2 %. A offre un rendement attendu de 8 % et une volatilité de 10 %, soit SFR = 0,60. B offre 7 % et 6 %, soit SFR = 0,833. B minimise le risque de passer sous 2 % : environ Φ(−0,833) = 20,2 %, contre Φ(−0,60) = 27,4 % pour A."
+    },
+    {
+      "title": "Simulation, rendements continus et lognormalité",
+      "summary": "Si le logarithme d’un prix suit une loi normale, le prix suit une loi lognormale. Cette représentation conserve des prix strictement positifs et permet une asymétrie à droite. Un rendement simple ne peut pas être inférieur à −100 % pour un actif non endetté, alors qu’un rendement logarithmique peut devenir très négatif.",
+      "points": [
+        "rcontinu = ln(PT/P0) ; PT = P0 × exp(rcontinu).",
+        "Illustration 8 — Deux distributions lognormales de paramètres différents",
+        "Les rendements logarithmiques s’additionnent sur des périodes consécutives. Si ces rendements sont indépendants et de même distribution, leur moyenne cumulée est proportionnelle au temps et leur écart-type est proportionnel à la racine du temps. Cette règle ne s’applique pas automatiquement à des séries dépendantes ou à des rendements simples de grande amplitude.",
+        "Monte-Carlo : produire des scénarios cohérents",
+        "Une simulation de Monte-Carlo part d’un modèle : distributions, paramètres, dépendances et règles d’évolution. Elle tire ensuite de nombreux scénarios et calcule, pour chacun, le résultat étudié. La distribution des résultats permet d’estimer une valeur attendue, une probabilité de perte, une exposition ou un besoin de financement. Augmenter le nombre de tirages réduit l’erreur de simulation ; cela ne corrige pas un modèle mal spécifié. Le protocole précise successivement l’objet à estimer, les distributions et corrélations, les trajectoires simulées et les tests de sensibilité aux hypothèses. Il faut distinguer une erreur due au nombre limité de tirages d’une erreur de spécification économique.",
+        "Bootstrap : rééchantillonner le passé",
+        "Le bootstrap tire avec remise dans les observations disponibles. Il construit une distribution empirique sans imposer nécessairement une loi paramétrique. Il conserve les caractéristiques présentes dans l’échantillon, mais ne peut pas inventer un régime de crise absent de celui-ci. Un rééchantillonnage naïf détruit aussi les dépendances temporelles ; des blocs peuvent être nécessaires lorsque ces dépendances sont importantes.",
+        "Figures de la page 12 :"
+      ],
+      "example": "EXEMPLE 9 — Lire un résultat simulé — Sur 20 000 scénarios d’un portefeuille, 1 400 finissent sous le capital minimal requis. La fréquence estimée est 7 %. Il faut ensuite examiner la stabilité de cette estimation, la définition du seuil et la pertinence des hypothèses ; « 7 % » n’est pas une certitude sur le futur."
+    },
+    {
+      "title": "Échantillonnage et représentativité",
+      "summary": "L’inférence cherche à apprendre quelque chose sur une population à partir d’un échantillon. La qualité de cette conclusion dépend autant de la manière de sélectionner les observations que de leur nombre. Un très grand échantillon biaisé peut fournir une estimation très précise d’une mauvaise cible. Dans un échantillon aléatoire simple, chaque unité a la même probabilité d’être choisie. Un tirage systématique retient une unité tous les k éléments après un départ aléatoire ; il devient problématique si la périodicité de la liste coïncide avec le pas de sélection. L’erreur d’échantillonnage est l’écart entre une statistique et le paramètre de population qu’elle estime.",
+      "points": [
+        "Illustration 9 — Tirage simple, stratifié, systématique et en grappes",
+        "Échantillon aléatoire simple",
+        "Échantillon systématique",
+        "Échantillon stratifié Échantillon en grappes",
+        "Grappes",
+        "Subdivision Subdivision",
+        "(strates) (strates)",
+        "L’échantillonnage stratifié divise la population en groupes relativement homogènes, puis tire dans chaque groupe. Il peut améliorer la précision lorsque les strates expliquent une part importante de la variabilité. Pour répliquer un indice obligataire, des strates peuvent combiner maturité, qualité de crédit et secteur. L’échantillonnage en grappes sélectionne des groupes entiers, puis observe leurs unités ou un sous-échantillon. Il réduit parfois les coûts, mais peut perdre en précision lorsque les unités d’une même grappe se ressemblent beaucoup. Les grappes ne jouent donc pas le même rôle que les strates.",
+        "Méthode Principal intérêt et limite",
+        "Stratifiée Représenter chaque sous-population ; nécessite une bonne information de classement.",
+        "En grappes Limiter le coût de collecte ; dépendance possible au sein des groupes.",
+        "Convenance Données faciles d’accès ; représentativité non garantie.",
+        "Jugement Sélection experte ; dépend des choix et biais de l’analyste.",
+        "Le biais d’anticipation utilise une information qui n’était pas connue à la date de décision. Le data mining multiplie les recherches jusqu’à trouver une relation fortuite. Avant tout calcul, vérifier la date de disponibilité, les unités, les valeurs manquantes et la population réellement représentée.",
+        "Figures de la page 13 :"
+      ],
+      "example": "EXEMPLE 10 — Éviter le biais de survivance — Étudier la performance des fonds avec les seuls fonds encore ouverts exclut les fonds liquidés ou fusionnés, souvent moins performants. La moyenne historique peut alors être surestimée, même si le nombre de fonds restants est élevé."
+    },
+    {
+      "title": "Théorème central limite et estimation",
+      "summary": "La distribution d’une population n’est pas celle de la moyenne d’échantillon. Le théorème central limite indique que, sous les conditions habituelles d’indépendance et de variance finie, la moyenne se rapproche d’une loi normale lorsque l’échantillon grandit. Sa moyenne est μ et sa variance σ²/n. Le théorème ne rend pas les observations individuelles normales.",
+      "points": [
+        "Erreur-type de la moyenne : σ/√n ; estimation usuelle : s/√n.",
+        "L’écart-type mesure la dispersion des observations ; l’erreur-type mesure l’incertitude d’une estimation de moyenne. Doubler la taille de l’échantillon ne divise pas l’erreur-type par deux : il faut la multiplier par quatre pour obtenir cette réduction. Une dépendance temporelle peut rendre s/√n trop optimiste si l’on applique la formule sans ajustement.",
+        "Intervalle de confiance",
+        "Lorsque l’écart-type de population est inconnu, un intervalle usuel s’écrit moyenne ± tα/2,n−1 × s/√n, sous les hypothèses appropriées. La loi de Student a des queues plus épaisses que la normale ; elle se rapproche de celle-ci lorsque les degrés de liberté augmentent.",
+        "Objet Interprétation correcte",
+        "Estimation ponctuelle Une valeur proposée pour le paramètre inconnu.",
+        "Intervalle à 95 % Procédure qui couvrirait le paramètre dans 95 % des échantillons répétés.",
+        "Précision accrue Intervalle plus étroit si l’incertitude baisse, à niveau de confiance fixé.",
+        "Confiance accrue Intervalle plus large si l’on augmente le niveau de confiance.",
+        "Bootstrap et jackknife",
+        "Le bootstrap réestime la statistique sur de nombreux échantillons tirés avec remise et fournit une distribution empirique d’estimations. Le jackknife retire successivement une observation, puis recalcule la statistique. Ces méthodes servent à étudier erreur-type et biais quand une formule analytique est peu pratique. Leur pertinence reste liée au plan d’échantillonnage et à la qualité des données originales. Un intervalle de confiance sur une moyenne ne constitue pas un intervalle dans lequel se trouveront 95 % des futurs rendements individuels : ces deux objets ont des dispersions très différentes."
+      ],
+      "example": "EXEMPLE 11 — Estimer un rendement moyen — Sur 100 observations indépendantes, le rendement moyen est 6 % et l’écart-type 15 %. L’erreur-type est 1,5 point. Avec un quantile normal de 1,96 utilisé comme approximation, l’intervalle à 95 % est 6 % ± 2,94 points, soit [3,06 % ; 8,94 %]. Une approche Student donne un intervalle légèrement plus large."
+    },
+    {
+      "title": "Tests d’hypothèses et décision statistique",
+      "summary": "Un test oppose une hypothèse nulle H0 à une hypothèse alternative Ha. L’égalité se place dans H0. L’alternative est bilatérale si l’on recherche un écart dans les deux sens et unilatérale si une direction a été définie avant l’analyse. Choisir cette direction après avoir vu les résultats fausse le niveau annoncé du test.",
+      "points": [
+        "Illustration 10 — Les six étapes d’un test d’hypothèse",
+        "Le seuil α est le risque de type I : rejeter une hypothèse nulle vraie. Le risque β de type II est de ne pas rejeter une hypothèse nulle fausse. La puissance, 1 − β, est la probabilité de détecter l’écart lorsqu’il existe. Pour un effet donné, une plus grande taille d’échantillon augmente généralement la puissance. La p-value est le plus petit seuil auquel les données conduisent à rejeter H0, compte tenu du test. Elle n’est pas la probabilité que H0 soit vraie. Si p ≤ α, on rejette H0 ; sinon on ne la rejette pas. Ce dernier résultat ne prouve pas son exactitude.",
+        "Test d’une moyenne, variance inconnue : t = (moyenne − μ0) / (s/√n).",
+        "Signification statistique et économique",
+        "Un résultat peut être statistiquement significatif et économiquement négligeable après frais, fiscalité et contraintes de mise en œuvre. Inversement, une relation potentiellement importante peut ne pas être détectée faute de données. La conclusion doit présenter la taille de l’effet et son incertitude, pas seulement une décision binaire. Les tests paramétriques imposent des hypothèses sur la distribution ou ses paramètres. Les tests non paramétriques utilisent souvent des rangs ou des signes et peuvent convenir lorsque les conditions paramétriques sont mal satisfaites. Ils ne sont pas dépourvus d’hypothèses ; leur choix doit correspondre au type de données et à la question.",
+        "Figures de la page 15 :"
+      ],
+      "example": "EXEMPLE 12 — Un rendement différent de zéro ? — Sur 36 observations, la moyenne est 2 % et l’écart-type 6 %. L’erreur-type vaut 1 %. Pour H0 : μ = 0 contre μ ≠ 0, t = 2 avec 35 degrés de liberté. Le seuil critique bilatéral à 5 % est environ 2,03 : on ne rejette pas H0 à ce seuil."
+    },
+    {
+      "title": "Comparer des moyennes et des variances",
+      "summary": "Deux séries de rendements ne se comparent pas toujours avec le même test. Le choix dépend d’abord de leur indépendance ou de leur appariement. Observer les rendements de deux gérants sur les mêmes mois produit des données appariées : les mêmes événements de marché affectent les deux séries. Pour des observations appariées, on forme d’abord les différences di, puis on teste leur moyenne. Le test utilise l’écart-type des différences et non l’addition directe des deux écarts-types initiaux. La covariance entre les séries est ainsi incorporée dans le calcul.",
+      "points": [
+        "tapparié = (moyenne des différences − d0) / (sd/√n).",
+        "Pour deux échantillons indépendants, une comparaison des moyennes peut utiliser une variance commune si l’égalité des variances est justifiée. Dans ce cas, sp² = [(n1 − 1)s1² + (n2 − 1)s2²]/(n1 + n2 − 2), et l’erreur-type est sp√(1/n1 + 1/n2). Des variances inégales nécessitent une autre construction, telle que le test de Welch.",
+        "Question Statistique et hypothèse usuelle",
+        "Une moyenne Student si la variance est inconnue, sous les conditions du test.",
+        "Deux moyennes appariées Student sur les différences ; n − 1 degrés de liberté.",
+        "Une variance χ² = (n − 1)s²/σ0², population normale.",
+        "Deux variances indépendantes F = s1²/s2², populations normales.",
+        "La distribution critique dépend du test",
+        "La statistique χ² de variance n’est pas symétrique. Le test bilatéral nécessite donc deux valeurs critiques différentes. Pour un ratio de variances, les degrés de liberté du numérateur et du dénominateur doivent rester dans le bon ordre. Mettre la plus grande variance au numérateur simplifie certaines procédures, mais oblige à adapter correctement la règle de rejet.",
+        "Les tests de variance sont particulièrement sensibles aux écarts à la normalité. Pour comparer des distributions très asymétriques ou riches en valeurs extrêmes, examiner une méthode plus robuste. Le choix du test doit précéder l’observation du résultat recherché, et les comparaisons multiples doivent être reconnues comme une source de faux positifs."
+      ],
+      "example": "EXEMPLE 13 — Performance relative appariée — Deux fonds sont observés sur 25 mois. La moyenne de leurs écarts mensuels est 0,4 % et l’écart-type des écarts 1 %. L’erreur-type est 0,2 %, d’où t = 2. Le test s’appuie sur 24 degrés de liberté ; l’intérêt économique dépend ensuite de la persistance de cet écart et des frais."
+    },
+    {
+      "title": "Tests de corrélation et d’indépendance",
+      "summary": "Pour tester une corrélation de population nulle à partir d’une corrélation d’échantillon r, la statistique paramétrique usuelle est t = r√(n − 2)/√(1 − r²), avec n − 2 degrés de liberté sous les hypothèses du test. Une petite corrélation peut devenir significative avec un grand échantillon, sans constituer une relation économiquement forte.",
+      "points": [
+        "H0 : ρ = 0 ; Ha : ρ ≠ 0, ou une alternative directionnelle définie à l’avance.",
+        "La corrélation de Spearman se calcule sur les rangs. Elle détecte une association monotone sans exiger une relation linéaire entre les valeurs originales. En l’absence d’ex æquo, rS = 1 − 6Σdi²/[n(n² − 1)]. Avec des rangs identiques, employer le traitement adapté des ex æquo plutôt que cette formule simplifiée sans correction.",
+        "Table de contingence et χ²",
+        "Pour deux variables catégorielles, un tableau croise les effectifs observés. Sous indépendance, l’effectif attendu d’une case est total de sa ligne × total de sa colonne / effectif total. La statistique additionne les écarts entre effectifs observés O et attendus E : χ² = Σ(O − E)²/E. Ses degrés de liberté sont (nombre de lignes − 1)(nombre de colonnes − 1).",
+        "Dans cet exemple, chaque effectif attendu est 25. La statistique est 4 × 25/25 = 4 avec un degré de liberté. Comme 4 dépasse environ 3,84, on rejette l’indépendance au seuil de 5 %. Il existe ici une association entre style de gestion et catégorie d’actifs, sans démonstration d’un mécanisme causal.",
+        "Exemple d’effectifs Actions Obligations Total",
+        "Gestion active 30 20 50",
+        "Gestion passive 20 30 50",
+        "Total 50 50 100",
+        "PIÈGE DE LECTURE",
+        "La corrélation de Pearson porte sur l’association linéaire de variables quantitatives ; le test χ² de contingence porte sur l’indépendance de catégories. Leurs résultats ne répondent pas exactement à la même question. Des effectifs attendus trop faibles peuvent rendre l’approximation χ² peu fiable."
+      ],
+      "example": "EXEMPLE 14 — Tester une corrélation — Pour r = 0,40 et n = 30, t = 0,40 × √28 / √0,84 = 2,31. Le seuil critique bilatéral à 5 % avec 28 degrés de liberté est environ 2,05 : on rejette l’hypothèse de corrélation nulle."
+    },
+    {
+      "title": "Régression linéaire : estimer et interpréter",
+      "summary": "La régression simple relie une variable dépendante Y à une variable explicative X : Yi = b0 + b1Xi + εi. La constante b0 est la valeur moyenne prédite pour X = 0 ; la pente b1 représente la variation de Y associée à une unité supplémentaire de X. Son unité est donc celle de Y divisée par celle de X.",
+      "points": [
+        "Illustration 11 — Valeurs observées et droite ajustée",
+        "ROA (Y,%)",
+        "CAPEX (X,%)",
+        "Droite de régression Valeurs observées",
+        "Les moindres carrés ordinaires choisissent la droite qui minimise la somme des résidus au carré. Un résidu est l’écart entre une observation et sa prédiction. Avec une constante, la droite passe par le point des moyennes et la somme des résidus est nulle, à l’arrondi près.",
+        "b1 = Cov(X,Y)/Var(X) ; b0 = moyenne de Y − b1 × moyenne de X.",
+        "Le signe de la pente suit celui de la covariance. Dans une régression avec constante, le coefficient de détermination est R² = corr(X,Y)². Il indique la part de variation de Y expliquée par le modèle dans l’échantillon, sans mesurer une causalité ni garantir une bonne prévision hors échantillon.",
+        "Distinguer ajustement et explication",
+        "La droite résume une relation conditionnelle. Une variable omise, une causalité inverse ou une tendance commune peuvent produire une association trompeuse. Une constante estimée peut ne pas avoir de sens économique si X = 0 se situe très loin des valeurs observées. Les observations extrêmes peuvent influencer fortement pente et constante. Avant de conclure, examiner le nuage de points, la période, la qualité des données et la présence de ruptures. L’extrapolation au-delà de l’intervalle observé accroît l’incertitude, même lorsque le R² historique paraît élevé.",
+        "Figures de la page 18 :"
+      ],
+      "example": "EXEMPLE 15 — Lire une pente — Une régression de rendement d’action sur rendement de marché donne Y = 1 % + 1,2X. Pour un marché à 5 %, le rendement prédit est 7 %. La pente 1,2 signifie qu’une variation d’un point de pourcentage du marché est associée à 1,2 point de variation du rendement de l’action dans ce modèle."
+    },
+    {
+      "title": "Régression : hypothèses, ANOVA et prévision",
+      "summary": "Les hypothèses usuelles concernent la linéarité de la relation conditionnelle, une variance des erreurs constante, leur indépendance et, pour les inférences exactes à petit échantillon, leur normalité. Un graphique des résidus permet de repérer des formes courbes, un éventail de dispersion ou une structure temporelle qui contredisent le modèle simple.",
+      "points": [
+        "Illustration 12 — Des résidus de dispersion différente selon le régime",
+        "Résidu (%)",
+        "Année",
+        "Résidus du régime 1 Résidus du régime 2",
+        "Deux écarts-types sous zéro",
+        "Deux écarts-types au-dessus de zéro",
+        "L’hétéroscédasticité désigne une variance d’erreur non constante. L’autocorrélation signifie que les erreurs sont liées dans le temps. Ces phénomènes peuvent rendre les erreurs-types usuelles et les tests trompeurs, même si la droite semble bien ajustée. La normalité concerne les erreurs conditionnelles ; elle ne requiert pas que X soit normalement distribuée. L’analyse de variance décompose la somme totale des carrés : SST = SSR + SSE. La partie expliquée est SSR ; la partie résiduelle SSE. Pour une régression simple avec constante, les degrés de liberté sont respectivement n − 1, 1 et n − 2.",
+        "R² = SSR/SST ; SEE = √[SSE/(n − 2)] ; F = SSR / [SSE/(n − 2)].",
+        "La statistique t d’une pente vaut (b1 − valeur nulle testée)/erreur-type de b1. Pour tester une pente nulle dans la régression simple, F = t². L’intervalle de confiance d’un coefficient s’obtient en ajoutant et retranchant le quantile de Student multiplié par son erreur-type.",
+        "Une prévision ponctuelle est Ŷf = b0 + b1Xf. L’intervalle de prévision d’une nouvelle observation est plus large que l’intervalle de confiance de sa moyenne conditionnelle, car il inclut aussi l’erreur individuelle. Son erreur-type est SEE × √[1 + 1/n + (Xf − moyenne de X)²/Σ(Xi − moyenne de X)²]. Elle augmente lorsqu’on s’éloigne du centre des données.",
+        "Figures de la page 19 :"
+      ],
+      "example": "EXEMPLE 16 — Lire une ANOVA — Avec 22 observations, SST = 100 et SSE = 40, SSR = 60 et R² = 60 %. SEE = √(40/20) = 1,414, dans l’unité de Y. F = 60/(40/20) = 30. Ces calculs décrivent l’ajustement ; il faut encore examiner les hypothèses."
+    },
+    {
+      "title": "Formes fonctionnelles et transformations",
+      "summary": "Transformer X ou Y permet de représenter certaines relations non linéaires avec une régression linéaire dans les coefficients. La transformation change l’interprétation de la pente. Il faut donc identifier les variables réellement estimées avant de commenter un coefficient ou de produire une prévision.",
+      "points": [
+        "Illustration 13 — Régression du logarithme des revenus sur le temps",
+        "Ln du chiffre d’affaires (Ln Y)",
+        "Temps (X)",
+        "Prévision log-lin de Y",
+        "Ln Y",
+        "Dans un modèle log-lin, ln(Y) = b0 + b1X. Une unité supplémentaire de X est associée à une variation relative approximative b1 de Y, soit 100b1 %. La variation exacte vaut exp(b1) − 1. Avec X représentant le temps, ce modèle décrit une croissance proportionnelle relativement stable. Dans un modèle lin-log, Y = b0 + b1ln(X), une hausse de 1 % de X est associée à environ b1/100 unité de Y. Dans un modèle log-log, ln(Y) = b0 + b1ln(X), la pente est une élasticité : une hausse de 1 % de X correspond approximativement à b1 % de variation de Y.",
+        "Forme Interprétation de la pente",
+        "Lin-lin Une unité de X → b1 unités de Y.",
+        "Log-lin Une unité de X → environ 100b1 % de Y.",
+        "Lin-log 1 % de X → environ b1/100 unité de Y.",
+        "Log-log 1 % de X → environ b1 % de Y.",
+        "Les logarithmes requièrent des valeurs strictement positives. Retransformer une prévision de ln(Y) par exponentiation donne une valeur conditionnelle qui ne coïncide pas automatiquement avec la moyenne de Y : une correction peut être nécessaire selon l’objet recherché et la distribution des erreurs. Le choix d’une forme fonctionnelle doit s’appuyer sur le mécanisme économique, les graphiques et les résidus. Comparer directement des R² calculés sur des variables dépendantes transformées différemment peut être trompeur, car les variations expliquées ne portent plus sur la même grandeur.",
+        "Figures de la page 20 :"
+      ],
+      "example": "EXEMPLE 17 — Une élasticité de publicité — Le modèle ln(ventes) = 2 + 0,8 ln(publicité) implique une élasticité de 0,8. Une hausse de 10 % de publicité correspond à une hausse exacte prédite de 1,100,8 − 1 = 7,92 %, proche de l’approximation de 8 %."
+    },
+    {
+      "title": "Big data, intelligence artificielle et données",
+      "summary": "Les technologies financières modifient la collecte, le traitement et l’exploitation des données d’investissement. Le Big Data se caractérise notamment par le volume, la vitesse et la variété des informations. Aux données structurées, comme les cours et états financiers, s’ajoutent textes, images, géolocalisation et traces numériques d’activité. La valeur d’une source alternative ne provient pas uniquement de sa nouveauté. Elle doit être reliée à une question économique, disponible à temps, suffisamment fiable et exploitable dans les conditions réelles de gestion. Une donnée très précise mais publiée après l’événement ne constitue pas une information prédictive utilisable à cette date.",
+      "points": [
+        "Technique Fonction et exemple",
+        "Apprentissage supervisé Prédire une cible connue dans les données d’entraînement : défaut ou croissance des ventes.",
+        "Apprentissage non supervisé Détecter une structure sans cible prédéfinie : groupes d’entreprises ou anomalies.",
+        "Apprentissage profond Utiliser des réseaux complexes, notamment pour images, textes ou relations non linéaires.",
+        "Traitement du langage Extraire thèmes, tonalité ou informations de documents et communications.",
+        "Préparer avant de modéliser",
+        "Une chaîne de travail solide collecte les données, les nettoie, les organise, construit des variables, entraîne le modèle puis évalue ses résultats. Le nettoyage traite doublons, incohérences d’unités, dates, valeurs manquantes et observations erronées. La visualisation aide à détecter des distributions inhabituelles ou une relation dominée par quelques points. Le surapprentissage apparaît lorsqu’un modèle mémorise trop les particularités de l’échantillon et généralise mal. Un jeu de test distinct, une validation adaptée au temps et une comparaison avec un modèle simple permettent d’évaluer plus honnêtement la performance. Les fuites d’information entre entraînement et test produisent des résultats artificiellement élevés.",
+        "L’intelligence artificielle ne dispense pas du jugement financier. La robustesse, l’explicabilité, les biais et les coûts de mise en œuvre comptent autant qu’un score statistique. Une relation prédictive peut disparaître si d’autres investisseurs l’exploitent, si les comportements changent ou si la source de données cesse d’être représentative."
+      ],
+      "example": "EXEMPLE 18 — Données de fréquentation — Des données de visites peuvent aider à prévoir les ventes d’un distributeur. Il faut vérifier leur couverture géographique, leur stabilité, le lien entre visites et achats et la date effective de disponibilité. Une modification du fournisseur de données peut ressembler à une accélération commerciale alors qu’elle reflète seulement un changement de mesure."
+    },
+    {
+      "title": "Révision quantitative : enchaîner les raisonnements",
+      "summary": "Un même placement, plusieurs mesures",
+      "points": [
+        "Un investisseur engage 1 000, reçoit un dividende de 40 et revend 1 080 après un an. Son rendement simple est (1 080 − 1 000 + 40)/1 000 = 12 %. Son rendement continu est ln(1,12) = 11,33 %. Si l’inflation est 3 %, le rendement réel est 1,12/1,03 − 1 = 8,74 %, avant fiscalité. Ces nombres répondent à des questions différentes et ne doivent pas être interchangés. Si un apport externe intervient en cours de période, la variation de valeur totale ne suffit plus à mesurer la performance du gérant. Le TWR découpe la période autour du flux puis chaîne les rendements ; le MWR recherche le taux qui égalise les valeurs actualisées des flux vécus par l’investisseur.",
+        "Situation Réflexe de calcul",
+        "Somme future à une date Actualiser avec un taux et un nombre de périodes cohérents.",
+        "Plusieurs rendements successifs Multiplier les facteurs 1 + R ; ne pas additionner les rendements simples.",
+        "Risque de portefeuille Calculer variances et covariances, puis prendre la racine.",
+        "Information nouvelle Distinguer probabilité du signal et probabilité du scénario après le signal.",
+        "Statistique significative Vérifier hypothèses, taille de l’effet et pertinence économique.",
+        "Cas de portefeuille",
+        "Deux actifs ont des poids de 50 %, des rendements attendus de 6 % et 10 %, des volatilités de 8 % et 16 %, et une corrélation nulle. Le rendement attendu du portefeuille est 8 %. Sa variance vaut 0,25 × 0,08² + 0,25 × 0,16² = 0,008 ; son écart-type est 8,94 %. Pour un seuil minimal de 2 %, le ratio de Roy est (8 % − 2 %)/8,94 % = 0,671. Sous normalité, la probabilité de passer sous ce seuil est Φ(−0,671), soit environ 25,1 %. Cette probabilité est une conséquence des paramètres et de l’hypothèse de normalité, pas une fréquence garantie pour l’année suivante.",
+        "QUESTION CORRIGÉE — Corrélation et régression",
+        "Une régression simple avec constante produit une corrélation de −0,70 entre X et Y. Le R² vaut 0,49, et non −0,70 ou 0,70. La pente est négative. Le modèle explique 49 % de la variation de Y dans l’échantillon ; il ne démontre pas que X cause Y.",
+        "Pour lire les tables statistiques, identifier d’abord la loi, les degrés de liberté et le caractère unilatéral ou bilatéral. La normale et Student sont symétriques, alors que χ² et F ne le sont pas. Un seuil critique choisi dans la mauvaise queue peut inverser la conclusion même lorsque la statistique a été calculée correctement."
+      ],
+      "example": ""
+    }
+  ]
+}

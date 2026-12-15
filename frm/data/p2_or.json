@@ -1,0 +1,274 @@
+{
+  "number": 7,
+  "part": 2,
+  "session": 2,
+  "shortCode": "OR",
+  "name": "Operational Risk and Resilience",
+  "weightLabel": "20 % (Part II)",
+  "weightMid": 20,
+  "sectionsRef": "OR 4 · OR 18 · OR 21–24",
+  "summary": "Attribution du capital & RAROC / ARAROC, ratios prudentiels Bâle III (CET1, Tier 1, levier, LCR, NSFR), plancher de sortie (Output Floor) et approche SMA du risque opérationnel.",
+  "syntheses": [
+    {
+      "title": "Capital économique, RAROC et ARAROC (OR 4, OR 18)",
+      "summary": "Le RAROC compare la rentabilité économique nette des pertes attendues au capital économique consommé ; l'ARAROC corrige le RAROC du risque systématique du marché.",
+      "points": [
+        "RAROC = (Revenus − Coûts − EL + Rendement du capital − Impôts) / Capital Économique.",
+        "Décision d'allocation : un projet crée de la valeur si RAROC > Coût des fonds propres (hurdle rate) ou si ARAROC = RAROC − β_E(R_m − R_f) > R_f.",
+        "Risque opérationnel : distribution de pertes agrégées = convolution Fréquence (Poisson) × Sévérité (Log-normale / GPD)."
+      ]
+    },
+    {
+      "title": "Réglementation Bâle III & Approche Standard SMA (OR 21–24)",
+      "summary": "Bâle III renforce la qualité des fonds propres (CET1), ajoute des coussins contracycliques/conservation, instaure LCR & NSFR et remplace l'AMA par la méthode SMA.",
+      "points": [
+        "Exigences Bâle III : CET1 ≥ 4,5 % (+ 2,5 % conservation = 7 %), Tier 1 ≥ 6 %, Total Capital ≥ 8 % des RWA ; Ratio de levier Tier 1 / Exposition ≥ 3 %.",
+        "Liquidité Bâle III : LCR ≥ 100 % (survie 30 jours en stress) et NSFR ≥ 100 % (stabilité du financement à 1 an).",
+        "SMA (Standardized Measurement Approach) : Capital OpRisk = BIC × ILM (combine taille d'activité BI et historique de pertes sur 10 ans via le Loss Component)."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-or-raroc",
+      "name": "RAROC & Adjusted RAROC (ARAROC) (OR 18)",
+      "latex": "\\text{RAROC} = \\frac{\\text{Revenus} - \\text{Coûts} - \\text{EL} + R_{\\text{cap}} - \\text{Impôts}}{\\text{Capital Économique}}, \\qquad \\text{ARAROC} = \\text{RAROC} - \\beta_E\\,[E(R_m) - R_f]",
+      "example": {
+        "given": "Revenus 18 M€, Coûts 4 M€, EL 2 M€, Capital Économique 80 M€ (avant impôts)",
+        "result": "RAROC = (18 − 4 − 2) / 80 = 15,0 %."
+      },
+      "qcmIds": [
+        "frm-or-q1"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{EL}",
+          "desc": "Perte attendue (toujours déduite du numérateur ! )"
+        },
+        {
+          "sym": "\\text{Critère}",
+          "desc": "Création de valeur si ARAROC > R_f (ou RAROC > R_f + β_E·ERP)"
+        }
+      ],
+      "tag": "Part II · OR"
+    },
+    {
+      "id": "frm-or-baselcap",
+      "name": "Ratios de solvabilité & Levier Bâle III (OR 22–23)",
+      "latex": "\\frac{\\text{CET1}}{\\text{RWA}} \\ge 4{,}5\\% \\;(+2{,}5\\%\\text{ CCB} = 7\\%), \\qquad \\frac{\\text{Tier 1}}{\\text{Exposition Totale}} \\ge 3\\%",
+      "example": {
+        "given": "Une banque avec 80 M€ de CET1 et 1 000 M€ de RWA a un ratio CET1 de 8,0 % (> 7,0 % avec CCB).",
+        "result": "Une banque avec 80 M€ de CET1 et 1 000 M€ de RWA a un ratio CET1 de 8,0 % (> 7,0 % avec CCB)."
+      },
+      "qcmIds": [
+        "frm-or-q2"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{CCB}",
+          "desc": "Capital Conservation Buffer (2,5 %) + Countercyclical Buffer (0–2,5 %) + surcharge G-SIB"
+        },
+        {
+          "sym": "\\text{Output Floor}",
+          "desc": "Les RWA modèles internes ≥ 72,5 % des RWA approche standard (Bâle III finalisé)"
+        }
+      ],
+      "tag": "Part II · OR"
+    },
+    {
+      "id": "frm-or-lcr",
+      "name": "Ratios de liquidité Bâle III : LCR & NSFR (OR 22)",
+      "latex": "\\text{LCR} = \\frac{\\text{HQLA}}{\\text{Sorties nettes de trésorerie (30 j)}} \\ge 100\\%, \\qquad \\text{NSFR} = \\frac{\\text{ASF}}{\\text{RSF}} \\ge 100\\%",
+      "example": {
+        "given": "HQLA = 120 M€, sorties brutes 30 j = 150 M€, entrées = 50 M€ (plafonnées à 75 % des sorties)",
+        "result": "Net = 100 M€ → LCR = 120 %."
+      },
+      "qcmIds": [
+        "frm-or-q3",
+        "frm-or-q4"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{HQLA}",
+          "desc": "High-Quality Liquid Assets (Niveau 1 : décote 0 % ; Niveau 2A : 15 % ; Niveau 2B : 25–50 %, plafond 40 %)"
+        },
+        {
+          "sym": "\\text{ASF / RSF}",
+          "desc": "Available Stable Funding / Required Stable Funding (horizon 1 an)"
+        }
+      ],
+      "tag": "Part II · OR"
+    },
+    {
+      "id": "frm-or-sma",
+      "name": "Bâle III Finalisé — Risque Opérationnel SMA (OR 24)",
+      "latex": "\\text{Capital}_{\\text{SMA}} = \\text{BIC} \\times \\text{ILM}, \\qquad \\text{ILM} = \\ln\\!\\left(e^1 - 1 + \\left(\\frac{\\text{LC}}{\\text{BIC}}\\right)^{0{,}8}\\right)",
+      "example": {
+        "given": "Si LC = BIC, alors ILM = ln(e − 1 + 1) = ln(e) = 1,00 ; si LC > BIC, ILM > 1 pénalise l'historique de pertes.",
+        "result": "Si LC = BIC, alors ILM = ln(e − 1 + 1) = ln(e) = 1,00 ; si LC > BIC, ILM > 1 pénalise l'historique de pertes."
+      },
+      "qcmIds": [
+        "frm-or-q5"
+      ],
+      "vars": [
+        {
+          "sym": "\\text{BIC}",
+          "desc": "Business Indicator Component (tranches marginales 12 %, 15 %, 18 % du BI)"
+        },
+        {
+          "sym": "\\text{LC}",
+          "desc": "Loss Component = 15 × perte opérationnelle annuelle moyenne sur 10 ans"
+        }
+      ],
+      "tag": "Part II · OR"
+    },
+    {
+      "id": "frm-or-lda",
+      "name": "Loss Distribution Approach (Fréquence × Sévérité) (OR 4)",
+      "latex": "E[S] = E[N]\\cdot E[X], \\qquad \\text{Var}(S) = E[N]\\,\\text{Var}(X) + \\text{Var}(N)\\,(E[X])^2",
+      "example": {
+        "given": "Pour Poisson(λ = 4) et sévérité moyenne 0,5 M€ : perte opérationnelle attendue E[S] = 4 × 0,5 = 2,0 M€.",
+        "result": "Pour Poisson(λ = 4) et sévérité moyenne 0,5 M€ : perte opérationnelle attendue E[S] = 4 × 0,5 = 2,0 M€."
+      },
+      "qcmIds": [
+        "frm-or-q1"
+      ],
+      "vars": [
+        {
+          "sym": "N",
+          "desc": "Nombre annuel d'incidents opérationnels (ex. loi de Poisson λ)"
+        },
+        {
+          "sym": "X",
+          "desc": "Sévérité d'un incident (ex. loi Log-normale ou GPD)"
+        }
+      ],
+      "tag": "Part II · OR"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-or-fc1",
+      "hasNum": false,
+      "question": "Quelle est la règle de décision d'un projet avec l'Adjusted RAROC (ARAROC) ?",
+      "answer": "Accepter le projet si ARAROC = RAROC − β_E[E(R_m) − R_f] > R_f (équivalent à RAROC > coût CAPM des fonds propres).",
+      "clues": [
+        "Comparer ARAROC à R_f."
+      ]
+    },
+    {
+      "id": "frm-or-fc2",
+      "hasNum": true,
+      "question": "Quel est le ratio CET1 minimum Bâle III incluant le Capital Conservation Buffer (CCB) ?",
+      "answer": "7,0 % des RWA (4,5 % minimum CET1 + 2,5 % CCB), hors coussins contracyclique et G-SIB.",
+      "clues": [
+        "4,5 % + 2,5 %."
+      ]
+    },
+    {
+      "id": "frm-or-fc3",
+      "hasNum": true,
+      "question": "Quel est le plafond des entrées de trésorerie admises au dénominateur du LCR ?",
+      "answer": "75 % des sorties brutes de trésorerie sur 30 jours (garantissant un dénominateur d'au moins 25 % des sorties brutes).",
+      "clues": [
+        "Plafond 75 %."
+      ]
+    },
+    {
+      "id": "frm-or-fc4",
+      "hasNum": true,
+      "question": "À quoi correspond l'Output Floor de Bâle III finalisé ?",
+      "answer": "Les RWA calculés par modèles internes d'une banque ne peuvent pas être inférieurs à 72,5 % des RWA calculés selon les approches standardisées.",
+      "clues": [
+        "72,5 %."
+      ]
+    },
+    {
+      "id": "frm-or-fc5",
+      "hasNum": true,
+      "question": "Dans l'approche SMA du risque opérationnel, que vaut l'Internal Loss Multiplier (ILM) si LC = BIC ?",
+      "answer": "ILM = ln(e − 1 + 1^0,8) = ln(e) = 1,00 exactement.",
+      "clues": [
+        "Cas neutre ILM = 1."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-or-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Une ligne métier génère 18 M€ de revenus, 4 M€ de coûts opérationnels et 2 M€ de pertes attendues (EL) pour un capital économique de 80 M€ (avant impôt, sans revenu sur capital). Quel est son RAROC ?",
+      "o": [
+        "12,5 %",
+        "15,0 %",
+        "17,5 %",
+        "20,0 %"
+      ],
+      "a": 1,
+      "hint": "Ne jamais oublier de retrancher l'EL au numérateur !",
+      "e": "RAROC = (18 − 4 − 2) / 80 = 12 / 80 = 15,0 %."
+    },
+    {
+      "id": "frm-or-q2",
+      "diff": "E",
+      "num": true,
+      "q": "Sous Bâle III, quel est le niveau minimum du ratio CET1 + Capital Conservation Buffer (CCB) ?",
+      "o": [
+        "4,5 %",
+        "6,0 %",
+        "7,0 %",
+        "8,5 %"
+      ],
+      "a": 2,
+      "hint": "CET1 min = 4,5 % ; CCB = 2,5 %.",
+      "e": "4,5 % + 2,5 % = 7,0 % des RWA."
+    },
+    {
+      "id": "frm-or-q3",
+      "diff": "E",
+      "num": true,
+      "q": "Une banque détient 120 M€ de HQLA ; ses sorties de trésorerie stressées à 30 jours valent 150 M€ et ses entrées éligibles 50 M€. Quel est son LCR ?",
+      "o": [
+        "80 %",
+        "100 %",
+        "120 %",
+        "150 %"
+      ],
+      "a": 2,
+      "hint": "Vérifie que les entrées (50 M€) sont sous le plafond de 75 % × 150 = 112,5 M€, puis LCR = HQLA / (Sorties − Entrées).",
+      "e": "Sorties nettes = 150 − 50 = 100 M€ → LCR = 120 / 100 = 120 % (≥ 100 %, conforme)."
+    },
+    {
+      "id": "frm-or-q4",
+      "diff": "M",
+      "num": false,
+      "q": "Quel ratio Bâle III vise spécifiquement à limiter la transformation excessive d'échéances à horizon 1 an ?",
+      "o": [
+        "Le LCR",
+        "Le NSFR (Net Stable Funding Ratio)",
+        "Le ratio de levier",
+        "L'Output Floor"
+      ],
+      "a": 1,
+      "hint": "LCR = 30 jours ; NSFR = 1 an.",
+      "e": "Le NSFR = ASF / RSF ≥ 100 % impose un financement stable à horizon d'un an."
+    },
+    {
+      "id": "frm-or-q5",
+      "diff": "M",
+      "num": false,
+      "q": "Dans la méthode SMA de Bâle III finalisé pour le risque opérationnel, si le Loss Component (LC) dépasse le Business Indicator Component (BIC), alors l'ILM est :",
+      "o": [
+        "Inférieur à 1",
+        "Égal à 1",
+        "Supérieur à 1 (augmentant l'exigence en capital)",
+        "Nul"
+      ],
+      "a": 2,
+      "hint": "ILM = ln(e − 1 + (LC/BIC)^0,8).",
+      "e": "Si LC > BIC, alors (LC/BIC)^0,8 > 1 donc ILM > ln(e) = 1, ce qui majore le capital requis."
+    }
+  ],
+  "index": 6
+}

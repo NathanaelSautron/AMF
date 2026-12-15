@@ -1,0 +1,273 @@
+{
+  "number": 8,
+  "part": 2,
+  "session": 2,
+  "shortCode": "LR",
+  "name": "Liquidity and Treasury Risk Measurement",
+  "weightLabel": "15 % (Part II)",
+  "weightMid": 15,
+  "sectionsRef": "LR 1–17",
+  "summary": "Liquidity-Adjusted VaR (LVaR), effet de levier & financement Repo (haircuts), gestion actif-passif (Duration Gap) et Liquidity Transfer Pricing (LTP).",
+  "syntheses": [
+    {
+      "title": "Liquidité de marché (LVaR) et Liquidité de financement (Repo & Levier) (LR 1–13)",
+      "summary": "La liquidité de marché coûte le demi-spread bid-ask (variable en stress) ; la liquidité de financement expose aux appels de marge et hausses brutales de haircuts sur les repos.",
+      "points": [
+        "LVaR à spread constant = VaR + ½ × s × V. En stress (spread exogène aléatoire) : LVaR = VaR + ½(μ_s + z_α σ_s) × V.",
+        "Effet de levier (L = Actifs / Equity) : ROE = L·r_A − (L − 1)·r_D. L'effet amplifie gains ET pertes et peut déclencher des ventes forcées (fire sales).",
+        "Repo : financement collatéralisé où le prêteur applique un haircut h = (Valeur collatéral − Cash prêté) / Valeur collatéral."
+      ]
+    },
+    {
+      "title": "ALM (Duration Gap) et Liquidity Transfer Pricing (LR 14–17)",
+      "summary": "Le Duration Gap mesure la sensibilité des fonds propres bancaires aux taux ; le LTP facture chaque métier à son vrai coût de liquidité (y compris les lignes confirmées non tirées).",
+      "points": [
+        "Duration Gap : D_gap = D_A − (L/A)·D_L. Variation des fonds propres : ΔE ≈ −D_gap × A × Δy / (1+y).",
+        "Immobilisation des fonds propres face aux taux : viser D_gap = 0, soit D_A = (L/A)·D_L (et non D_A = D_L !).",
+        "LTP (Liquidity Transfer Pricing) : un système mal calibré (coût moyen au lieu de coût marginal) subventionne les prêts longs illiquides et fragilise la banque."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "frm-lr-lvar",
+      "name": "Liquidity-Adjusted VaR (LVaR) — Spread constant & exogène (LR 1)",
+      "latex": "\\text{LVaR}_{\\text{const}} = \\text{VaR} + \\frac{1}{2}\\,s\\,V, \\qquad \\text{LVaR}_{\\text{exog}} = \\text{VaR} + \\frac{1}{2}(\\mu_s + z_\\alpha\\,\\sigma_s)\\,V",
+      "example": {
+        "given": "V = 10 M€, VaR = 500 000 €, μ_s = 0,40 %, σ_s = 0,20 %, z_99% = 2,326",
+        "result": "Coût liquidité = ½(0,004 + 0,00465) × 10 M€ = 43 260 € → LVaR = 543 260 €."
+      },
+      "qcmIds": [
+        "frm-lr-q1"
+      ],
+      "vars": [
+        {
+          "sym": "s",
+          "desc": "Spread bid-ask proportionnel (Ask − Bid) / Mid"
+        },
+        {
+          "sym": "\\mu_s,\\, \\sigma_s",
+          "desc": "Moyenne et écart-type du spread proportionnel en régime de stress"
+        }
+      ],
+      "tag": "Part II · LR"
+    },
+    {
+      "id": "frm-lr-leverage",
+      "name": "Effet de levier sur le ROE (LR 2)",
+      "latex": "\\text{ROE} = L\\,r_A - (L - 1)\\,r_D = r_A + (L - 1)(r_A - r_D), \\qquad L = \\frac{A}{E}",
+      "example": {
+        "given": "L = 10, r_A = 6 %, r_D = 4 %",
+        "result": "ROE = 6 % + 9 × 2 % = 24 % ; mais si r_A = 2 %, ROE chute à −16 % !"
+      },
+      "qcmIds": [
+        "frm-lr-q2"
+      ],
+      "vars": [
+        {
+          "sym": "L = A/E",
+          "desc": "Ratio de levier (Actifs totaux / Capitaux propres)"
+        },
+        {
+          "sym": "r_A,\\, r_D",
+          "desc": "Rendement des actifs et coût de la dette"
+        }
+      ],
+      "tag": "Part II · LR"
+    },
+    {
+      "id": "frm-lr-repo",
+      "name": "Financement Repo : Haircut & Prix de rachat (LR 13)",
+      "latex": "\\text{Cash prêté} = V_{\\text{collat}}(1 - h), \\qquad \\text{Intérêt Repo} = \\text{Cash} \\times r_{\\text{repo}} \\times \\frac{\\text{jours}}{360}",
+      "example": {
+        "given": "Collatéral 100 M€, haircut 5 %",
+        "result": "Cash prêté = 95 M€. Si le haircut passe à 15 % au renouvellement, l'emprunteur doit trouver 10 M€ de cash !"
+      },
+      "qcmIds": [
+        "frm-lr-q3"
+      ],
+      "vars": [
+        {
+          "sym": "h",
+          "desc": "Haircut (décote protectrice exigée par le prêteur de cash)"
+        },
+        {
+          "sym": "\\text{Risque}",
+          "desc": "En crise, le haircut grimpe (ex. de 2 % à 20 %), créant un besoin brutal de cash"
+        }
+      ],
+      "tag": "Part II · LR"
+    },
+    {
+      "id": "frm-lr-dgap",
+      "name": "ALM — Duration Gap & Sensibilité des fonds propres (LR 17)",
+      "latex": "D_{\\text{gap}} = D_A - \\frac{L}{A}\\,D_L, \\qquad \\Delta E \\approx -D_{\\text{gap}} \\times A \\times \\frac{\\Delta y}{1 + y}",
+      "example": {
+        "given": "A = 1 000 M€, L = 900 M€, D_A = 5,0, D_L = 2,0",
+        "result": "D_gap = 5,0 − 0,9 × 2,0 = 3,2 ans."
+      },
+      "qcmIds": [
+        "frm-lr-q4"
+      ],
+      "vars": [
+        {
+          "sym": "D_A,\\, D_L",
+          "desc": "Durations moyennes pondérées de l'Actif (A) et du Passif (L)"
+        },
+        {
+          "sym": "D_{\\text{gap}} > 0",
+          "desc": "Actifs plus longs que passifs : une hausse des taux (+Δy) fait BAISSER les fonds propres E"
+        }
+      ],
+      "tag": "Part II · LR"
+    },
+    {
+      "id": "frm-lr-cip",
+      "name": "Base de change (Cross-Currency Basis) — CIP Lost (LR 16)",
+      "latex": "\\left(1 + r_{\\text{USD}}\\right) = \\left(1 + r_{\\text{EUR}} + b\\right)\\frac{F}{S}",
+      "example": {
+        "given": "Une basis EUR/USD de −30 bps indique qu'emprunter synthétiquement des USD via swap FX coûte 30 bps de plus que le taux cash USD.",
+        "result": "Une basis EUR/USD de −30 bps indique qu'emprunter synthétiquement des USD via swap FX coûte 30 bps de plus que le taux cash USD."
+      },
+      "qcmIds": [
+        "frm-lr-q5"
+      ],
+      "vars": [
+        {
+          "sym": "b",
+          "desc": "Cross-currency basis (< 0 lorsque la demande de financement en USD dépasse l'offre)"
+        },
+        {
+          "sym": "\\text{Cause}",
+          "desc": "Contraintes de bilan bancaire (ratio de levier Bâle III) limitant l'arbitrage FX"
+        }
+      ],
+      "tag": "Part II · LR"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "frm-lr-fc1",
+      "hasNum": true,
+      "question": "Pourquoi multiplie-t-on le spread bid-ask par ½ dans la formule de LVaR ?",
+      "answer": "Parce que la position est valorisée au prix mid (milieu de fourchette) : liquider au bid ou acheter à l'ask ne coûte que la moitié du spread total.",
+      "clues": [
+        "Distance entre mid et bid."
+      ]
+    },
+    {
+      "id": "frm-lr-fc2",
+      "hasNum": false,
+      "question": "Quelle condition immunise les capitaux propres bancaires (ΔE = 0) face à un choc parallèle des taux ?",
+      "answer": "D_gap = 0, soit D_A = (L/A) × D_L (et NON D_A = D_L, car A > L).",
+      "clues": [
+        "Pondérer D_L par L/A."
+      ]
+    },
+    {
+      "id": "frm-lr-fc3",
+      "hasNum": false,
+      "question": "Quel est le risque principal du financement par Repo court terme en période de stress ?",
+      "answer": "Le risque de refinancement (rollover risk) et la hausse soudaine des haircuts qui obligent à vendre des actifs à prix bradés (fire sales).",
+      "clues": [
+        "Spirale de liquidité / haircuts."
+      ]
+    },
+    {
+      "id": "frm-lr-fc4",
+      "hasNum": false,
+      "question": "Quelle est la bonne pratique en Liquidity Transfer Pricing (LTP) ?",
+      "answer": "Facturer les métiers au coût MARGINAL de financement (en intégrant maturité et liquidité contingente) plutôt qu'au coût moyen historique.",
+      "clues": [
+        "Coût marginal vs coût moyen."
+      ]
+    },
+    {
+      "id": "frm-lr-fc5",
+      "hasNum": false,
+      "question": "Si le Duration Gap d'une banque est positif (D_gap > 0), quel mouvement de taux menace ses fonds propres ?",
+      "answer": "Une HAUSSE des taux d'intérêt : la valeur de marché des actifs longs baisse plus vite que celle des passifs courts, érodant E.",
+      "clues": [
+        "ΔE ≈ −D_gap · A · Δy/(1+y)."
+      ]
+    }
+  ],
+  "qcm": [
+    {
+      "id": "frm-lr-q1",
+      "diff": "E",
+      "num": true,
+      "q": "Une position de 10 M€ a une VaR normale de 500 000 € et un spread bid-ask constant de 0,60 %. Quelle est sa LVaR ?",
+      "o": [
+        "515 000 €",
+        "530 000 €",
+        "560 000 €",
+        "620 000 €"
+      ],
+      "a": 1,
+      "hint": "LVaR = VaR + ½ × s × V.",
+      "e": "Coût de liquidité = 0,5 × 0,006 × 10 M€ = 30 000 € → LVaR = 530 000 €."
+    },
+    {
+      "id": "frm-lr-q2",
+      "diff": "E",
+      "num": true,
+      "q": "Un fonds a un levier L = A/E = 10, un coût de dette de 4 % et un rendement d'actifs de 2 %. Quel est son ROE ?",
+      "o": [
+        "−16 %",
+        "−6 %",
+        "+2 %",
+        "+20 %"
+      ],
+      "a": 0,
+      "hint": "ROE = r_A + (L − 1)(r_A − r_D).",
+      "e": "ROE = 2 % + 9 × (2 % − 4 %) = 2 % − 18 % = −16 %."
+    },
+    {
+      "id": "frm-lr-q3",
+      "diff": "M",
+      "num": true,
+      "q": "Une banque finance 100 M€ d'obligations en repo avec un haircut de 5 %. Si le haircut passe à 15 % au renouvellement, quel montant de cash supplémentaire doit-elle mobiliser ?",
+      "o": [
+        "5 M€",
+        "10 M€",
+        "15 M€",
+        "20 M€"
+      ],
+      "a": 1,
+      "hint": "Cash initial = 95 M€ ; nouveau cash prêté = 85 M€.",
+      "e": "Le financement chute de 95 M€ à 85 M€ : la banque doit combler 10 M€ immédiatement."
+    },
+    {
+      "id": "frm-lr-q4",
+      "diff": "M",
+      "num": true,
+      "q": "Une banque possède A = 1 000 M€ (D_A = 5 ans) et L = 900 M€ (D_L = 2 ans). Quel est son Duration Gap ?",
+      "o": [
+        "1,8 ans",
+        "3,0 ans",
+        "3,2 ans",
+        "3,5 ans"
+      ],
+      "a": 2,
+      "hint": "D_gap = D_A − (L/A)·D_L.",
+      "e": "D_gap = 5,0 − (900/1 000) × 2,0 = 5,0 − 1,8 = 3,2 ans."
+    },
+    {
+      "id": "frm-lr-q5",
+      "diff": "M",
+      "num": false,
+      "q": "Depuis la crise de 2008, quelle est la cause majeure des déviations persistantes de la Covered Interest Parity (cross-currency basis non nulle) ?",
+      "o": [
+        "La disparition des contrats forwards FX",
+        "Les contraintes de bilan et de capital réglementaire limitant l'arbitrage bancaire",
+        "L'absence de taux sans risque en Europe",
+        "L'interdiction légale du trading FX"
+      ],
+      "a": 1,
+      "hint": "Contraintes de bilan (levier Bâle III) et coût du dollar.",
+      "e": "Les exigences de bilan (ratio de levier, G-SIB) rendent coûteux l'arbitrage CIP, laissant subsister une cross-currency basis."
+    }
+  ],
+  "index": 7
+}

@@ -1,0 +1,909 @@
+{
+  "id": "t04-fsa",
+  "index": 3,
+  "number": 4,
+  "name": "Financial Statement Analysis",
+  "session": 1,
+  "weightLabel": "11–14 %",
+  "weightMid": 12.5,
+  "tabs": [
+    "synthesis",
+    "comparison",
+    "calc",
+    "formulas",
+    "flashcards",
+    "qcm"
+  ],
+  "summary": "Lecture et analyse des états financiers (compte de résultat, bilan, flux de trésorerie), ratios (DuPont, EPS), stocks, immobilisations, impôts différés et écarts IFRS vs US GAAP.",
+  "los": [
+    "Analyser le lien entre compte de résultat, bilan et tableau des flux de trésorerie (méthodes directe et indirecte).",
+    "Calculer et décomposer le ROE (DuPont), le BPA de base et dilué (Basic & Diluted EPS) ainsi que les Free Cash Flows (FCFF/FCFE).",
+    "Évaluer l'impact comptable des méthodes de stocks (FIFO, LIFO, coût moyen), des amortissements et des impôts différés (DTA/DTL).",
+    "Distinguer les principaux traitements divergents entre IFRS et US GAAP."
+  ],
+  "maps": [],
+  "comparison": {
+    "title": "Tableau comparatif clé · IFRS vs US GAAP (CFA® Level I)",
+    "subtitle": "Les 8 divergences majeures les plus fréquemment testées à l'examen.",
+    "columns": [
+      "Sujet comptable",
+      "IFRS",
+      "US GAAP",
+      "Impact analytique clé"
+    ],
+    "rows": [
+      {
+        "topic": "Valorisation des stocks (Inventories)",
+        "colA": "FIFO et coût moyen uniquement (LIFO interdit).",
+        "colB": "FIFO, coût moyen et LIFO autorisés.",
+        "impact": "En période d'inflation, LIFO réduit le résultat net et l'impôt mais abaisse la valeur comptable des stocks (utiliser la LIFO reserve pour comparer)."
+      },
+      {
+        "topic": "Reprise de dépréciation des stocks",
+        "colA": "Autorisée jusqu'au coût historique initial.",
+        "colB": "Interdite une fois la dépréciation comptabilisée.",
+        "impact": "En IFRS, une reprise améliore la marge brute (réduit le COGS) lors de la période de reprise."
+      },
+      {
+        "topic": "Intérêts payés (Cash Flow Statement)",
+        "colA": "Choix entre CFO (exploitation) ou CFF (financement).",
+        "colB": "Obligatoirement en CFO (exploitation).",
+        "impact": "Reclasser les intérêts payés pour comparer le CFO d'une société IFRS et d'une société US GAAP."
+      },
+      {
+        "topic": "Dividendes versés (Cash Flow)",
+        "colA": "Choix entre CFF (financement) ou CFO.",
+        "colB": "Obligatoirement en CFF (financement).",
+        "impact": "Attention aux entreprises IFRS qui classent les dividendes en CFO : cela réduit mécaniquement leur CFO."
+      },
+      {
+        "topic": "Frais de développement (R&D)",
+        "colA": "Recherche en charges ; Développement capitalisé si faisabilité technique et commerciale démontrée.",
+        "colB": "R&D passés en charges (sauf logiciels destinés à la vente après faisabilité).",
+        "impact": "La capitalisation en IFRS augmente l'actif, le résultat initial et le CFO (dépense classée en CFI)."
+      },
+      {
+        "topic": "Réévaluation des immobilisations (PP&E)",
+        "colA": "Modèle du coût OU modèle de réévaluation autorisé.",
+        "colB": "Modèle du coût uniquement (réévaluation à la hausse interdite).",
+        "impact": "Une réévaluation à la hausse en IFRS passe en OCI (réserve de réévaluation) et augmente les capitaux propres."
+      },
+      {
+        "topic": "Reprise de perte de valeur (Impairment PP&E)",
+        "colA": "Autorisée pour actifs amortissables (jamais sur le goodwill).",
+        "colB": "Interdite pour les actifs détenus pour utilisation.",
+        "impact": "Asymétrie conservatrice en US GAAP : les pertes de valeur ne se reprennent pas."
+      },
+      {
+        "topic": "Contrats de location (Leases — preneur)",
+        "colA": "Modèle unique (droit d'utilisation + dette au bilan pour presque tous les baux).",
+        "colB": "Deux types au compte de résultat (Finance Lease vs Operating Lease), mais les deux au bilan.",
+        "impact": "En US GAAP Operating Lease, charge locative linéaire ; en IFRS / Finance Lease, amortissement + intérêts (front-loaded)."
+      }
+    ]
+  },
+  "calculations": [
+    {
+      "id": "cfa-t04-calc1",
+      "category": "Rentabilité · DuPont",
+      "title": "Décomposition DuPont à 3 facteurs du ROE",
+      "prompt": "Une entreprise dégage une marge nette (Net Profit Margin) de 10 %, une rotation des actifs (Asset Turnover) de 1,5× et un levier financier (Assets / Equity) de 2,0×. Quel est son ROE ?",
+      "inputs": [
+        {
+          "label": "Net Profit Margin",
+          "value": "10 %"
+        },
+        {
+          "label": "Asset Turnover",
+          "value": "1,5×"
+        },
+        {
+          "label": "Financial Leverage",
+          "value": "2,0×"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Formule DuPont 3 facteurs",
+          "detail": "ROE = Marge nette × Rotation des actifs × Levier financier.",
+          "latex": "\\text{ROE} = \\frac{\\text{NI}}{\\text{Sales}} \\times \\frac{\\text{Sales}}{\\text{Assets}} \\times \\frac{\\text{Assets}}{\\text{Equity}}"
+        },
+        {
+          "title": "Calcul final",
+          "detail": "0,10 × 1,5 × 2,0 = 0,30, soit 30 %.",
+          "latex": "\\text{ROE} = 10\\% \\times 1{,}5 \\times 2{,}0 = 30{,}0\\%"
+        }
+      ],
+      "answer": "ROE = 30,0 % (dont ROA = 10 % × 1,5 = 15 %)",
+      "trap": "Un ROE élevé tiré uniquement par un levier financier excessif comporte un risque de solvabilité beaucoup plus fort qu'un ROE tiré par les marges ou la rotation."
+    },
+    {
+      "id": "cfa-t04-calc2",
+      "category": "Compte de résultat · EPS",
+      "title": "BPA de base (Basic EPS) et BPA dilué (Diluted EPS)",
+      "prompt": "Résultat net = 500 000 €, dividendes préférentiels = 50 000 €, 100 000 actions ordinaires. La société a émis 1 000 obligations convertibles (chacune convertible en 20 actions) versant 40 000 € d'intérêts annuels. Taux d'impôt = 25 %. Calculez Basic EPS et Diluted EPS.",
+      "inputs": [
+        {
+          "label": "NI − Pref. Div.",
+          "value": "450 000 €"
+        },
+        {
+          "label": "Actions moyennes",
+          "value": "100 000"
+        },
+        {
+          "label": "Convertibles",
+          "value": "+20 000 actions · Intérêts 40 000 € (t=25 %)"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Basic EPS",
+          "detail": "(500 000 − 50 000) / 100 000 = 4,50 € par action.",
+          "latex": "\\text{Basic EPS} = \\frac{450\\,000}{100\\,000} = 4{,}50\\text{ €}"
+        },
+        {
+          "title": "Test de dilution (if-converted method)",
+          "detail": "Économie d'intérêts après impôt = 40 000 × (1 − 0,25) = 30 000 €. Effet marginal = 30 000 / 20 000 = 1,50 € < 4,50 € → l'obligation est bien dilutive.",
+          "latex": "\\frac{30\\,000}{20\\,000} = 1{,}50 < 4{,}50 \\Rightarrow \\text{Dilutive}"
+        },
+        {
+          "title": "Diluted EPS",
+          "detail": "(450 000 + 30 000) / (100 000 + 20 000) = 480 000 / 120 000 = 4,00 €.",
+          "latex": "\\text{Diluted EPS} = \\frac{480\\,000}{120\\,000} = 4{,}00\\text{ €}"
+        }
+      ],
+      "answer": "Basic EPS = 4,50 € · Diluted EPS = 4,00 €",
+      "trap": "Si un titre convertible est anti-dilutif (ratio marginal > Basic EPS), il est EXCLU du calcul : Diluted EPS ne peut jamais dépasser Basic EPS."
+    },
+    {
+      "id": "cfa-t04-calc3",
+      "category": "Flux de trésorerie",
+      "title": "Calcul du Free Cash Flow to the Firm (FCFF) à partir du CFO",
+      "prompt": "Une société US GAAP affiche un CFO de 220 M€, des charges d'intérêts payées de 30 M€ (taux d'impôt 25 %) et des investissements nets (CapEx) de 70 M€. Calculez son FCFF.",
+      "inputs": [
+        {
+          "label": "CFO (US GAAP)",
+          "value": "220 M€"
+        },
+        {
+          "label": "Intérêts payés (t=25 %)",
+          "value": "30 M€"
+        },
+        {
+          "label": "CapEx net",
+          "value": "70 M€"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Réintégration des intérêts après impôt",
+          "detail": "En US GAAP, les intérêts payés ont déjà été déduits du CFO : on rajoute Int × (1 − t) = 30 × 0,75 = 22,5 M€.",
+          "latex": "\\text{Int}(1 - t) = 30 \\times 0{,}75 = 22{,}5\\text{ M€}"
+        },
+        {
+          "title": "Déduction des CapEx",
+          "detail": "FCFF = 220 + 22,5 − 70 = 172,5 M€.",
+          "latex": "\\text{FCFF} = 220 + 22{,}5 - 70 = 172{,}5\\text{ M€}"
+        }
+      ],
+      "answer": "FCFF = 172,5 M€",
+      "trap": "En IFRS, si les intérêts payés étaient déjà classés en CFF (financement), il ne faut PAS les rajouter au CFO !"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "cfa-t04-fc1",
+      "question": "En période de hausse des prix et de stocks stables/croissants, quel est l'effet du LIFO par rapport au FIFO sur le COGS, le résultat net et les stocks ?",
+      "expectation": "Sens des 3 postes comptables",
+      "clues": [
+        "LIFO écoule d'abord les achats récents (plus chers)"
+      ],
+      "bullets": [
+        {
+          "text": "COGS plus élevé · Résultat net plus faible · Impôts plus faibles (donc CFO plus élevé !).",
+          "depth": 0
+        },
+        {
+          "text": "Valeur des stocks au bilan plus faible (coûts anciens).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc2",
+      "question": "Quelle méthode utilise-t-on pour calculer l'effet dilutif des stock-options et warrants sur le Diluted EPS ?",
+      "expectation": "Nom et mécanique",
+      "clues": [
+        "Hypothèse de rachat d'actions au cours moyen"
+      ],
+      "bullets": [
+        {
+          "text": "Treasury Stock Method : les options dans la monnaie (prix d'exercice < cours moyen) sont présumées exercées, et le produit encaissé sert à racheter des actions au cours moyen de la période.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc3",
+      "question": "Quand naît un passif d'impôt différé (Deferred Tax Liability — DTL) ?",
+      "expectation": "Lien entre résultat comptable et résultat fiscal",
+      "clues": [
+        "Amortissement fiscal accéléré > amortissement comptable"
+      ],
+      "bullets": [
+        {
+          "text": "Lorsque la charge d'impôt comptable (Income Tax Expense) excède l'impôt exigible (Taxes Payable) de manière temporaire (ex. amortissement fiscal plus rapide).",
+          "depth": 0
+        },
+        {
+          "text": "Si la DTL ne doit probablement jamais se renverser (croissance continue), les analystes la traitent souvent comme des capitaux propres.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc4",
+      "question": "Comment convertir des stocks LIFO en équivalent FIFO ?",
+      "expectation": "Formule avec la LIFO Reserve",
+      "clues": [
+        "FIFO Inventory = LIFO Inventory + ?"
+      ],
+      "bullets": [
+        {
+          "text": "Stocks FIFO = Stocks LIFO + LIFO Reserve.",
+          "depth": 0
+        },
+        {
+          "text": "COGS FIFO = COGS LIFO − Δ(LIFO Reserve).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc5",
+      "question": "Quel est l'effet sur le bilan et les flux de trésorerie de capitaliser une dépense au lieu de la passer immédiatement en charge ?",
+      "expectation": "Effet initial sur résultat, actif, CFO et CFI",
+      "clues": [
+        "Dépense basculée de CFO vers CFI"
+      ],
+      "bullets": [
+        {
+          "text": "Résultat net initial, actifs et capitaux propres plus élevés ; CFO plus élevé mais CFI plus négatif (total cash flow inchangé).",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc6",
+      "question": "Quelle différence entre amortissement linéaire (straight-line) et dégressif (accelerated) au début de vie d'un actif ?",
+      "expectation": "Impact sur résultat net, impôts et ROA initial",
+      "clues": [
+        "Dégressif = charge plus forte au départ"
+      ],
+      "bullets": [
+        {
+          "text": "En dégressif : dotation initiale plus élevée → résultat net et actifs nets initiaux plus faibles, impôt différé moindre si fiscalement identique.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc7",
+      "question": "Dans le ratio de liquidité immédiate (Quick Ratio / Acid-Test), quel actif courant est exclu par rapport au Current Ratio ?",
+      "expectation": "Actifs inclus au numérateur",
+      "clues": [
+        "On exclut les stocks et charges constatées d'avance"
+      ],
+      "bullets": [
+        {
+          "text": "Quick Ratio = (Cash + Valeurs mobilières court terme + Créances clients) / Passifs courants.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    },
+    {
+      "id": "cfa-t04-fc8",
+      "question": "Qu'indique un ratio d'accruals (comptabilité d'engagement) anormalement élevé par rapport au CFO ?",
+      "expectation": "Qualité des bénéfices (Earnings Quality)",
+      "clues": [
+        "Résultat comptable non soutenu par du cash"
+      ],
+      "bullets": [
+        {
+          "text": "Une part importante du résultat provient d'écritures non monétaires (accruals) plutôt que de flux de trésorerie réels : qualité des bénéfices plus faible et risque de révision ultérieure.",
+          "depth": 0
+        }
+      ],
+      "hasNum": false
+    }
+  ],
+  "qcm": [],
+  "formulas": [
+    {
+      "id": "cfa-fm-dupont",
+      "name": "Décomposition DuPont du ROE (3 facteurs)",
+      "tag": "Ratios · Clé",
+      "summary": "Identifie si la rentabilité des fonds propres provient des marges, de l'efficacité opérationnelle ou du levier financier.",
+      "latex": "\\text{ROE} = \\frac{\\text{Net Income}}{\\text{Revenue}} \\times \\frac{\\text{Revenue}}{\\text{Avg. Assets}} \\times \\frac{\\text{Avg. Assets}}{\\text{Avg. Equity}}",
+      "vars": [
+        {
+          "sym": "\\text{Net Margin}",
+          "desc": "Marge nette (rentabilité des ventes)"
+        },
+        {
+          "sym": "\\text{Asset Turnover}",
+          "desc": "Rotation des actifs (efficacité)"
+        },
+        {
+          "sym": "\\text{Leverage}",
+          "desc": "Multiplicateur de levier financier (Actifs / Capitaux propres)"
+        }
+      ],
+      "example": {
+        "given": "Marge nette = 10 %, Rotation des actifs = 1,5×, Levier = 2,0×.",
+        "calcLatex": "\\text{ROE} = 10\\% \\times 1{,}5 \\times 2{,}0 = 30{,}0\\%",
+        "result": "ROE = 30,0 % (avec ROA = 15,0 %)."
+      },
+      "qcmIds": [
+        "cfa-t04-q3"
+      ]
+    },
+    {
+      "id": "cfa-fm-deps",
+      "name": "BPA dilué (Diluted EPS — méthode If-Converted)",
+      "tag": "Compte de résultat",
+      "summary": "Intègre les obligations convertibles dilutives en ajoutant l'économie d'intérêts après impôt au numérateur et les actions nouvelles au dénominateur.",
+      "latex": "\\text{Diluted EPS} = \\frac{\\text{NI} - \\text{Pref. Div} + \\text{Int}_{\\text{conv}}(1 - t)}{\\text{WASO} + \\Delta\\text{Shares}_{\\text{conv}}}",
+      "vars": [
+        {
+          "sym": "\\text{NI} - \\text{Pref. Div}",
+          "desc": "Résultat net part des actionnaires ordinaires"
+        },
+        {
+          "sym": "\\text{Int}_{\\text{conv}}(1-t)",
+          "desc": "Intérêts des convertibles économisés après impôt"
+        },
+        {
+          "sym": "\\text{WASO}",
+          "desc": "Nombre moyen pondéré d'actions ordinaires en circulation"
+        }
+      ],
+      "example": {
+        "given": "NI − Pref = 450 000 €, WASO = 100 000, Intérêts conv. = 40 000 € (t = 25 %), +20 000 actions.",
+        "calcLatex": "\\text{Diluted EPS} = \\frac{450\\,000 + 40\\,000(0{,}75)}{100\\,000 + 20\\,000} = 4{,}00\\text{ €}",
+        "result": "4,00 € (dilutif par rapport au Basic EPS de 4,50 €)."
+      },
+      "qcmIds": [
+        "cfa-t04-q4"
+      ]
+    },
+    {
+      "id": "cfa-fm-fcff",
+      "name": "Free Cash Flow to the Firm (FCFF) à partir du CFO",
+      "tag": "Cash Flows",
+      "summary": "Flux disponible pour l'ensemble des apporteurs de capitaux (dette + fonds propres) après investissements.",
+      "latex": "\\text{FCFF} = \\text{CFO} + \\text{Int}(1 - t) - \\text{FCInv}",
+      "vars": [
+        {
+          "sym": "\\text{CFO}",
+          "desc": "Flux de trésorerie d'exploitation (Cash Flow from Operations)"
+        },
+        {
+          "sym": "\\text{Int}(1-t)",
+          "desc": "Intérêts payés après impôt (à ajouter si déduits du CFO, ex. US GAAP)"
+        },
+        {
+          "sym": "\\text{FCInv}",
+          "desc": "Investissements nets en immobilisations (CapEx net)"
+        }
+      ],
+      "example": {
+        "given": "CFO (US GAAP) = 220 M€, Intérêts = 30 M€ (t = 25 %), CapEx net = 70 M€.",
+        "calcLatex": "\\text{FCFF} = 220 + 30(0{,}75) - 70 = 172{,}5\\text{ M€}",
+        "result": "FCFF = 172,5 M€."
+      },
+      "qcmIds": [
+        "cfa-t04-q5"
+      ]
+    },
+    {
+      "id": "cfa-fm-lifo",
+      "name": "Ajustement LIFO vers FIFO (LIFO Reserve)",
+      "tag": "IFRS vs US GAAP",
+      "summary": "Permet de rendre comparables les stocks et le COGS d'une société en LIFO (US GAAP) avec une société en FIFO (IFRS).",
+      "latex": "\\text{Inv}_{\\text{FIFO}} = \\text{Inv}_{\\text{LIFO}} + \\text{LIFO Reserve} \\quad;\\quad \\text{COGS}_{\\text{FIFO}} = \\text{COGS}_{\\text{LIFO}} - \\Delta\\text{LIFO Reserve}",
+      "vars": [
+        {
+          "sym": "\\text{LIFO Reserve}",
+          "desc": "Différence cumulée entre valorisation FIFO et LIFO (indiquée en annexe)"
+        },
+        {
+          "sym": "\\Delta\\text{LIFO Reserve}",
+          "desc": "Variation de la réserve entre clôture et ouverture"
+        }
+      ],
+      "example": {
+        "given": "Stocks LIFO = 80 M€, LIFO Reserve = 15 M€ (+3 M€ sur l'année), COGS LIFO = 200 M€.",
+        "calcLatex": "\\text{Inv}_{\\text{FIFO}} = 80 + 15 = 95\\text{ M€} \\quad;\\quad \\text{COGS}_{\\text{FIFO}} = 200 - 3 = 197\\text{ M€}",
+        "result": "Stocks FIFO = 95 M€ et COGS FIFO = 197 M€."
+      },
+      "qcmIds": [
+        "cfa-t04-q1"
+      ]
+    }
+  ],
+  "qcmCount": 1071,
+  "syntheses": [
+    {
+      "title": "Démarche d’analyse et sources comptables",
+      "summary": "L’analyse financière transforme des états comptables en conclusions sur performance, situation et perspectives. Elle commence par une question : crédit, valorisation, comparaison ou suivi. Cette finalité détermine les données, les retraitements et l’horizon pertinents. Calculer des ratios sans objectif ne suffit pas à produire un diagnostic. Le processus comprend formulation de la question, collecte, traitement, interprétation, communication et mise à jour. Les états financiers donnent un point de départ ; les annexes expliquent conventions, estimations, engagements et risques. Le commentaire de la direction apporte un contexte, mais doit être confronté aux chiffres et à des sources indépendantes.",
+      "points": [
+        "Une opinion d’audit sans réserve n’affirme pas que l’entreprise est rentable ou que son cours est attractif. Elle porte sur la présentation des états selon le cadre applicable, avec les limites du processus d’audit. Les réserves, opinions défavorables et impossibilités d’exprimer une opinion appellent une attention particulière.",
+        "Source Utilité analytique",
+        "Bilan Ressources et obligations à une date.",
+        "Compte de résultat Produits et charges sur une période.",
+        "Tableau des flux Origine et utilisation de la trésorerie.",
+        "Variation des capitaux propres Résultat, distributions, opérations de capital et autres mouvements.",
+        "Annexes et audit Méthodes, incertitudes, engagements et opinion sur les états.",
+        "Comparer les référentiels",
+        "Les IFRS et les US GAAP partagent de nombreux principes mais diffèrent sur certains traitements. Une comparaison doit identifier les différences matérielles de stocks, développement, immobilisations, locations ou flux. Les méthodes choisies et les changements de périmètre peuvent aussi limiter la comparabilité entre deux sociétés utilisant le même référentiel.",
+        "Les rapports réglementaires, publications intermédiaires, données sectorielles et informations des concurrents complètent l’analyse. Chaque conclusion doit distinguer fait observé, retraitement effectué et hypothèse de prévision, afin de pouvoir être révisée lorsque de nouvelles informations apparaissent."
+      ],
+      "example": "EXEMPLE 45 — Une marge apparente — Deux entreprises consacrent le même montant à un développement. Si l’une immobilise une partie admissible et l’autre passe la dépense en charge, leurs marges immédiates diffèrent sans que leur génération de trésorerie soit nécessairement différente."
+    },
+    {
+      "title": "Reconnaissance du chiffre d’affaires",
+      "summary": "Le chiffre d’affaires est reconnu lorsque l’entreprise satisfait une obligation de prestation en transférant le contrôle du bien ou du service au client, et non simplement lorsqu’elle encaisse. Les principes communs du cadre étudié suivent cinq étapes : identifier le contrat, identifier les obligations, déterminer le prix, l’allouer aux obligations, puis reconnaître le revenu à mesure de leur satisfaction. La reconnaissance peut être ponctuelle ou progressive lorsque les critères de reconnaissance sur la durée sont satisfaits. Une facturation anticipée peut créer un passif de contrat ; une prestation déjà fournie mais non encore facturable peut produire un actif de contrat. Le rythme d’encaissement ne suffit donc pas à déterminer le revenu.",
+      "points": [
+        "Situation Question de comptabilisation",
+        "Vente avec plusieurs prestations Comment allouer le prix entre biens et services distincts ?",
+        "Prix variable Quel montant peut être reconnu sans risque excessif de reprise ?",
+        "Principal ou agent Présenter le montant brut ou la seule commission ?",
+        "Paiement anticipé Le revenu est-il acquis ou reste-t-il une prestation à fournir ?",
+        "Retours et garanties Quelle estimation réduit le revenu ou crée une obligation ?",
+        "Lire les effets sur l’analyse",
+        "Une croissance du revenu supérieure à celle des encaissements peut être normale en expansion, mais peut aussi refléter des conditions clients plus généreuses ou une reconnaissance trop précoce. Examiner créances, actifs de contrat, passifs de contrat, retours et changements de méthodes. Un intermédiaire peut afficher une croissance forte du volume traité sans croissance équivalente de sa commission. Comparer un revenu brut de principal à un revenu net d’agent fausse les marges et les rotations. L’analyste doit reconstruire le modèle économique avant de comparer les ratios."
+      ],
+      "example": "EXEMPLE 46 — Produit et service — Un contrat de 1 200 comprend un appareil et un service annuel. Leurs prix de vente séparés sont 1 000 et 500. L’allocation relative attribue 800 à l’appareil et 400 au service. Si l’appareil est transféré immédiatement et le service fourni uniformément, 800 sont reconnus à la livraison puis environ 33,33 par mois de service."
+    },
+    {
+      "title": "Charges, capitalisation et éléments non récurrents",
+      "summary": "Une dépense est passée en charge lorsqu’elle ne répond pas aux critères de reconnaissance d’un actif ; elle est capitalisée lorsqu’elle crée un actif admissible procurant des bénéfices futurs. Capitaliser reporte la charge dans le temps, généralement par amortissement ou dépréciation. Le décaissement initial peut rester identique alors que le résultat diffère.",
+      "points": [
+        "Les dépenses de recherche sont généralement comptabilisées en charge dans le cadre présenté. En IFRS, certains coûts de développement sont immobilisés lorsque les conditions requises sont satisfaites ; les US GAAP passent généralement la recherche-développement en charge, avec des exceptions spécifiques, notamment pour certains logiciels. La qualification et les critères priment sur le seul nom donné au projet.",
+        "Capitaliser plutôt que passer en charge",
+        "Effet initial usuel, toutes choses égales",
+        "Résultat et capitaux propres Plus élevés à court terme.",
+        "Actif total Plus élevé.",
+        "Charges futures Amortissement ou dépréciation à venir.",
+        "Flux total de trésorerie Inchangé ; classement parfois différent.",
+        "Rentabilité des actifs Effet dépendant du résultat et du dénominateur.",
+        "Normaliser sans tout effacer",
+        "Les éléments inhabituels ou peu fréquents doivent être identifiés pour évaluer la performance durable. Une charge de restructuration répétée chaque année n’est pas économiquement « exceptionnelle » au seul motif que la direction l’exclut de son indicateur ajusté. Les activités abandonnées sont présentées séparément selon les critères applicables. Un changement d’estimation est généralement traité de façon prospective ; un changement de méthode et une correction d’erreur peuvent exiger un traitement rétrospectif selon le cadre et les circonstances. Pour comparer les périodes, examiner aussi acquisitions, cessions et effets de change. L’objectif n’est pas de maximiser un résultat ajusté, mais d’estimer une capacité bénéficiaire reproductible et compatible avec les investissements nécessaires."
+      ],
+      "example": "EXEMPLE 47 — Décaler une charge — Un coût admissible de 100 est amorti linéairement sur cinq ans, sans valeur résiduelle. Le capitaliser produit une charge annuelle de 20 ; le passer immédiatement en charge produit 100 de charge la première année. Avant impôt et autres effets, le résultat initial diffère de 80, mais le paiement peut être le même."
+    },
+    {
+      "title": "Bénéfice par action : de base et dilué",
+      "summary": "Le bénéfice par action de base rapporte le résultat attribuable aux actionnaires ordinaires au nombre moyen pondéré d’actions ordinaires. Les dividendes prioritaires appropriés sont déduits du résultat avant ce calcul. Les émissions et rachats sont pondérés selon le temps ; les divisions d’actions et opérations assimilées nécessitent les ajustements prévus pour conserver la comparabilité.",
+      "points": [
+        "BPA de base = (résultat net − dividendes prioritaires pertinents) / actions ordinaires moyennes pondérées.",
+        "Le BPA dilué tient compte des titres qui pourraient réduire ce bénéfice par action. La méthode if-converted suppose la conversion dès le début de la période, ou à l’émission si elle est postérieure : on ajoute les actions créées et, pour une dette convertible, les intérêts économisés après impôt au numérateur. La méthode des actions rachetées, pour options et instruments concernés, suppose que le produit de l’exercice sert à racheter des actions au cours moyen de période. Seules les actions supplémentaires nettes augmentent le dénominateur. Un instrument antidilutif est exclu du BPA dilué.",
+        "Instrument Ajustement principal",
+        "Dette convertible Ajouter intérêts après impôt et actions de conversion.",
+        "Actions privilégiées convertibles Ajouter dividendes concernés et actions créées.",
+        "Options dilutives Ajouter actions émises moins actions théoriquement rachetées.",
+        "Ne pas confondre croissance du BPA et de l’activité",
+        "Un rachat peut relever le BPA sans croissance du résultat opérationnel. Une acquisition, une variation d’impôt ou un effet de change peut aussi modifier le numérateur. Décomposer la variation entre résultat, financement et nombre d’actions aide à évaluer sa qualité. Pour plusieurs instruments convertibles, il faut respecter l’ordre et les tests de dilution applicables. Le BPA dilué n’intègre pas automatiquement tous les titres potentiels : l’effet doit être effectivement dilutif."
+      ],
+      "example": "EXEMPLE 48 — Options — Le résultat ordinaire est 1 000 000 et le nombre moyen d’actions 500 000 : BPA de base = 2. Il existe 100 000 options à prix d’exercice 10 ; le cours moyen est 20. L’exercice apporte 1 000 000, permettant de racheter 50 000 actions. Les actions supplémentaires nettes sont 50 000 et le BPA dilué vaut 1 000 000/550 000 = 1,82."
+    },
+    {
+      "title": "Bilan, incorporels et goodwill",
+      "summary": "Le bilan repose sur Actif = Passif + Capitaux propres. Il présente des montants comptables à une date et ne constitue pas une valorisation exhaustive de l’entreprise. La marque développée en interne, le capital humain ou certains effets de réseau peuvent créer de la valeur sans apparaître comme actifs reconnus. Un incorporel identifiable est séparable ou découle de droits contractuels ou légaux. Les actifs achetés sont distingués de ceux développés en interne. Une durée finie entraîne normalement un amortissement sur la durée d’utilité et un suivi des pertes de valeur ; une durée indéfinie n’est pas une durée infinie garantie, mais l’absence de limite prévisible pertinente à ce stade.",
+      "points": [
+        "Le goodwill représente l’excédent du prix d’acquisition pertinent sur la valeur des actifs nets identifiables reconnus, selon les modalités du regroupement. Il peut refléter synergies et avantages non séparables, mais aussi un prix excessif. Dans le cadre général étudié pour les sociétés concernées, il n’est pas amorti et fait l’objet de tests de dépréciation.",
+        "Élément Traitement et point d’analyse",
+        "Incorporel identifiable acquis Reconnaissance selon les règles applicables et coût ou juste valeur d’acquisition.",
+        "Développement interne Critères spécifiques ; comparaison internationale délicate.",
+        "Goodwill acquis Résiduel d’un regroupement après allocation aux éléments identifiables.",
+        "Goodwill interne Non reconnu comme un actif autonome de même nature.",
+        "Pour analyser la rentabilité, distinguer performance économique de l’acquisition et effet mécanique d’une base d’actifs incluant le goodwill. Un ROA calculé après dépréciation peut remonter simplement parce que son dénominateur a baissé. Les annexes précisent durées, méthodes, acquisitions et pertes de valeur. L’analyste doit suivre ces mouvements et leurs effets sur les comparaisons, plutôt que traiter tous les incorporels comme équivalents.",
+        "Une base comptable différente selon l’histoire",
+        "Une marque créée en interne peut être absente du bilan alors qu’une marque similaire acquise est reconnue séparément. Deux entreprises de même activité peuvent ainsi présenter des actifs et amortissements différents. Une acquisition change aussi les bases d’évaluation des éléments identifiables. Comparer marges et rendement du capital exige donc de distinguer croissance interne et croissance externe, puis d’expliquer les retraitements plutôt que de supprimer systématiquement tous les incorporels."
+      ],
+      "example": "EXEMPLE 49 — Acquisition — Une société paie 150 pour une entreprise dont les actifs identifiables reconnus valent 180 et les passifs 70. Les actifs nets sont 110 ; le goodwill est 40, dans cet exemple simplifié. Une dépréciation ultérieure réduit résultat et capitaux propres, sans nouveau décaissement au moment de sa comptabilisation."
+    },
+    {
+      "title": "Instruments financiers et structure du bilan",
+      "summary": "La comptabilisation d’un actif financier dépend de sa nature et de sa catégorie. Le coût amorti étale notamment certains écarts et frais sur la durée. La juste valeur réévalue l’instrument aux conditions de marché ; selon sa catégorie, les variations peuvent affecter le résultat ou les autres éléments du résultat global, OCI. Une hausse de juste valeur portée en résultat ne traduit pas nécessairement un encaissement. Une variation portée en OCI peut modifier les capitaux propres sans passer immédiatement par le résultat net. Les catégories et conditions de classement diffèrent selon les référentiels et les instruments ; il faut lire la méthode effectivement appliquée.",
+      "points": [
+        "Poste Question pour l’analyste",
+        "Actif financier Coût amorti, juste valeur par résultat ou OCI ?",
+        "Dette longue Valeur comptable, échéancier, taux, garanties et covenants ?",
+        "Impôt différé Quand et comment la différence devrait-elle se renverser ?",
+        "Capitaux propres Quels mouvements proviennent du résultat, de l’OCI ou des actionnaires ?",
+        "Bilan en pourcentages",
+        "Un bilan common-size exprime chaque poste en pourcentage de l’actif total. Il aide à comparer intensité capitalistique, liquidité et structure financière entre entreprises de tailles différentes. Une composition différente peut refléter le métier, l’âge, les acquisitions ou les méthodes comptables, pas seulement une meilleure gestion.",
+        "Les ratios de liquidité comparent des postes courants ; les ratios de solvabilité portent sur le financement et la capacité à servir les obligations. Une trésorerie abondante peut coexister avec de fortes échéances à court terme ou des fonds indisponibles dans certaines filiales. L’analyse doit considérer les valeurs nettes, les garanties, les restrictions et les engagements hors des seuls agrégats. Comparer un stock d’actifs au bilan à un flux annuel de résultat impose souvent d’utiliser un actif moyen."
+      ],
+      "example": "EXEMPLE 50 — Deux structures — A possède 20 de trésorerie, 30 de créances et stocks, 50 d’actifs longs, financés par 60 de dette et 40 de fonds propres. Son ratio dette/actif est 60 %. Un concurrent à 40 % n’est pas nécessairement moins risqué si ses actifs sont moins liquides ou ses flux beaucoup plus instables."
+    },
+    {
+      "title": "Relier résultat, bilan et trésorerie",
+      "summary": "Le compte de résultat explique une performance sur une période, le bilan décrit des stocks à une date et le tableau des flux explique la variation de trésorerie. La variation des capitaux propres relie résultat, autres éléments du résultat global, distributions et opérations de capital. Aucun de ces états ne remplace les autres.",
+      "points": [
+        "Illustration 26 — Des états de période relient deux bilans successifs",
+        "La comptabilité d’engagement enregistre les revenus acquis et les charges encourues, même lorsque l’argent n’a pas encore circulé. Une vente à crédit augmente revenu et créance ; son encaissement ultérieur diminue la créance et augmente la trésorerie sans créer une seconde vente. L’amortissement diminue le résultat sans constituer un paiement courant.",
+        "Illustration 27 — Interactions entre résultat, réserves et flux",
+        "Les réserves suivent, dans un cas simplifié, réserves finales = réserves initiales + résultat net − dividendes. La trésorerie suit trésorerie finale = trésorerie initiale + CFO + CFI + CFF, avec les effets de change et autres rapprochements présentés séparément lorsqu’ils existent.",
+        "Figures de la page 57 :"
+      ],
+      "example": "EXEMPLE 51 — Une vente à crédit — Une société vend 100 un bien dont le coût comptabilisé est 60. Le client n’a pas encore payé. Le résultat brut augmente de 40, la créance de 100 et les stocks diminuent de 60. Le bénéfice existe en comptabilité, mais la trésorerie de la vente n’est pas encore encaissée."
+    },
+    {
+      "title": "Flux opérationnels : méthodes directe et indirecte",
+      "summary": "La méthode directe présente les principales catégories d’encaissements et décaissements opérationnels. La méthode indirecte part du résultat net et corrige les éléments sans trésorerie, les éléments rattachés à d’autres catégories et les variations du fonds de roulement. Les deux méthodes doivent aboutir au même flux opérationnel lorsque le périmètre et les conventions sont identiques.",
+      "points": [
+        "CFO = résultat net + charges non décaissées − produits non encaissés ± reclassements − hausse du BFR opérationnel.",
+        "Ajouter l’amortissement ne signifie pas qu’il « génère » de la trésorerie. Il s’agit d’annuler une charge déjà soustraite du résultat alors qu’elle ne correspond pas à un paiement de la période. De même, la plus-value de cession est retirée du résultat pour laisser le produit de cession apparaître dans l’investissement.",
+        "Mouvement de bilan Effet usuel sur le CFO indirect",
+        "Hausse des créances clients Déduire : revenu non encore encaissé.",
+        "Hausse des stocks Déduire : ressources immobilisées.",
+        "Hausse des fournisseurs Ajouter : achats non encore payés.",
+        "Hausse des charges à payer Ajouter, pour les postes opérationnels pertinents.",
+        "Retrouver les flux directs",
+        "Dans un cas simple, les encaissements clients égalent ventes moins hausse des créances. Les achats égalent coût des ventes plus hausse des stocks. Les paiements fournisseurs égalent achats moins hausse des dettes fournisseurs. Les décaissements de salaires, intérêts et impôts nécessitent le même rapprochement entre charge et variation des comptes associés. Une variation de bilan ne provient pas toujours d’un paiement : change, acquisition et dépréciation peuvent intervenir. Les ignorer peut rendre un calcul de flux faux alors que les signes semblent corrects. Les annexes et rapprochements permettent d’identifier ces mouvements.",
+        "APPLICATION — Passer au flux direct",
+        "Les ventes sont 1 000 et les créances augmentent de 40 : les encaissements clients sont 960. Le coût des ventes est 600 et les stocks augmentent de 20 : les achats sont 620. Si les fournisseurs augmentent de 15, les paiements fournisseurs sont 605. Ces relations supposent l’absence d’autres variations, comme change, acquisition ou dépréciation des comptes concernés."
+      ],
+      "example": "EXEMPLE 52 — Rapprochement — Résultat net 100 ; amortissement 20 ; plus-value de cession 5 ; créances en hausse de 15 ; stocks en baisse de 10 ; fournisseurs en hausse de 8. Le CFO est 100 + 20 − 5 − 15 + 10 + 8 = 118, sous les hypothèses de classement retenues."
+    },
+    {
+      "title": "Flux d’investissement, financement et référentiels",
+      "summary": "Les flux d’investissement concernent notamment achats et cessions d’actifs longs et de certains placements. Les flux de financement concernent les ressources apportées ou rendues aux prêteurs et actionnaires. Une opération sans trésorerie, comme certains échanges d’actifs contre dette, ne devient pas un encaissement ou décaissement parce qu’elle modifie le bilan. Pour retrouver le coût d’un actif vendu, distinguer valeur brute, amortissement cumulé et valeur nette comptable. Le produit encaissé est la valeur nette augmentée du gain, ou diminuée de la perte. Le résultat de cession n’est donc pas le montant de trésorerie reçu.",
+      "points": [
+        "Ces différences de classement peuvent modifier le CFO sans modifier la variation totale de trésorerie. Une comparaison exige des conventions homogènes et une application cohérente d’une période à l’autre. Le tableau reprend les règles présentées dans le support fourni. Les dividendes payés peuvent être retrouvés à partir des réserves : réserves initiales + résultat net − réserves finales, sous réserve des autres mouvements. Les émissions et remboursements de dette se déduisent des variations après correction des mouvements non monétaires. Un CFI négatif peut traduire un investissement dans la croissance ; un CFI positif peut venir de cessions non reproductibles. Un CFF positif peut financer une expansion ou combler une insuffisance opérationnelle. Leur signe seul ne permet donc pas de conclure.",
+        "Flux, selon le cadre du document",
+        "US GAAP IFRS : choix permis présentés",
+        "Intérêts payés Exploitation Exploitation ou financement",
+        "Intérêts reçus Exploitation Exploitation ou investissement",
+        "Dividendes reçus Exploitation Exploitation ou investissement",
+        "Dividendes payés Financement Exploitation ou financement",
+        "Impôts sur le résultat Exploitation Généralement exploitation ; attribution possible dans certains cas"
+      ],
+      "example": "EXEMPLE 53 — Cession d’équipement — Un équipement coûtait 100 et porte 60 d’amortissement cumulé. Sa valeur nette est 40. Une vente à 50 produit une plus-value de 10. Le CFI inclut un encaissement de 50 ; dans le CFO indirect, le gain de 10 est retiré du résultat net."
+    },
+    {
+      "title": "Flux disponibles : FCFF, FCFE et couverture",
+      "summary": "L’analyse des flux commence par leur origine et leur usage. Une entreprise mature finance souvent investissements et distributions par ses opérations ; une entreprise en croissance peut consommer de la trésorerie malgré une activité prometteuse. Le diagnostic doit relier les flux à la stratégie et à la capacité future de financement. Le FCFF, flux disponible pour l’ensemble des apporteurs de capitaux, est calculé avant service de la dette. Le FCFE est le flux disponible pour les actionnaires après prise en compte du financement par dette. Leur définition doit être cohérente avec le classement des intérêts dans le CFO.",
+      "points": [
+        "FCFF = résultat net + charges non monétaires + intérêts × (1 − t) − Capex − hausse du BFR.",
+        "FCFE = CFO − Capex + emprunts nets, si le CFO inclut les intérêts payés.",
+        "Mesure Utilité analytique",
+        "CFO / résultat net Conversion du bénéfice en trésorerie, avec effet du cycle d’exploitation.",
+        "CFO / ventes Marge de trésorerie opérationnelle.",
+        "Flux disponibles Capacité après investissements nécessaires.",
+        "Couverture des intérêts Ressources disponibles par rapport au service de la dette, selon la définition.",
+        "Qualité et soutenabilité",
+        "Un flux positif obtenu en retardant exceptionnellement les fournisseurs n’est pas équivalent à une amélioration durable de la marge. Une baisse d’investissement peut relever le flux disponible à court terme tout en affaiblissant l’activité future. Distinguer investissements de maintien et de croissance aide à interpréter le résultat. Les présentations common-size expriment les postes en pourcentage des ventes ou des entrées et sorties totales, selon la question. Les séries sur plusieurs années limitent l’effet d’une seule date d’encaissement. Avant de comparer, harmoniser périmètre, classement, saisonnalité et opérations non récurrentes."
+      ],
+      "example": "EXEMPLE 54 — Deux flux différents — Le CFO après intérêts vaut 120, les investissements 70, les intérêts 20 et le taux d’impôt 25 %. Le FCFF est 120 + 20 × 0,75 − 70 = 65. Si les emprunts nets sont 10, le FCFE vaut 120 − 70 + 10 = 60."
+    },
+    {
+      "title": "Stocks : coût, inflation et dépréciation",
+      "summary": "Le stock représente un coût qui ne devient une charge de coût des ventes qu’au moment approprié, généralement lors de la vente. FIFO affecte d’abord les coûts les plus anciens aux unités vendues ; LIFO affecte d’abord les plus récents ; le coût moyen répartit les coûts selon sa méthode. Le flux physique n’est pas nécessairement celui de l’hypothèse comptable. Dans un contexte de coûts croissants et de quantités relativement stables, FIFO tend à produire un coût des ventes plus faible, un résultat et un stock final plus élevés que LIFO. Les effets s’inversent généralement lorsque les coûts baissent. Les impôts, capitaux propres et ratios sont également affectés.",
+      "points": [
+        "Le support distingue IFRS, qui n’autorisent pas LIFO, et US GAAP, qui le permettent. En IFRS, le stock est évalué au plus faible du coût et de la valeur nette de réalisation. Les modalités US GAAP dépendent notamment de la méthode de stock ; la règle spécifique de marché demeure pertinente pour LIFO et certaines méthodes.",
+        "Coûts croissants : FIFO comparé à LIFO",
+        "Effet usuel",
+        "Stock final et actif courant Plus élevés.",
+        "Coût des ventes Plus faible.",
+        "Marge et résultat imposable Plus élevés, toutes choses égales.",
+        "Rotation des stocks Souvent plus faible du fait d’un stock plus élevé et d’un coût des ventes moindre.",
+        "Une baisse de valeur nette de réalisation peut imposer une dépréciation. Elle diminue stock, résultat et capitaux propres au moment de la charge. Une reprise est possible en IFRS dans certaines limites si la valeur se rétablit ; les US GAAP ne permettent généralement pas cette reprise. Une rotation ensuite améliorée peut provenir simplement de la base de stock abaissée. Pour conclure à une meilleure gestion, examiner aussi volumes, prix et qualité des stocks.",
+        "APPLICATION — Valeur nette de réalisation",
+        "Un stock a coûté 80. Son prix de vente attendu est 70 et les coûts nécessaires pour achever et vendre sont 6. Sa valeur nette de réalisation est 64 ; une dépréciation de 16 est nécessaire dans le modèle coût/VNR. Le calcul utilise le produit de vente net pertinent, et non une hausse espérée du marché sans justification. La comparaison des marges futures devra tenir compte de la base abaissée."
+      ],
+      "example": "EXEMPLE 55 — FIFO et LIFO — Deux lots de 100 unités sont achetés à 10 puis à 12. Si 100 unités sont vendues à 15, FIFO donne un coût des ventes de 1 000 et un stock final de 1 200 ; LIFO donne 1 200 et 1 000. La marge brute est respectivement 500 et 300, avant autres charges."
+    },
+    {
+      "title": "Retraiter les stocks et lire les annexes",
+      "summary": "La réserve LIFO représente la différence entre un stock évalué selon FIFO et le stock LIFO publié, dans le contexte du rapprochement fourni. Elle permet de rendre des entreprises plus comparables. Il faut distinguer son niveau, qui ajuste le bilan, de sa variation, qui ajuste le coût des ventes sur une période.",
+      "points": [
+        "Stock FIFO = stock LIFO + réserve LIFO.",
+        "Coût des ventes FIFO = coût des ventes LIFO − variation de réserve LIFO.",
+        "En présence d’impôt, convertir le bilan implique aussi un effet fiscal et un ajustement net des capitaux propres. Les détails dépendent de l’analyse et des hypothèses retenues. Le coût des ventes et le stock doivent être ajustés ensemble avant de recalculer rotation et marges.",
+        "Liquidation LIFO",
+        "Une baisse des quantités peut faire entrer dans le coût des ventes des couches anciennes et peu coûteuses. Le résultat augmente alors sans amélioration correspondante des prix ou de la productivité. Cette liquidation peut réduire la réserve et constitue un élément à examiner pour apprécier la soutenabilité de la marge.",
+        "Une croissance des stocks plus rapide que les ventes peut annoncer une expansion attendue, une rupture de chaîne logistique ou des invendus. L’évolution du DIO doit être confrontée aux commandes, aux remises et à la composition des produits. Un ratio ne fournit pas seul la cause du mouvement. L’analyse doit aussi considérer les engagements d’achat et le risque d’obsolescence, particulièrement lorsque les produits changent rapidement ou que la demande est cyclique.",
+        "Information d’annexe Pourquoi elle compte",
+        "Méthodes par catégorie La moyenne publiée peut mélanger plusieurs conventions.",
+        "Dépréciations et reprises Effets sur marges, actifs et comparabilité.",
+        "Composition des stocks Matières, en-cours et produits finis n’ont pas le même risque.",
+        "Quantités, prix et saisonnalité Distinguer croissance réelle, inflation et accumulation."
+      ],
+      "example": "EXEMPLE 56 — Rapprochement — Le stock LIFO est 500 et la réserve passe de 80 à 100. Le stock FIFO est 600. Si le coût des ventes LIFO est 1 200, le coût FIFO est 1 180. Au taux d’impôt de 25 %, le résultat net FIFO serait supérieur de 15 pour cette seule différence de période."
+    },
+    {
+      "title": "Immobilisations corporelles et incorporelles",
+      "summary": "Le coût d’un actif long comprend les dépenses directement attribuables à sa mise en état d’utilisation selon les règles applicables. Des coûts qui entretiennent simplement la performance courante sont généralement des charges ; ceux qui créent des bénéfices futurs admissibles peuvent augmenter l’actif. La distinction influence résultat, actif et flux par catégorie. Les incorporels acquis séparément sont généralement reconnus à leur coût. Ceux acquis dans un regroupement sont identifiés et évalués selon les règles de l’acquisition, même si l’entreprise acquise ne les avait pas reconnus auparavant. Le goodwill reste distinct de ces éléments identifiables.",
+      "points": [
+        "Situation Point essentiel",
+        "Recherche interne Charge dans le cadre étudié.",
+        "Développement IFRS Capitalisation possible si les critères sont démontrés.",
+        "Développement US GAAP Charge en général, avec exceptions spécifiques.",
+        "Durée finie Amortissement sur la durée d’utilité et suivi de dépréciation.",
+        "Durée indéfinie Pas d’amortissement systématique ; tests de valeur.",
+        "Coût ou réévaluation",
+        "Le modèle du coût présente la valeur initiale diminuée des amortissements et dépréciations. Les IFRS permettent un modèle de réévaluation pour certaines catégories sous conditions ; les US GAAP retiennent généralement le coût pour les immobilisations concernées. Une hausse de valeur comptable peut donc venir d’une politique d’évaluation plutôt que d’un nouvel investissement.",
+        "Pour comparer des sociétés, examiner méthodes, durées, valeurs résiduelles, âge des actifs et investissements récents. Une entreprise aux actifs anciens peut afficher un faible amortissement et une forte rentabilité comptable tout en ayant prochainement d’importants remplacements à financer. Les acquisitions, cessions, différences de change et réévaluations doivent être isolées avant de déduire un Capex de la variation d’actif net. Le bilan seul ne donne pas toujours le montant investi en trésorerie."
+      ],
+      "example": "EXEMPLE 57 — Amortissement — Une machine coûte 110, sa valeur résiduelle estimée est 10 et sa durée d’utilité cinq ans. L’amortissement linéaire est (110 − 10)/5 = 20 par an. Allonger la durée estimée réduit la charge future, mais ne transforme pas automatiquement la machine en actif économiquement plus performant."
+    },
+    {
+      "title": "Dépréciation, reprise et sortie d’actifs",
+      "summary": "Une dépréciation reconnaît qu’une valeur comptable n’est plus recouvrable selon les règles applicables. Elle est différente de l’amortissement régulier, qui répartit un coût sur la durée d’utilité. Un actif peut être correctement amorti et subir en plus un choc de valeur à cause d’une technologie, d’une réglementation ou d’une baisse de demande. En IFRS, la valeur recouvrable est le plus élevé de la valeur d’utilité et de la juste valeur diminuée des coûts de sortie. Si elle est inférieure à la valeur comptable, une perte est reconnue. Pour les actifs longs détenus et utilisés, les US GAAP appliquent notamment une étape de recouvrabilité fondée sur des flux non actualisés avant la mesure de la perte selon le cadre étudié.",
+      "points": [
+        "Point de comparaison Lecture analytique",
+        "Dépréciation Résultat et actif diminuent sans décaissement simultané.",
+        "Amortissement futur Peut baisser après réduction de la base comptable.",
+        "Reprise IFRS Possible pour certains actifs, dans des limites ; pas pour le goodwill.",
+        "Reprise US GAAP Généralement interdite pour les actifs concernés.",
+        "Actif destiné à la vente Règles spécifiques d’évaluation et d’arrêt d’amortissement.",
+        "Sortir un actif du bilan",
+        "Lors d’une cession, gain ou perte = produit net de cession − valeur nette comptable. L’encaissement appartient aux flux d’investissement ; le gain ou la perte affecte le résultat. Une mise au rebut peut créer une perte même sans produit encaissé. L’analyse des annexes suit les mouvements par catégorie : coût brut, amortissement cumulé, acquisitions, sorties et pertes de valeur. Une dépréciation peut confirmer une dégradation économique déjà anticipée par le marché ; son absence ne garantit pas que la valeur économique soit intacte.",
+        "Deux référentiels peuvent différer au même moment",
+        "Pour un actif de valeur comptable 100, des flux futurs non actualisés de 115 peuvent satisfaire le test initial US GAAP applicable, même si une valeur recouvrable IFRS est de 85. Dans ce cas simplifié, la perte IFRS de 15 n’a pas nécessairement d’équivalent immédiat en US GAAP. Comparer les bilans suppose donc de comprendre la méthode et les hypothèses, pas seulement de comparer les montants de charges publiés."
+      ],
+      "example": "EXEMPLE 58 — Valeur recouvrable — Un actif vaut 100 au bilan. Sa valeur d’utilité est 78 et sa juste valeur nette de coûts de sortie 85. La valeur recouvrable IFRS est 85 et la perte 15. Si la situation s’améliore ensuite, une reprise admissible ne peut pas porter l’actif au-delà de la valeur qu’il aurait eue sans dépréciation."
+    },
+    {
+      "title": "Contrats de location : preneur et bailleur",
+      "summary": "Un contrat de location transfère le droit d’utiliser un actif identifié pendant une période contre rémunération. L’identification d’une location dépend du contrôle de l’utilisation et des avantages économiques, pas seulement du nom donné au contrat. Des exemptions ou règles particulières peuvent exister pour certains contrats courts ou actifs de faible valeur selon le référentiel.",
+      "points": [
+        "Illustration 28 — Classement des contrats selon le rôle et le référentiel",
+        "Preneur",
+        "Exemption de",
+        "IFRS US GAAP",
+        "comptabilisation applicable ?",
+        "Tous les contrats Locations-financements Locations simples",
+        "Bailleur",
+        "IFRS US GAAP",
+        "Locations-financements Locations simples Locations-financements Locations simples",
+        "Chez le preneur, la reconnaissance d’un droit d’utilisation et d’une dette locative rapproche économiquement location et acquisition financée. En IFRS, le modèle présenté conduit généralement à amortissement du droit et intérêts sur la dette. En US GAAP, locations-financements et locations simples conservent des profils de charge et de flux différents, tout en figurant généralement au bilan.",
+        "Perspective Point à retenir",
+        "Preneur IFRS Droit d’utilisation, dette, amortissement et intérêts dans le modèle général.",
+        "Preneur US GAAP Distinction finance / operating, notamment pour le profil de charge.",
+        "Bailleur Distinction location-financement et location simple selon transfert des risques et avantages.",
+        "Chez le bailleur d’une location simple, l’actif reste généralement au bilan et les loyers sont reconnus selon le cadre applicable. Dans une location-financement, une créance de financement remplace généralement l’actif sous-jacent selon les modalités de l’opération. Comparer dette, EBITDA et couverture exige de tenir compte de ces conventions. Une hausse d’EBITDA due à un reclassement de loyer ne signifie pas que la trésorerie totale s’est améliorée. Les annexes détaillent échéances, taux et engagements."
+      ],
+      "example": "EXEMPLE 59 — Dette de location — Une dette initiale de 100 porte un taux de 5 % et un paiement de 30 en fin d’année. La charge d’intérêt est 5, le remboursement de principal 25 et la dette finale 75. Le paiement de 30 ne constitue donc pas intégralement une charge d’intérêt."
+    },
+    {
+      "title": "Retraites et rémunérations en actions",
+      "summary": "Dans un régime à cotisations définies, l’employeur verse les contributions prévues ; le risque d’investissement repose principalement sur le bénéficiaire. Dans un régime à prestations définies, il promet une prestation future et supporte davantage les risques actuariels et financiers. La valeur de l’engagement dépend notamment des salaires, de la longévité et du taux d’actualisation. La situation nette du régime compare les actifs dédiés à l’obligation de prestations. Une obligation supérieure aux actifs crée un déficit. L’effet sur résultat et OCI dépend du référentiel et de la composante concernée ; l’analyse doit distinguer coût des services, financement net et réévaluations.",
+      "points": [
+        "Hypothèse ou mouvement Incidence économique habituelle",
+        "Taux d’actualisation en baisse Valeur actuelle de l’obligation plus élevée.",
+        "Longévité accrue Prestations versées plus longtemps, engagement accru.",
+        "Rendement des actifs faible Dégradation possible du financement du régime.",
+        "Cotisation de l’employeur Sortie de trésorerie, distincte de la charge comptable.",
+        "Paiements fondés sur les actions",
+        "Les actions et options attribuées aux salariés rémunèrent un service. Leur comptabilisation peut réduire le résultat sans sortie de trésorerie immédiate, mais le coût économique existe : dilution ou ressources nécessaires pour la compenser. La valeur d’une option dépend notamment du cours, du prix d’exercice, de la durée, de la volatilité et des dividendes attendus. Une rémunération réglée en capitaux propres est généralement évaluée à la date d’attribution puis étalée sur la période de service appropriée, selon les conditions. Les dispositifs réglés en trésorerie peuvent être réévalués. Examiner conditions d’acquisition, modifications, dilution potentielle et hypothèses d’évaluation. Ajouter cette charge au CFO indirect n’annule pas son coût pour l’actionnaire. Une valorisation doit conserver une représentation cohérente de la dilution et des rachats éventuellement nécessaires.",
+        "Lire le coût d’un régime au-delà du résultat",
+        "Le coût des services rémunère les droits acquis par le travail de la période. Les composantes financières et les réévaluations suivent des traitements distincts selon le référentiel. En IFRS, l’intérêt net repose sur la situation nette du régime ; les réévaluations sont notamment suivies en OCI. Les annexes permettent de rapprocher obligation, actifs, cotisations et prestations. Une amélioration du résultat ne prouve donc pas, isolément, une amélioration du financement des retraites."
+      ],
+      "example": "EXEMPLE 60 — Régime sous-financé — L’obligation est 500 et la juste valeur des actifs 450 : le déficit est 50. Si les actifs perdent 20 et l’obligation augmente de 10, le déficit atteint 80 avant cotisations et autres mouvements. Le résultat comptable de l’année ne suffit pas à résumer cette variation."
+    },
+    {
+      "title": "Impôts différés : logique et signes",
+      "summary": "Le résultat comptable et le résultat imposable peuvent différer parce que certaines opérations sont reconnues à des dates différentes ou ne sont jamais imposables ou déductibles. L’impôt exigible porte sur le résultat fiscal de la période ; la charge d’impôt comptable inclut aussi les variations pertinentes d’impôts différés. Une différence temporaire doit se renverser ; une différence permanente ne se renverse pas et ne crée donc pas, par elle-même, d’impôt différé. Les actifs et passifs d’impôt différé traduisent les conséquences fiscales futures attendues de différences entre valeur comptable et base fiscale.",
+      "points": [
+        "Élément Valeur comptable comparée à base fiscale",
+        "Conséquence usuelle",
+        "Actif Supérieure Différence imposable : passif d’impôt différé.",
+        "Actif Inférieure Différence déductible : actif d’impôt différé.",
+        "Passif Supérieure Différence déductible : actif d’impôt différé.",
+        "Passif Inférieure Différence imposable : passif d’impôt différé.",
+        "Reconnaître un actif récupérable",
+        "Une perte fiscale reportable peut créer un avantage futur, mais encore faut-il disposer de résultats imposables ou d’autres sources de récupération suffisantes. Les IFRS et US GAAP utilisent des présentations et conditions de reconnaissance différentes, notamment une correction de valeur en US GAAP lorsque nécessaire. Dans un cas simplifié, charge d’impôt = impôt exigible + hausse du passif différé − hausse de l’actif différé. Certains mouvements peuvent toutefois être reconnus en OCI ou ailleurs plutôt qu’au résultat : il faut alors suivre leur affectation. Un passif différé ne se traite pas automatiquement comme une dette financière ordinaire. Son calendrier de renversement, sa croissance avec l’activité et les perspectives de règlement comptent pour l’analyse de solvabilité et de valeur."
+      ],
+      "example": "EXEMPLE 61 — Amortissement fiscal accéléré — Une machine a une valeur comptable de 80 et une base fiscale de 60. L’entreprise a déjà déduit fiscalement davantage d’amortissement. La différence temporaire imposable est 20 ; au taux de 25 %, le passif d’impôt différé est 5. Il traduit une conséquence fiscale future, pas un impôt immédiatement payable de 5."
+    },
+    {
+      "title": "Taux d’impôt et informations d’annexe",
+      "summary": "Le taux légal est le taux prévu par la législation pertinente. Le taux effectif comptable rapporte la charge d’impôt au résultat avant impôt. Le taux de trésorerie rapproche les impôts effectivement payés d’une base clairement définie ; cette définition doit être vérifiée avant comparaison. Ces taux peuvent diverger sans erreur comptable. Les différences permanentes, crédits d’impôt, revenus étrangers, changements de taux et ajustements d’années antérieures expliquent une partie de l’écart entre taux légal et effectif. Les différences temporaires affectent aussi le décalage entre charge et paiement.",
+      "points": [
+        "Source de variation Lecture pour la prévision",
+        "Répartition géographique des profits",
+        "Un changement de mix peut modifier durablement le taux.",
+        "Avantage fiscal temporaire Ne pas le prolonger sans vérifier son échéance.",
+        "Réévaluation d’impôts différés Effet de période distinct de l’exploitation récurrente.",
+        "Correction de valeur d’un actif fiscal",
+        "Renseigne sur la capacité attendue à utiliser les déductions.",
+        "Changement de taux",
+        "Les impôts différés sont réévalués lorsque les règles applicables imposent l’utilisation d’un nouveau taux futur pertinent. Une baisse du taux réduit un passif différé et peut produire un gain comptable ; elle réduit aussi la valeur d’un actif différé et peut produire une charge. L’affectation suit celle des éléments concernés. Si un passif différé de 40 provient d’une différence temporaire de 160 à 25 %, un taux futur de 20 % le ramène à 32, soit une baisse de 8. Ce mouvement ne correspond pas nécessairement à un encaissement de la période. Pour prévoir le taux, lire le rapprochement légal/effectif, les pertes reportables, les échéances et les différences par juridiction. Éviter de reconduire une moyenne historique dominée par une opération exceptionnelle ou par un ancien mix géographique.",
+        "APPLICATION — Effet du mix géographique",
+        "Une société réalise 100 de profit dans une zone imposée à 25 % et 100 dans une zone à 15 %. Sans autre différence, la charge est 40 et le taux effectif 20 %. Si les profits deviennent 150 et 50, la charge devient 45 et le taux 22,5 %, malgré un bénéfice total inchangé de 200. Le déplacement des profits suffit à expliquer le changement."
+      ],
+      "example": "EXEMPLE 62 — Deux taux — Le résultat avant impôt est 200, la charge d’impôt 46 et les impôts payés 36. Le taux effectif comptable est 23 %. Le ratio impôts payés/résultat avant impôt est 18 %. La différence peut provenir de décalages temporaires ou de règlements ; elle ne constitue pas automatiquement une économie fiscale durable."
+    },
+    {
+      "title": "Qualité de l’information et qualité du résultat",
+      "summary": "La qualité de l’information financière mesure sa pertinence, sa fidélité et son utilité pour décider. La qualité du résultat concerne notamment sa durabilité et son origine économique. Des états correctement présentés peuvent révéler un bénéfice non durable ; une activité économiquement solide peut être décrite par une information insuffisante.",
+      "points": [
+        "Illustration 29 — De l’information utile aux transactions fictives",
+        "Le spectre étudié va d’une information conforme, utile et fondée sur des rendements durables à des choix biaisés, une gestion du résultat, une comptabilité non conforme puis des transactions fictives. Le respect formel des règles ne garantit donc pas l’absence de biais dans les estimations ou dans la présentation. Une hausse de bénéfice liée à une cession d’actif est réelle mais peu reproductible. Une baisse de charge obtenue par une durée d’amortissement trop optimiste peut rester plus difficile à détecter. Il faut analyser à la fois la conformité, la neutralité et la capacité bénéficiaire sous-jacente.",
+        "Dimension Question de diagnostic",
+        "Durabilité Les ventes et marges sont-elles reproductibles ?",
+        "Conversion en cash Les bénéfices se traduisent-ils en encaissements ?",
+        "Neutralité Les estimations favorisent-elles systématiquement le résultat ?",
+        "Transparence Les annexes et rapprochements permettent-ils de comprendre ?",
+        "Les mécanismes disciplinaires comprennent régulateurs, auditeurs, conseil, investisseurs et clauses contractuelles. Chacun possède des limites d’information ou d’incitation. Une analyse sérieuse confronte plusieurs indices et évite de qualifier une fraude sur la seule base d’un ratio inhabituel.",
+        "Figures de la page 69 :"
+      ],
+      "example": "EXEMPLE 63 — Un profit de cession — Une entreprise publie un résultat de 100, dont 45 de gain non récurrent sur un immeuble. Le résultat publié peut être conforme, mais la base de bénéfice durable est inférieure à 100 si aucune opération comparable ne se reproduit. Il faut aussi examiner les conséquences de la vente sur les loyers et coûts futurs."
+    },
+    {
+      "title": "Choix agressifs, prudents et gestion du résultat",
+      "summary": "Une comptabilité agressive tend à augmenter le résultat ou les actifs à court terme, ou à réduire les obligations apparentes. Une comptabilité prudente produit généralement l’effet inverse dans l’immédiat. Cependant, une prudence excessive une année peut créer une réserve de bénéfice pour les périodes suivantes : le sens du biais doit être suivi dans le temps. Les motivations comprennent atteinte d’objectifs, rémunération, respect de covenants, financement ou protection d’un poste. La pression seule ne démontre pas une manipulation ; elle aide à identifier les zones dans lesquelles les estimations méritent davantage d’attention.",
+      "points": [
+        "Choix ou comportement Effet possible à court terme",
+        "Durée d’amortissement prolongée",
+        "Charge plus faible, résultat et actif plus élevés.",
+        "Provision insuffisante Résultat plus élevé, risque reporté.",
+        "Capitalisation excessive Charges reportées, actif et marge accrus.",
+        "Dépenses réelles réduites Résultat soutenu au prix d’une capacité future affaiblie.",
+        "Reclassement de flux CFO amélioré sans hausse de trésorerie totale.",
+        "Présentation et indicateurs ajustés",
+        "Un indicateur non-GAAP peut apporter une information utile s’il est défini, rapproché et appliqué de manière cohérente. Il devient trompeur s’il retire systématiquement des charges normales tout en conservant les gains exceptionnels. Les changements de définition doivent être examinés comme les changements de méthodes.",
+        "La gestion réelle du résultat modifie l’activité : promotion commerciale, report de recherche ou réduction de maintenance. La gestion comptable modifie davantage reconnaissance et estimation. Les deux peuvent améliorer le résultat de période tout en réduisant la valeur future. Les contrôles doivent suivre simultanément résultat, bilan, flux et annexes. Une amélioration isolée peut être compensée par une dégradation ailleurs : créances en hausse, stock accumulé, engagements nouveaux ou dépenses simplement repoussées."
+      ],
+      "example": "EXEMPLE 64 — Faux progrès de trésorerie — Déplacer un paiement de l’exploitation vers l’investissement augmente le CFO publié sans changer les sorties totales. Si l’analyste valorise l’entreprise à partir du CFO sans retraitement, il peut surestimer sa capacité récurrente à générer des fonds."
+    },
+    {
+      "title": "Signaux d’alerte et vérifications croisées",
+      "summary": "Une alerte comptable est un point à expliquer, pas une preuve automatique de fraude. Les changements de modèle, de saisonnalité ou de périmètre peuvent créer des variations légitimes. L’analyse devient plus convaincante lorsque plusieurs signaux cohérents pointent vers le même mécanisme. Une hausse de revenus accompagnée d’une hausse disproportionnée des créances peut refléter une reconnaissance plus rapide ou un crédit client plus généreux. Des stocks progressant au-delà des ventes peuvent annoncer des invendus, des coûts mal répartis ou une expansion préparée. L’information commerciale permet de distinguer ces interprétations.",
+      "points": [
+        "Signal Vérification complémentaire",
+        "DSO en hausse Conditions clients, recouvrement, créances douteuses et ventes de fin de période.",
+        "DIO en hausse Volumes, obsolescence, mix de produits et commandes.",
+        "Marge soudainement meilleure Prix, coûts, capitalisation et estimations.",
+        "Bénéfice sans CFO BFR, éléments non monétaires et classement des flux.",
+        "Charges « exceptionnelles » répétées",
+        "Fréquence, lien avec le métier et cohérence des ajustements.",
+        "Suivre les changements",
+        "Des hypothèses de provisions modifiées, un changement d’auditeur, une publication retardée ou une information sectorielle devenue moins détaillée peuvent justifier des recherches. Leur importance dépend du contexte et des explications fournies. Une politique de reconnaissance stable mais inadéquate peut être plus dangereuse qu’un changement correctement documenté. Le rapprochement de plusieurs années limite l’effet d’une opération ponctuelle. Comparer également les concurrents : une évolution propre à une entreprise peut être un avantage compétitif, un changement de mix ou une estimation inhabituelle. La conclusion doit rester proportionnée à l’évidence. Présenter le signal, la mécanique possible, les vérifications effectuées et l’incidence sur les hypothèses de résultat ou de flux rend l’analyse utile même lorsque l’incertitude n’est pas totalement levée."
+      ],
+      "example": "EXEMPLE 65 — Croissance à crédit — Les ventes montent de 10 % tandis que les créances augmentent de 40 %, sans acquisition ni effet de change significatif. Le DSO se dégrade. Il faut vérifier retards de paiement, modification des contrats et concentration clients avant d’interpréter la croissance comme une amélioration de qualité."
+    },
+    {
+      "title": "Analyse verticale, horizontale et comparaisons",
+      "summary": "L’analyse verticale exprime chaque poste du résultat en pourcentage des ventes et chaque poste du bilan en pourcentage de l’actif. Elle met en évidence la structure économique. L’analyse horizontale suit un poste dans le temps, parfois avec une année de base à 100. Les variations annuelles complètent cette lecture en montrant le rythme du changement. Une comparaison exige des activités, périodes et méthodes suffisamment homogènes. L’inflation, les acquisitions et les variations de devises peuvent rendre une croissance publiée différente d’une croissance à périmètre et change constants. Une moyenne sectorielle masque parfois des modèles économiques très différents.",
+      "points": [
+        "Outil Question qu’il aide à résoudre",
+        "Common-size Comment se répartissent revenus, coûts, actifs et financement ?",
+        "Série chronologique La performance s’améliore-t-elle et à quel rythme ?",
+        "Comparaison transversale Quels écarts avec des entreprises pertinentes ?",
+        "Graphiques et régressions Existe-t-il une relation, une rupture ou un point atypique ?",
+        "Ratios intégrés Les marges, rotations et financements racontent-ils la même histoire ?",
+        "Cohérence des définitions",
+        "Un ratio n’est comparable que si son numérateur et son dénominateur sont définis de la même manière. Un résultat annuel rapporté à un actif moyen est souvent plus pertinent qu’à un actif final après une acquisition majeure. Les séries sur douze mois glissants peuvent rapprocher les périodes, mais ne neutralisent pas tous les effets de saison. Un ratio élevé peut avoir plusieurs causes. Une rotation forte peut traduire efficacité ou sous-investissement ; une liquidité élevée peut traduire prudence ou capital improductif. Le rôle de l’analyste est d’expliquer ces mécanismes et leurs conséquences. Les banques, assureurs et autres métiers possèdent des mesures particulières. Un ratio conçu pour une industrie manufacturière ne s’applique pas automatiquement à leurs bilans et revenus."
+      ],
+      "example": "EXEMPLE 66 — Croissance relative — Les ventes passent de 100 à 120 et les frais commerciaux de 20 à 27. Les frais progressent de 35 %, mais leur poids dans les ventes passe surtout de 20 % à 22,5 %. L’effet sur la marge apparaît plus clairement dans l’analyse verticale."
+    },
+    {
+      "title": "Ratios d’activité et de liquidité",
+      "summary": "Les ratios d’activité mesurent l’efficacité avec laquelle l’entreprise utilise ses ressources. Leur lecture doit tenir compte du modèle économique, de la saisonnalité et des conventions comptables. Une diminution des jours de stocks peut libérer de la trésorerie, mais aussi augmenter le risque de rupture.",
+      "points": [
+        "Le ratio courant inclut des postes qui ne sont pas immédiatement liquides. Le ratio rapide exclut notamment les stocks et charges payées d’avance selon la définition retenue. Un ratio plus élevé n’est pas universellement meilleur : certains distributeurs encaissent avant de payer leurs fournisseurs et fonctionnent avec un fonds de roulement négatif.",
+        "Ratio Formule usuelle",
+        "Rotation des stocks Coût des ventes / stocks moyens.",
+        "DIO 365 / rotation des stocks.",
+        "Rotation des créances Ventes / créances clients moyennes.",
+        "DSO 365 / rotation des créances.",
+        "Rotation de l’actif Ventes / actif total moyen.",
+        "Ratio courant Actifs courants / passifs courants.",
+        "Ratio rapide Trésorerie, placements liquides et créances / passifs courants.",
+        "Ratio de trésorerie Trésorerie et placements liquides / passifs courants.",
+        "Interpréter les jours",
+        "Avec un coût des ventes de 730 et un stock moyen de 100, la rotation est 7,3 fois et le DIO 50 jours. Si le stock est déprécié, le dénominateur baisse ; une meilleure rotation apparente peut donc être comptable. Utiliser des moyennes cohérentes et corriger les événements exceptionnels avant de conclure. La liquidité prévisionnelle complète les ratios de bilan : échéances, lignes disponibles, saisonnalité et covenants permettent de savoir si les ressources seront effectivement accessibles au moment des paiements."
+      ],
+      "example": "EXEMPLE 67 — Trois lectures de liquidité — Une entreprise détient 20 de trésorerie, 30 de créances, 50 de stocks et 80 de passifs courants. Son ratio courant est 100/80 = 1,25 ; son ratio rapide est 50/80 = 0,625 ; son ratio de trésorerie est 20/80 = 0,25. La différence vient de la qualité et de la vitesse de conversion des actifs."
+    },
+    {
+      "title": "Solvabilité et rentabilité : plusieurs dimensions",
+      "summary": "La solvabilité concerne la capacité à supporter les engagements dans la durée. Les ratios de dette décrivent la structure de financement ; les ratios de couverture rapprochent les paiements des ressources qui peuvent les servir. Une même dette est plus risquée lorsque les flux sont instables, les échéances proches ou les garanties faibles.",
+      "points": [
+        "Les ratios d’endettement varient selon que la dette inclut locations, pensions ou autres engagements. La couverture des charges fixes ajoute certains paiements contractuels dans une définition plus large. Harmoniser les méthodes est essentiel pour comparer deux sociétés.",
+        "Ratio Formule et sens",
+        "Dette / actif Part de l’actif financée par la dette définie.",
+        "Dette / capitaux propres Levier selon la dette et les fonds propres retenus.",
+        "Dette / capital total Dette / (dette + capitaux propres).",
+        "Couverture des intérêts EBIT / charges d’intérêts.",
+        "Marge brute Résultat brut / ventes.",
+        "Marge opérationnelle EBIT / ventes.",
+        "Marge nette Résultat net / ventes.",
+        "ROA Résultat défini / actif moyen ; vérifier le numérateur.",
+        "ROE Résultat attribuable / capitaux propres moyens pertinents.",
+        "Choisir le bon rendement",
+        "Le ROE dépend de la rentabilité opérationnelle mais aussi du levier, de la fiscalité et de la base comptable des capitaux propres. Une forte distribution ou une dépréciation peut réduire ce dénominateur et relever ensuite le ratio sans amélioration équivalente de l’activité. Une conclusion robuste suit les marges, rotations, couvertures et flux simultanément. Un rendement comptable élevé n’est pas suffisant si les investissements nécessaires et les risques ne sont pas correctement pris en compte."
+      ],
+      "example": "EXEMPLE 68 — Le risque derrière la marge — Une entreprise réalise 200 de ventes, 30 d’EBIT et 10 de charges d’intérêts. Sa marge opérationnelle est 15 % et sa couverture 3 fois. Si les ventes reculent et que l’EBIT tombe à 15 alors que les intérêts restent 10, la couverture baisse à 1,5 fois : le risque de financement augmente plus vite que ne le suggère la seule variation du chiffre d’affaires."
+    },
+    {
+      "title": "Dupont : décomposer le rendement des fonds propres",
+      "summary": "La décomposition DuPont explique le ROE par plusieurs moteurs plutôt que par un seul pourcentage. Dans sa forme à trois facteurs, elle relie marge nette, rotation des actifs et levier financier. L’identité est utile si les périodes et bases moyennes sont cohérentes.",
+      "points": [
+        "ROE = (résultat net / ventes) × (ventes / actif moyen) × (actif moyen / capitaux propres moyens).",
+        "Une forme à cinq facteurs sépare en plus le poids de l’impôt et du financement : résultat net/résultat avant impôt × résultat avant impôt/EBIT × EBIT/ventes × ventes/actif × actif/capitaux propres. Les ratios deviennent difficiles à interpréter lorsque certains résultats sont négatifs ou proches de zéro.",
+        "Moteur Interprétation",
+        "Marge opérationnelle Prix, mix, coûts et efficacité de l’activité.",
+        "Charge d’intérêts Effet du financement sur le résultat avant impôt.",
+        "Fiscalité Part du bénéfice avant impôt conservée après impôt.",
+        "Rotation Ventes générées par les actifs mobilisés.",
+        "Levier Actifs soutenus par une unité de capitaux propres.",
+        "Relier DuPont à la prévision",
+        "Une amélioration de marge sans investissement suffisant peut ne pas être durable. Une rotation en hausse peut provenir de ventes solides ou d’actifs comptables réduits. Une hausse de levier peut améliorer le ROE dans un scénario favorable et détériorer fortement la situation lorsque l’activité ralentit. Les ratios propres à un secteur complètent cette décomposition : ventes par surface dans la distribution, occupation et tarif dans l’hôtellerie, ou mesures adaptées aux institutions financières. Leur définition doit être stable et reliée à la capacité à générer des flux. La décomposition aide enfin à contrôler un modèle prévisionnel : une croissance forte des ventes avec un actif presque constant suppose une rotation croissante qui doit être justifiée par le métier et les capacités disponibles."
+      ],
+      "example": "EXEMPLE 69 — Même ROE, risques différents — A a une marge nette de 10 %, une rotation de 1 et un levier de 2 : ROE = 20 %. B a une marge de 5 %, une rotation de 2 et le même levier : ROE = 20 %. Le résultat final est identique, mais A dépend davantage de sa marge et B du volume généré par ses actifs."
+    },
+    {
+      "title": "Construire un modèle d’états financiers",
+      "summary": "Un modèle prévisionnel part généralement de la description du métier et de ses moteurs de revenus. Les ventes sont ensuite reliées aux charges, aux investissements et au besoin en fonds de roulement. Le financement et l’impôt complètent le résultat, puis les flux et le bilan. Les trois états doivent se rapprocher.",
+      "points": [
+        "Illustration 30 — Des revenus au compte de résultat prévisionnel",
+        "Prévoir les revenus par segment permet de séparer volumes, prix, mix, change et acquisitions. Les coûts variables suivent des moteurs de volume ou de revenu ; les coûts fixes nécessitent une hypothèse propre et peuvent augmenter par paliers. Projeter tous les coûts en pourcentage des ventes peut masquer un changement de structure.",
+        "Poste Moteur de prévision possible",
+        "Créances Ventes × DSO/365.",
+        "Stocks Coût des ventes × DIO/365.",
+        "Fournisseurs Achats ou coût des ventes × DPO/365.",
+        "Immobilisations nettes Valeur initiale + Capex − amortissements − sorties, avant autres mouvements.",
+        "Dette Financement requis, remboursements et politique cible.",
+        "Le bilan prévisionnel ne doit pas être équilibré artificiellement sans explication. Si les flux révèlent un déficit, le modèle doit préciser la dette, l’émission de capital ou la réduction de distribution nécessaire. Une trésorerie négative inexpliquée signale un financement manquant. Les hypothèses clés doivent être visibles, cohérentes entre elles et testées en scénarios. Un modèle très détaillé peut donner une fausse impression de précision si les principaux moteurs restent incertains.",
+        "Figures de la page 76 :"
+      ],
+      "example": "EXEMPLE 70 — Croissance et BFR — Les ventes prévues sont 1 200 et le DSO 45 jours. Les créances finales estimées sont 1 200 × 45/365 = 147,95. Si elles étaient 120, la hausse d’environ 28 absorbe de la trésorerie, sous les hypothèses de périmètre retenues."
+    },
+    {
+      "title": "Prévisions, inflation et biais de l’analyste",
+      "summary": "La prévision combine données, hypothèses et jugement. L’excès de confiance produit des intervalles trop étroits ; le conservatisme met trop de temps à intégrer une information nouvelle ; la représentativité généralise à partir de cas saillants ; le biais de confirmation privilégie les éléments qui soutiennent une opinion déjà formée.",
+      "points": [
+        "Illustration 31 — Relier les hypothèses aux trois catégories de flux",
+        "Les remèdes comprennent scénarios, taux de base, confrontation aux concurrents et recherche d’arguments contraires. Une prévision de direction est une information utile, mais aussi un message émis par un acteur aux incitations propres. L’analyste doit comprendre les écarts possibles entre intérêt de communication et résultat probable.",
+        "L’inflation agit sur prix et coûts avec des délais différents. Une entreprise dotée d’un pouvoir de prix peut transmettre une partie de la hausse ; une entreprise contrainte peut voir sa marge comprimée. Une hausse du revenu nominal ne signifie donc pas une croissance identique des volumes ou du résultat réel.",
+        "Biais Discipline de travail",
+        "L’horizon explicite dépend de la visibilité et du temps nécessaire au retour à une situation normalisée. Pour une activité cyclique, prolonger le bénéfice du sommet comme une croissance durable surestime souvent la valeur. L’état terminal doit rester compatible avec concurrence, réinvestissement et croissance soutenable.",
+        "Figures de la page 77 :"
+      ],
+      "example": "EXEMPLE 71 — Prix et volume — Un prix moyen augmente de 6 % tandis que le volume recule de 3 %. Le revenu progresse de 1,06 × 0,97 − 1 = 2,82 %. Si les coûts unitaires augmentent davantage et ne peuvent pas être répercutés, la marge peut baisser malgré cette croissance nominale."
+    },
+    {
+      "title": "Révision financière : du bénéfice au cash",
+      "summary": "Un diagnostic intégré",
+      "points": [
+        "Une société réalise 1 000 de ventes, 150 d’EBIT et 90 de résultat net. Son actif moyen est 600 et ses capitaux propres moyens 300. La marge opérationnelle est 15 %, la marge nette 9 %, la rotation de l’actif 1,667 et le levier 2. Le ROE est 30 %, identique au produit DuPont 9 % × 1,667 × 2. Le CFO doit ensuite être expliqué. Si l’amortissement est 40, les créances augmentent de 30, les stocks de 20 et les fournisseurs de 10, le CFO simplifié est 90 + 40 − 30 − 20 + 10 = 90. Avec un Capex de 70 et des emprunts nets de 5, le FCFE est 25, en supposant que les intérêts sont déjà dans le CFO.",
+        "Contrôle Ce qu’il permet d’éviter",
+        "Résultat / cash Confondre ventes comptabilisées et encaissements.",
+        "Niveau / variation Utiliser une réserve de bilan comme une charge annuelle.",
+        "Comptable / économique Prendre une durée d’amortissement longue pour une meilleure productivité.",
+        "Brut / net Comparer des modèles principal et agent sans retraitement.",
+        "Stock / flux Rapporter un résultat annuel à un dénominateur incohérent.",
+        "QUESTION CORRIGÉE — Une dépréciation",
+        "Une perte de valeur de 50 réduit le résultat et l’actif de 50 avant impôt. Elle n’entraîne pas un paiement de 50 à la date de comptabilisation. Dans une présentation indirecte, elle est généralement ajoutée au résultat pour neutraliser son effet non monétaire. La base d’actifs réduite peut relever mécaniquement certains ratios futurs.",
+        "Ordre de lecture efficace",
+        "Lire le métier et le contexte, puis résultat, bilan et flux, avant de se concentrer sur les annexes qui expliquent les écarts. Identifier les méthodes importantes, les opérations exceptionnelles et les estimations sensibles. Recalculer ensuite les ratios sur une base comparable. La conclusion doit expliquer les moteurs : croissance en volume ou en prix, marge opérationnelle ou financement, besoin de trésorerie de croissance ou recouvrement dégradé. Une liste de ratios sans ce lien causal ne permet ni de prévoir correctement les flux ni d’évaluer leur qualité."
+      ],
+      "example": ""
+    }
+  ]
+}
