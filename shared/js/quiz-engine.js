@@ -22,6 +22,7 @@ export function createQuizEngine({
   evaluateResult,
   mockSaveSlots = [],
   extraLauncherSection = null,
+  resolveAnnexes = null,
   onOpenContext,
   onProgressChange
 }) {
@@ -38,6 +39,7 @@ export function createQuizEngine({
     questions: [],
     idx: 0,
     selected: null,
+    multiSelected: new Set(),
     focusedIdx: null,
     showHint: false,
     struck: new Set(),
@@ -53,6 +55,7 @@ export function createQuizEngine({
 
   function resetQuestionLocalState() {
     ui.selected = null;
+    ui.multiSelected = new Set();
     ui.focusedIdx = null;
     ui.showHint = false;
     ui.struck = new Set();
@@ -67,11 +70,16 @@ export function createQuizEngine({
   }
 
   function toRuntime(item) {
-    const indexedOpts = item.o.map((txt, idx) => ({ txt, isCorrect: idx === item.a }));
-    const mixed = shuffle(indexedOpts);
-    const answerIdx = mixed.findIndex(x => x.isCorrect);
+    const answerStatus = item.answerStatus || "unique";
+    const correctSet = new Set(Array.isArray(item.answers) ? item.answers : (typeof item.a === "number" ? [item.a] : []));
+    const indexedOpts = item.o.map((txt, idx) => ({ txt, isCorrect: correctSet.has(idx) }));
+    const mixed = answerStatus === "non_fournie" ? indexedOpts : shuffle(indexedOpts);
+    const answerIdxs = [];
+    mixed.forEach((x, ni) => { if (x.isCorrect) answerIdxs.push(ni); });
+    const answerIdx = answerIdxs.length ? answerIdxs[0] : -1;
     const mod = modules[item.m];
     const mp = mod && mod.maps && mod.maps[item.i] ? mod.maps[item.i] : null;
+    const annexes = typeof resolveAnnexes === "function" ? (resolveAnnexes(item) || []) : [];
     return {
       ...item,
       context: `${mod.shortCode || `Module ${mod.number}`} · ${mod.name}`,
@@ -79,17 +87,32 @@ export function createQuizEngine({
       stem: item.q,
       choices: mixed.map(x => x.txt),
       answerIdx,
+      answerIdxs,
+      answerStatus,
+      annexes,
       explanation: item.e || ""
     };
   }
 
-  function submitChoice(ci) {
+  function toggleMultiChoice(ci) {
+    if (!ui.active || ui.selected !== null || ui.idx >= ui.questions.length) return;
+    if (ui.multiSelected.has(ci)) ui.multiSelected.delete(ci);
+    else {
+      ui.multiSelected.add(ci);
+      ui.struck.delete(ci);
+    }
+    if (ui.containerEl) render(ui.containerEl);
+  }
+
+  function submitMulti() {
     if (!ui.active || ui.selected !== null || ui.idx >= ui.questions.length) return;
     const q = ui.questions[ui.idx];
-    if (ci < 0 || ci >= q.choices.length) return;
+    if (!ui.multiSelected.size) return;
+    const chosenArr = Array.from(ui.multiSelected).sort((a, b) => a - b);
+    const expectedArr = [...q.answerIdxs].sort((a, b) => a - b);
+    const ok = chosenArr.length === expectedArr.length && chosenArr.every((v, i) => v === expectedArr[i]);
     const state = store.get();
-    ui.selected = ci;
-    const ok = ci === q.answerIdx;
+    ui.selected = chosenArr;
     state.qcmSeen[q.id] = true;
     if (!state.qcmByMod[q.m]) state.qcmByMod[q.m] = { ok: 0, total: 0 };
     state.qcmByMod[q.m].total++;
@@ -103,7 +126,42 @@ export function createQuizEngine({
     }
     store.save();
     if (onProgressChange) onProgressChange();
-    ui.answers.push({ q, chosen: ci, ok, flagged: ui.flagged.has(ui.idx) });
+    ui.answers.push({ q, chosen: chosenArr, ok, ungraded: false, flagged: ui.flagged.has(ui.idx) });
+    if (ui.containerEl) render(ui.containerEl);
+  }
+
+  function submitChoice(ci) {
+    if (!ui.active || ui.selected !== null || ui.idx >= ui.questions.length) return;
+    const q = ui.questions[ui.idx];
+    if (ci < 0 || ci >= q.choices.length) return;
+    if (q.answerStatus === "multiple") {
+      toggleMultiChoice(ci);
+      return;
+    }
+    const state = store.get();
+    ui.selected = ci;
+    state.qcmSeen[q.id] = true;
+    if (q.answerStatus === "non_fournie") {
+      store.save();
+      if (onProgressChange) onProgressChange();
+      ui.answers.push({ q, chosen: ci, ok: true, ungraded: true, flagged: ui.flagged.has(ui.idx) });
+      if (ui.containerEl) render(ui.containerEl);
+      return;
+    }
+    const ok = ci === q.answerIdx;
+    if (!state.qcmByMod[q.m]) state.qcmByMod[q.m] = { ok: 0, total: 0 };
+    state.qcmByMod[q.m].total++;
+    if (ok) {
+      ui.score++;
+      state.qcmByMod[q.m].ok++;
+      if (state.qcmMissed[q.id]) delete state.qcmMissed[q.id];
+      window.dispatchEvent(new CustomEvent("fp:celebrate", { detail: { variant: "success", count: 8 } }));
+    } else {
+      state.qcmMissed[q.id] = (state.qcmMissed[q.id] || 0) + 1;
+    }
+    store.save();
+    if (onProgressChange) onProgressChange();
+    ui.answers.push({ q, chosen: ci, ok, ungraded: false, flagged: ui.flagged.has(ui.idx) });
     if (ui.containerEl) render(ui.containerEl);
   }
 
@@ -123,6 +181,7 @@ export function createQuizEngine({
     if (ui.struck.has(ci)) ui.struck.delete(ci);
     else {
       ui.struck.add(ci);
+      ui.multiSelected.delete(ci);
       if (ui.focusedIdx === ci) ui.focusedIdx = null;
     }
     if (ui.containerEl) render(ui.containerEl);
@@ -135,12 +194,13 @@ export function createQuizEngine({
     const answered = ui.selected !== null;
 
     if (!answered) {
-      // Numeric keys 1..4 (universal & intuitive)
       if (/^[1-9]$/.test(e.key)) {
         const idx = Number(e.key) - 1;
         if (idx < n) {
           e.preventDefault();
-          if (ui.confirmMode) {
+          if (q.answerStatus === "multiple") {
+            toggleMultiChoice(idx);
+          } else if (ui.confirmMode) {
             ui.focusedIdx = idx;
             ui.struck.delete(idx);
             render(ui.containerEl);
@@ -173,9 +233,14 @@ export function createQuizEngine({
         toggleStrike(ui.focusedIdx);
         return;
       }
-      if ((e.key === "Enter" || e.code === "Space") && ui.focusedIdx !== null) {
-        e.preventDefault();
-        submitChoice(ui.focusedIdx);
+      if (e.key === "Enter" || e.code === "Space") {
+        if (q.answerStatus === "multiple" && ui.multiSelected.size > 0) {
+          e.preventDefault();
+          submitMulti();
+        } else if (ui.focusedIdx !== null) {
+          e.preventDefault();
+          submitChoice(ui.focusedIdx);
+        }
       }
     } else {
       if (e.key === "Enter" || e.code === "Space" || e.key === "ArrowRight") {
@@ -264,7 +329,8 @@ export function createQuizEngine({
 
   function finish() {
     if (ui.timerInt) clearInterval(ui.timerInt);
-    const total = ui.questions.length || 1;
+    const graded = ui.answers.filter(a => !a.ungraded);
+    const total = graded.length || ui.questions.length || 1;
     const pct = Math.round((ui.score / total) * 100);
     const state = store.get();
     state.quizHistory.unshift({
@@ -389,12 +455,12 @@ export function createQuizEngine({
             <h3 class="fp-h3">Dernières sessions QCM</h3>
             <div class="fp-grid fp-grid-3" style="gap:10px">
               ${state.quizHistory.slice(0, 6).map(h => `
-                <div class="fp-row-between" style="padding:10px 12px;border-radius:9px;background:var(--bg);border:1px solid var(--border)">
-                  <div style="min-width:0">
+                <div class="fp-row-between" style="min-width:0;max-width:100%;gap:8px;padding:10px 12px;border-radius:9px;background:var(--bg);border:1px solid var(--border)">
+                  <div style="min-width:0;flex:1">
                     <div class="fp-xs" style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(h.mode)}</div>
                     <div class="fp-xs fp-muted">${esc(h.date)}</div>
                   </div>
-                  <span class="fp-badge tabular-nums ${h.pct >= 75 ? "fp-badge-success" : "fp-badge-error"}">${h.score}/${h.total} (${h.pct}%)</span>
+                  <span class="fp-badge tabular-nums ${h.pct >= 75 ? "fp-badge-success" : "fp-badge-error"}" style="flex-shrink:0">${h.score}/${h.total} (${h.pct}%)</span>
                 </div>
               `).join("")}
             </div>
@@ -421,16 +487,21 @@ export function createQuizEngine({
 
     // 2. Results Screen (with Casino Slot-Machine Score Reveal)
     if (ui.idx >= ui.questions.length) {
-      const total = ui.questions.length || 1;
-      const pct = Math.round((ui.score / total) * 100);
-      const toReview = ui.answers.filter(a => !a.ok || a.flagged);
-      const evaluation = evaluateResult
-        ? evaluateResult({ mode: ui.mode, answers: ui.answers, score: ui.score, total, pct })
-        : { pass: pct >= 70, headline: pct >= 70 ? "Objectif atteint !" : "À retravailler : tes erreurs sont enregistrées.", badges: [] };
+      const gradedAnswers = ui.answers.filter(a => !a.ungraded);
+      const ungradedCount = ui.answers.length - gradedAnswers.length;
+      const hasGraded = gradedAnswers.length > 0;
+      const total = hasGraded ? gradedAnswers.length : (ui.questions.length || 1);
+      const pct = hasGraded ? Math.round((ui.score / total) * 100) : 100;
+      const toReview = ui.answers.filter(a => (!a.ok && !a.ungraded) || a.flagged);
+      const evaluation = !hasGraded
+        ? { pass: true, headline: `Auto-évaluation terminée (${ungradedCount} question${ungradedCount > 1 ? "s" : ""} sans corrigé officiel).`, badges: [] }
+        : (evaluateResult
+          ? evaluateResult({ mode: ui.mode, answers: gradedAnswers, score: ui.score, total, pct })
+          : { pass: pct >= 70, headline: pct >= 70 ? "Objectif atteint !" : "À retravailler : tes erreurs sont enregistrées.", badges: [] });
 
       const modStats = [];
       modules.forEach((m, idx) => {
-        const mAns = ui.answers.filter(a => a.q.m === idx);
+        const mAns = gradedAnswers.filter(a => a.q.m === idx);
         if (mAns.length) {
           const mOk = mAns.filter(a => a.ok).length;
           modStats.push({ m: idx, label: `${m.shortCode || `M${m.number}`} · ${m.name}`, ok: mOk, total: mAns.length, pct: Math.round((mOk / mAns.length) * 100) });
@@ -443,7 +514,7 @@ export function createQuizEngine({
         || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
       const reelsHtml = pctDigits.map((targetDigit, rIdx) => {
-        const spins = 2 + rIdx; // staggered spin lengths: 2, 3, 4 loops
+        const spins = 2 + rIdx;
         const seq = [];
         for (let s = 0; s < spins; s++) {
           for (let d = 0; d < 10; d++) seq.push(d);
@@ -459,19 +530,21 @@ export function createQuizEngine({
         `;
       }).join("");
 
+      const subScoreFinal = hasGraded ? `${ui.score} / ${total}` : `${ungradedCount} auto-éval`;
       containerEl.innerHTML = `
         <div style="max-width:780px;margin:0 auto;width:100%" class="fp-stack">
           <div id="qz-casino-card" class="fp-card qz-casino-card ${reduceMotion ? (evaluation.pass ? "is-jackpot" : "is-miss") : ""}" style="text-align:center">
             <div class="fp-kicker">${esc(ui.modeLabel)}</div>
-            <div id="qz-slot-machine" class="qz-slot-machine" role="status" aria-label="Score : ${ui.score} sur ${total}, soit ${pct} pour cent">
+            <div id="qz-slot-machine" class="qz-slot-machine" role="status" aria-label="${hasGraded ? `Score : ${ui.score} sur ${total}, soit ${pct} pour cent` : `Auto-évaluation terminée : ${ungradedCount} questions`}">
               ${reelsHtml}
               <span class="qz-slot-unit">%</span>
             </div>
-            <div id="qz-casino-sub" class="qz-casino-sub tabular-nums">${reduceMotion ? `${ui.score} / ${total}` : `0 / ${total}`}</div>
+            <div id="qz-casino-sub" class="qz-casino-sub tabular-nums">${reduceMotion || !hasGraded ? subScoreFinal : `0 / ${total}`}</div>
             <p class="fp-sm fp-muted">${esc(evaluation.headline)}</p>
-            ${evaluation.badges && evaluation.badges.length ? `
+            ${(evaluation.badges && evaluation.badges.length) || (hasGraded && ungradedCount > 0) ? `
               <div class="fp-row fp-wrap" style="justify-content:center;margin-top:12px;gap:8px">
-                ${evaluation.badges.map(b => `<span class="fp-badge tabular-nums ${b.ok ? "fp-badge-success" : "fp-badge-error"}">${esc(b.text)}</span>`).join("")}
+                ${(evaluation.badges || []).map(b => `<span class="fp-badge tabular-nums ${b.ok ? "fp-badge-success" : "fp-badge-error"}">${esc(b.text)}</span>`).join("")}
+                ${hasGraded && ungradedCount > 0 ? `<span class="fp-badge fp-badge-muted tabular-nums">+ ${ungradedCount} auto-éval non notée${ungradedCount > 1 ? "s" : ""}</span>` : ""}
               </div>
             ` : ""}
             ${activeSlots.length ? `
@@ -502,21 +575,26 @@ export function createQuizEngine({
           ${toReview.length ? `
             <div class="fp-card fp-stack-sm">
               <h3 class="fp-h3">Erreurs &amp; questions marquées (${toReview.length})</h3>
-              ${toReview.map((item, mi) => `
-                <div class="fp-stack-sm" style="padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
-                  <div class="fp-row-between fp-xs fp-muted">
-                    <span class="fp-row fp-wrap" style="gap:6px">
-                      <span>${esc(item.q.context)} · ${esc(item.q.mapTitle)}</span>
-                      ${item.flagged ? `<span class="fp-badge fp-badge-warning">⚑ Marquée</span>` : ""}
-                      ${!item.ok ? `<span class="fp-badge fp-badge-error">Erreur</span>` : `<span class="fp-badge fp-badge-success">Juste</span>`}
-                    </span>
-                    ${onOpenContext ? `<button type="button" class="qz-jump-ctx fp-btn fp-btn-sm fp-btn-subtle" data-mi="${mi}">Revoir le cours →</button>` : ""}
+              ${toReview.map((item, mi) => {
+                const ansTxt = item.q.answerIdxs && item.q.answerIdxs.length
+                  ? item.q.answerIdxs.map(i => item.q.choices[i]).join(" · ")
+                  : "Auto-évaluation (sans corrigé)";
+                return `
+                  <div class="fp-stack-sm" style="padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--border)">
+                    <div class="fp-row-between fp-xs fp-muted">
+                      <span class="fp-row fp-wrap" style="gap:6px">
+                        <span>${esc(item.q.context)} · ${esc(item.q.mapTitle)}</span>
+                        ${item.flagged ? `<span class="fp-badge fp-badge-warning">⚑ Marquée</span>` : ""}
+                        ${item.ungraded ? `<span class="fp-badge fp-badge-muted">Auto-éval</span>` : (!item.ok ? `<span class="fp-badge fp-badge-error">Erreur</span>` : `<span class="fp-badge fp-badge-success">Juste</span>`)}
+                      </span>
+                      ${onOpenContext ? `<button type="button" class="qz-jump-ctx fp-btn fp-btn-sm fp-btn-subtle" data-mi="${mi}">Revoir le cours →</button>` : ""}
+                    </div>
+                    <div class="fp-sm qz-stem-pre" style="font-weight:600">${esc(item.q.stem)}</div>
+                    <div class="fp-xs" style="color:var(--success);font-weight:600">Bonne réponse : ${highlightFigures(ansTxt)}</div>
+                    ${item.q.explanation ? `<div class="fp-xs fp-muted" style="line-height:1.55">${highlightFigures(item.q.explanation)}</div>` : ""}
                   </div>
-                  <div class="fp-sm" style="font-weight:600">${esc(item.q.stem)}</div>
-                  <div class="fp-xs" style="color:var(--success);font-weight:600">Bonne réponse : ${highlightFigures(item.q.choices[item.q.answerIdx])}</div>
-                  ${item.q.explanation ? `<div class="fp-xs fp-muted" style="line-height:1.55">${highlightFigures(item.q.explanation)}</div>` : ""}
-                </div>
-              `).join("")}
+                `;
+              }).join("")}
             </div>
           ` : ""}
         </div>
@@ -541,19 +619,19 @@ export function createQuizEngine({
           });
         });
 
-        // Smooth fraction roll-up
-        const subEl = $("#qz-casino-sub", containerEl);
-        const t0 = performance.now();
-        const tickScore = now => {
-          const p = Math.min(1, (now - t0) / maxDur);
-          const eased = 1 - Math.pow(1 - p, 3);
-          const cur = Math.round(eased * ui.score);
-          if (subEl) subEl.textContent = `${cur} / ${total}`;
-          if (p < 1) requestAnimationFrame(tickScore);
-        };
-        requestAnimationFrame(tickScore);
+        if (hasGraded) {
+          const subEl = $("#qz-casino-sub", containerEl);
+          const t0 = performance.now();
+          const tickScore = now => {
+            const p = Math.min(1, (now - t0) / maxDur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const cur = Math.round(eased * ui.score);
+            if (subEl) subEl.textContent = `${cur} / ${total}`;
+            if (p < 1) requestAnimationFrame(tickScore);
+          };
+          requestAnimationFrame(tickScore);
+        }
 
-        // Lock-in jackpot/miss reveal + celebratory sparks
         setTimeout(() => {
           const cardEl = $("#qz-casino-card", containerEl);
           const machEl = $("#qz-slot-machine", containerEl);
@@ -578,7 +656,7 @@ export function createQuizEngine({
       $("#qz-back", containerEl).addEventListener("click", () => { ui.active = false; render(containerEl); });
       $$(".qz-save-slot", containerEl).forEach(b => b.addEventListener("click", () => {
         const slot = activeSlots[Number(b.dataset.si)];
-        slot.onSave({ answers: ui.answers, score: ui.score, total, state: store.get() });
+        slot.onSave({ answers: gradedAnswers, score: ui.score, total, state: store.get() });
         store.save();
         if (onProgressChange) onProgressChange();
       }));
@@ -592,18 +670,64 @@ export function createQuizEngine({
     // 3. Active Question Screen
     const q = ui.questions[ui.idx];
     const answered = ui.selected !== null;
+    const isMulti = q.answerStatus === "multiple";
+    const isUngraded = q.answerStatus === "non_fournie";
+    const chosenSet = new Set(Array.isArray(ui.selected) ? ui.selected : (ui.selected !== null ? [ui.selected] : []));
+    const correctSet = new Set(q.answerIdxs || []);
+    const lastAns = answered ? ui.answers[ui.answers.length - 1] : null;
+    const isRight = !!(lastAns && lastAns.ok);
     const failCount = state.qcmMissed[q.id] || 0;
     const isFlagged = ui.flagged.has(ui.idx);
     const pctBar = ((ui.idx + (answered ? 1 : 0)) / ui.questions.length) * 100;
+
+    const annexTypeLabels = {
+      cas: "Étude de cas / Exhibit",
+      mise_en_page: "Tableau / Visuel source",
+      annexe: "Annexe",
+      renvoi: "Renvoi",
+      question_liee: "Question précédente liée"
+    };
+
+    const annexesHtml = q.annexes && q.annexes.length ? `
+      <div class="fp-stack-sm">
+        ${q.annexes.map(ax => `
+          <details class="qz-annex-box" open>
+            <summary style="cursor:pointer;font-size:13px;font-weight:700;user-select:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="fp-badge fp-badge-primary">${esc(annexTypeLabels[ax.type] || "Annexe")}</span>
+              <span>${esc(ax.title || "Contexte & données")}</span>
+              ${ax.images && ax.images.length ? `<span class="fp-xs fp-muted" style="font-weight:500">(${ax.images.length} visuel${ax.images.length > 1 ? "s" : ""} · cliquer pour agrandir)</span>` : ""}
+            </summary>
+            <div class="fp-stack-sm" style="margin-top:10px">
+              ${ax.text ? `<div class="qz-annex-text">${esc(ax.text)}</div>` : ""}
+              ${ax.images && ax.images.length ? `
+                <div class="qz-vis-wrap">
+                  ${ax.images.map((src, ii) => `
+                    <button type="button" class="qz-vis-btn" data-src="${esc(src)}" title="Agrandir le visuel">
+                      <img src="${esc(src)}" alt="${esc(ax.title || `Visuel ${ii + 1}`)}" class="qz-vis-img" loading="lazy" />
+                    </button>
+                  `).join("")}
+                </div>
+              ` : ""}
+            </div>
+          </details>
+        `).join("")}
+      </div>
+    ` : "";
+
+    const expectedStr = q.answerIdxs && q.answerIdxs.length
+      ? q.answerIdxs.map(i => q.choices[i]).join(" · ")
+      : "";
 
     containerEl.innerHTML = `
       <div style="max-width:780px;margin:0 auto;width:100%" class="fp-stack">
         <div class="fp-row-between fp-wrap fp-xs" style="gap:8px">
           <div class="fp-row" style="gap:6px">
             <button type="button" id="qz-quit" class="fp-btn fp-btn-sm">← Quitter</button>
-            <button type="button" id="qz-toggle-confirm" class="fp-btn fp-btn-sm ${ui.confirmMode ? "fp-btn-subtle" : ""}" title="Basculer entre validation en 1 clic et confirmation en 2 clics">
-              ${ui.confirmMode ? "Validation : 2 clics" : "Validation : 1 clic"}
-            </button>
+            ${!isMulti ? `
+              <button type="button" id="qz-toggle-confirm" class="fp-btn fp-btn-sm ${ui.confirmMode ? "fp-btn-subtle" : ""}" title="Basculer entre validation en 1 clic et confirmation en 2 clics">
+                ${ui.confirmMode ? "Validation : 2 clics" : "Validation : 1 clic"}
+              </button>
+            ` : ""}
           </div>
           <span style="font-weight:700">${esc(ui.modeLabel)} · Question ${ui.idx + 1} / ${ui.questions.length}</span>
           <div class="fp-row" style="gap:8px">
@@ -620,10 +744,11 @@ export function createQuizEngine({
             <div class="fp-row fp-wrap" style="gap:6px">
               ${q.cat === "A" ? `<span class="fp-badge fp-badge-primary">Catégorie A</span>` : ""}
               ${q.cat === "C" ? `<span class="fp-badge fp-badge-success">Catégorie C</span>` : ""}
-              ${q.session ? `<span class="fp-badge fp-badge-accent">Session ${q.session}</span>` : ""}
               ${q.diff === "E" ? `<span class="fp-badge fp-badge-success">Easy</span>` : ""}
               ${q.diff === "M" ? `<span class="fp-badge fp-badge-warning">Medium</span>` : ""}
               ${q.diff === "H" ? `<span class="fp-badge fp-badge-error">Hard</span>` : ""}
+              ${isMulti ? `<span class="fp-badge fp-badge-primary">Choix multiples</span>` : ""}
+              ${isUngraded ? `<span class="fp-badge fp-badge-muted">Auto-évaluation</span>` : ""}
               ${q.num ? `<span class="fp-badge fp-badge-warning">Calcul / chiffre</span>` : ""}
               ${failCount > 0 && !answered ? `<span class="fp-badge fp-badge-error">Ratée ${failCount}×</span>` : ""}
               ${q.hint && !answered ? `
@@ -637,7 +762,9 @@ export function createQuizEngine({
             </div>
           </div>
 
-          <h2 class="fp-h3" style="font-size:17px;line-height:1.45;font-family:var(--font-sans)">${esc(q.stem)}</h2>
+          ${annexesHtml}
+
+          <h2 class="fp-h3 qz-stem-pre" style="font-size:16.5px;line-height:1.5;font-family:var(--font-sans)">${esc(q.stem)}</h2>
 
           ${!answered && ui.showHint && q.hint ? `
             <div class="fp-card fp-card-sm surf-warning" style="border-color:color-mix(in srgb, var(--warning) 35%, transparent)">
@@ -646,16 +773,24 @@ export function createQuizEngine({
             </div>
           ` : ""}
 
-          <div class="fp-stack-sm" role="radiogroup" aria-label="Propositions de réponse">
+          <div class="fp-stack-sm" role="${isMulti ? "group" : "radiogroup"}" aria-label="Propositions de réponse">
             ${q.choices.map((ch, ci) => {
               const isStruck = !answered && ui.struck.has(ci);
-              const isFocused = !answered && ui.focusedIdx === ci;
+              const isPickedMulti = !answered && isMulti && ui.multiSelected.has(ci);
+              const isFocused = !answered && (isPickedMulti || (!isMulti && ui.focusedIdx === ci));
               let cls = "";
-              let badgeSymbol = String(ci + 1);
+              let badgeSymbol = isPickedMulti ? "✓" : String(ci + 1);
               if (answered) {
-                if (ci === q.answerIdx) { cls = "is-correct"; badgeSymbol = "✓"; }
-                else if (ci === ui.selected) { cls = "is-wrong"; badgeSymbol = "✗"; }
-                else { cls = "is-dim"; }
+                if (isUngraded) {
+                  if (chosenSet.has(ci)) { cls = "is-focused"; badgeSymbol = "✓"; }
+                  else { cls = "is-dim"; }
+                } else if (correctSet.has(ci)) {
+                  cls = "is-correct"; badgeSymbol = "✓";
+                } else if (chosenSet.has(ci)) {
+                  cls = "is-wrong"; badgeSymbol = "✗";
+                } else {
+                  cls = "is-dim";
+                }
               } else {
                 if (isFocused) cls = "is-focused";
                 if (isStruck) cls += " is-struck";
@@ -674,22 +809,27 @@ export function createQuizEngine({
             }).join("")}
           </div>
 
-          ${!answered && ui.confirmMode ? `
+          ${!answered && isMulti ? `
+            <div class="fp-row-between fp-wrap" style="padding-top:4px">
+              <span class="fp-xs fp-muted">${ui.multiSelected.size ? `${ui.multiSelected.size} proposition${ui.multiSelected.size > 1 ? "s" : ""} sélectionnée${ui.multiSelected.size > 1 ? "s" : ""}` : "Plusieurs réponses attendues : sélectionne toutes les bonnes propositions."}</span>
+              <button type="button" id="qz-multi-submit" class="fp-btn fp-btn-primary" ${!ui.multiSelected.size ? "disabled" : ""}>Valider ma sélection (Entrée)</button>
+            </div>
+          ` : (!answered && ui.confirmMode ? `
             <div class="fp-row-between fp-wrap" style="padding-top:4px">
               <span class="fp-xs fp-muted">${ui.focusedIdx !== null ? `Proposition ${ui.focusedIdx + 1} sélectionnée` : "Sélectionne une proposition puis valide (ou double-clic)."}</span>
               <button type="button" id="qz-confirm-btn" class="fp-btn fp-btn-primary" ${ui.focusedIdx === null ? "disabled" : ""}>Valider mon choix (Entrée)</button>
             </div>
-          ` : ""}
+          ` : "")}
 
           ${answered ? `
-            <div class="fp-card fp-card-sm ${ui.selected === q.answerIdx ? "surf-success" : "surf-error"} fp-stack-sm">
-              <div class="fp-xs" style="font-weight:700;color:${ui.selected === q.answerIdx ? "var(--success)" : "var(--error)"}">
-                ${ui.selected === q.answerIdx ? "✓ Bonne réponse !" : "✗ Réponse incorrecte"}
+            <div class="fp-card fp-card-sm ${isUngraded ? "fp-card-tinted" : (isRight ? "surf-success" : "surf-error")} fp-stack-sm">
+              <div class="fp-xs" style="font-weight:700;color:${isUngraded ? "var(--primary)" : (isRight ? "var(--success)" : "var(--error)")}">
+                ${isUngraded ? "✓ Auto-évaluation enregistrée (sans corrigé · non notée)" : (isRight ? "✓ Bonne réponse !" : "✗ Réponse incorrecte")}
               </div>
               ${q.explanation
                 ? `<div class="fp-xs" style="line-height:1.55">${highlightFigures(q.explanation)}</div>`
-                : (ui.selected !== q.answerIdx
-                    ? `<div class="fp-xs" style="line-height:1.55"><strong>Réponse attendue :</strong> ${highlightFigures(q.choices[q.answerIdx])}</div>`
+                : (!isUngraded && !isRight && expectedStr
+                    ? `<div class="fp-xs" style="line-height:1.55"><strong>Réponse attendue :</strong> ${highlightFigures(expectedStr)}</div>`
                     : "")}
               <div class="fp-row-between fp-wrap" style="padding-top:6px">
                 ${onOpenContext ? `<button type="button" id="qz-see-ctx" class="fp-btn fp-btn-sm fp-btn-subtle">Ouvrir « ${esc(q.mapTitle)} » →</button>` : "<span></span>"}
@@ -708,17 +848,34 @@ export function createQuizEngine({
       </div>
     `;
 
+    // Visual click-to-zoom lightbox
+    $$(".qz-vis-btn", containerEl).forEach(vb => vb.addEventListener("click", () => {
+      const src = vb.dataset.src;
+      const overlay = document.createElement("div");
+      overlay.className = "qz-lightbox";
+      overlay.innerHTML = `<div class="qz-lightbox-inner"><img src="${esc(src)}" alt="Visuel agrandi" /></div>`;
+      const closeLb = () => overlay.remove();
+      overlay.addEventListener("click", closeLb);
+      document.addEventListener("keydown", function onEsc(ev) {
+        if (ev.key === "Escape") { closeLb(); document.removeEventListener("keydown", onEsc); }
+      });
+      document.body.appendChild(overlay);
+    }));
+
     $("#qz-quit", containerEl).addEventListener("click", () => {
       if (ui.timerInt) clearInterval(ui.timerInt);
       ui.active = false;
       render(containerEl);
     });
-    $("#qz-toggle-confirm", containerEl).addEventListener("click", () => {
-      ui.confirmMode = !ui.confirmMode;
-      try { localStorage.setItem(CONFIRM_PREF_KEY, ui.confirmMode ? "1" : "0"); } catch (_) {}
-      showToast(ui.confirmMode ? "Mode Confirmation activé (2 clics anti-erreur)." : "Mode Direct activé (réponse en 1 clic).");
-      render(containerEl);
-    });
+    const togConf = $("#qz-toggle-confirm", containerEl);
+    if (togConf) {
+      togConf.addEventListener("click", () => {
+        ui.confirmMode = !ui.confirmMode;
+        try { localStorage.setItem(CONFIRM_PREF_KEY, ui.confirmMode ? "1" : "0"); } catch (_) {}
+        showToast(ui.confirmMode ? "Mode Confirmation activé (2 clics anti-erreur)." : "Mode Direct activé (réponse en 1 clic).");
+        render(containerEl);
+      });
+    }
     const hintBtn = $("#qz-hint-btn", containerEl);
     if (hintBtn) {
       hintBtn.addEventListener("click", () => {
@@ -738,7 +895,9 @@ export function createQuizEngine({
     $$(".qz-option", containerEl).forEach(b => {
       b.addEventListener("click", () => {
         const ci = Number(b.dataset.ci);
-        if (ui.confirmMode) {
+        if (isMulti) {
+          toggleMultiChoice(ci);
+        } else if (ui.confirmMode) {
           if (ui.focusedIdx === ci) {
             submitChoice(ci);
           } else {
@@ -762,6 +921,10 @@ export function createQuizEngine({
       toggleStrike(Number(b.dataset.ci));
     }));
 
+    const multiBtn = $("#qz-multi-submit", containerEl);
+    if (multiBtn) {
+      multiBtn.addEventListener("click", () => submitMulti());
+    }
     const confBtn = $("#qz-confirm-btn", containerEl);
     if (confBtn) {
       confBtn.addEventListener("click", () => {

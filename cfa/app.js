@@ -38,6 +38,8 @@ const store = createStore(
 let modules = [];
 let allFlashcards = [];
 let allQcm = [];
+let curriculumQcm = [];
+let annexesById = {};
 let activeTopicIdx = 0;
 let activeTopicTab = "";
 
@@ -46,13 +48,17 @@ async function bootstrap() {
   rootEl.innerHTML = `<div style="padding:48px;text-align:center" class="fp-sm fp-muted">Chargement des 10 topics CFA® Level I (2027)…</div>`;
 
   try {
-    const [loadedMods, loadedQcmLists] = await Promise.all([
+    const [loadedMods, loadedQcmLists, rawCurQcm, rawAnnexes] = await Promise.all([
       loadModuleJsonFiles(CFA_CONFIG.dataBasePath, CFA_CONFIG.moduleFiles),
-      loadModuleJsonFiles(`${CFA_CONFIG.dataBasePath}/qcm`, CFA_CONFIG.moduleFiles)
+      loadModuleJsonFiles(`${CFA_CONFIG.dataBasePath}/qcm`, CFA_CONFIG.moduleFiles),
+      fetch(`${CFA_CONFIG.dataBasePath}/curriculum-qcm.json`).then(r => (r.ok ? r.json() : [])),
+      fetch(`${CFA_CONFIG.dataBasePath}/curriculum-annexes.json`).then(r => (r.ok ? r.json() : {}))
     ]);
     modules = loadedMods;
+    annexesById = rawAnnexes && typeof rawAnnexes === "object" ? rawAnnexes : {};
     allFlashcards = [];
     allQcm = [];
+    curriculumQcm = [];
     modules.forEach((mod, mIdx) => {
       mod.shortCode = `T${mod.number}`;
       (mod.flashcards || []).forEach(fc => allFlashcards.push({
@@ -64,6 +70,7 @@ async function bootstrap() {
       }));
       const rawList = loadedQcmLists[mIdx] || [];
       mod.qcmCount = rawList.length;
+      mod.c27Count = 0;
       rawList.forEach(r => allQcm.push({
         id: r[0],
         topicSub: r[1] || mod.name,
@@ -76,9 +83,44 @@ async function bootstrap() {
         hint: r[8] || "",
         m: mIdx,
         i: 0,
-        session: mod.session
+        session: mod.session,
+        source: "base"
       }));
     });
+
+    if (Array.isArray(rawCurQcm)) {
+      rawCurQcm.forEach(r => {
+        const mIdx = r[1];
+        const mod = modules[mIdx];
+        if (!mod) return;
+        const annIds = Array.isArray(r[7]) ? r[7] : [];
+        const hasVis = annIds.some(aid => annexesById[aid] && annexesById[aid].images && annexesById[aid].images.length > 0);
+        const ansArr = Array.isArray(r[5]) ? r[5] : [];
+        const item = {
+          id: r[0],
+          topicSub: r[2] || mod.name,
+          diff: null,
+          num: /\d/.test(r[3]),
+          q: r[3],
+          o: r[4],
+          a: ansArr.length ? ansArr[0] : -1,
+          answers: ansArr,
+          answerStatus: r[6] || "unique",
+          annexeIds: annIds,
+          hasVisuals: hasVis,
+          e: "",
+          hint: "",
+          m: mIdx,
+          i: 0,
+          session: mod.session,
+          source: "c27"
+        };
+        curriculumQcm.push(item);
+        allQcm.push(item);
+        mod.qcmCount++;
+        mod.c27Count++;
+      });
+    }
   } catch (err) {
     rootEl.innerHTML = `
       <div style="max-width:560px;margin:48px auto;padding:24px" class="fp-card fp-stack-sm">
@@ -101,6 +143,7 @@ async function bootstrap() {
   let simEngine;
   let formulaEngine;
   let calcEngine;
+  const c27Ui = { modIdx: 1 }; // Default T2 Quant (rich exhibits)
 
   function updateChrome() {
     const state = store.get();
@@ -284,15 +327,17 @@ async function bootstrap() {
       flashcardEngine.render(panel, { deck: "mod", modIdx: activeTopicIdx, embedded: true });
     } else if (activeTopicTab === "qcm") {
       const qCnt = mod.qcmCount || 0;
+      const c27Cnt = mod.c27Count || 0;
       panel.innerHTML = `
         <div class="fp-card fp-row-between fp-wrap" style="gap:14px">
           <div class="fp-stack-sm">
             <h2 class="fp-h3">QCM · ${esc(mod.name)}</h2>
-            <p class="fp-xs fp-muted">${qCnt.toLocaleString("fr-FR")} questions à 3 choix (Easy / Medium / Hard)</p>
+            <p class="fp-xs fp-muted">${qCnt.toLocaleString("fr-FR")} questions (dont ${c27Cnt} QCM 2027 avec visuels &amp; cas)</p>
           </div>
           <div class="fp-row fp-wrap" style="gap:8px">
             <button type="button" id="topic-start-qcm20" class="fp-btn fp-btn-primary">Série 20 QCM →</button>
             <button type="button" id="topic-start-qcm50" class="fp-btn">Série 50 QCM</button>
+            ${c27Cnt > 0 ? `<button type="button" id="topic-start-c27" class="fp-btn">Banque 2027 (${c27Cnt})</button>` : ""}
           </div>
         </div>
       `;
@@ -302,7 +347,72 @@ async function bootstrap() {
       $("#topic-start-qcm50", panel).addEventListener("click", () => {
         shell.setView("quiz", { autoMode: "mod", modIdx: activeTopicIdx, limit: 50 });
       });
+      const c27Btn = $("#topic-start-c27", panel);
+      if (c27Btn) {
+        c27Btn.addEventListener("click", () => {
+          shell.setView("quiz", { autoMode: "c27Mod", modIdx: activeTopicIdx, limit: 20 });
+        });
+      }
     }
+  }
+
+  function renderCurriculumCompartment(slotEl, { start }) {
+    if (!curriculumQcm.length) return;
+    const mod = modules[c27Ui.modIdx] || modules[0];
+    const modItems = curriculumQcm.filter(x => x.m === c27Ui.modIdx);
+    const modVisCnt = modItems.filter(x => x.hasVisuals).length;
+    const totalVisCnt = curriculumQcm.filter(x => x.hasVisuals).length;
+
+    slotEl.innerHTML = `
+      <section class="fp-card fp-card-accent fp-stack" aria-label="Banque CFA 2027 avec visuels et cas">
+        <div class="fp-row-between fp-wrap" style="gap:10px">
+          <div class="fp-stack-sm">
+            <div class="fp-row fp-wrap" style="gap:8px">
+              <span class="fp-badge fp-badge-primary">Banque CFA® 2027</span>
+              <span class="fp-xs fp-muted tabular-nums">${curriculumQcm.length.toLocaleString("fr-FR")} QCM · 341 annexes · 380 visuels HD</span>
+            </div>
+            <h2 class="fp-h2">QCM 2027 avec études de cas &amp; tableaux</h2>
+          </div>
+          <div class="fp-row fp-wrap" style="gap:6px">
+            <button type="button" id="c27-start-mix" class="fp-btn fp-btn-sm fp-btn-primary">Aléatoire (30 Q)</button>
+            <button type="button" id="c27-start-vis" class="fp-btn fp-btn-sm">Cas &amp; Visuels (${totalVisCnt})</button>
+          </div>
+        </div>
+
+        <div class="fp-row fp-wrap" style="gap:6px">
+          ${modules.map((m, idx) => {
+            const cnt = m.c27Count || 0;
+            const active = idx === c27Ui.modIdx;
+            return `<button type="button" class="c27-mod-pill fp-btn fp-btn-sm ${active ? "fp-btn-primary" : ""}" data-m="${idx}">${esc(m.shortCode)} <span class="tabular-nums" style="opacity:.8">(${cnt})</span></button>`;
+          }).join("")}
+        </div>
+
+        <div class="fp-card fp-card-sm fp-row-between fp-wrap" style="background:var(--bg);gap:10px">
+          <div>
+            <div class="fp-xs fp-muted">Topic sélectionné</div>
+            <div class="fp-h3" style="margin-top:2px">${esc(mod.shortCode)} · ${esc(mod.name)} <span class="fp-xs fp-muted tabular-nums">(${modItems.length} QCM · ${modVisCnt} avec visuels)</span></div>
+          </div>
+          <div class="fp-row fp-wrap" style="gap:6px">
+            <button type="button" id="c27-quiz-20" class="fp-btn fp-btn-sm fp-btn-primary">Quiz 20 Q</button>
+            <button type="button" id="c27-quiz-50" class="fp-btn fp-btn-sm">Quiz 50 Q</button>
+            ${modVisCnt > 0 ? `<button type="button" id="c27-quiz-vis" class="fp-btn fp-btn-sm">Visuels (${modVisCnt})</button>` : ""}
+            <button type="button" id="c27-quiz-all" class="fp-btn fp-btn-sm">Tout (${modItems.length})</button>
+          </div>
+        </div>
+      </section>
+    `;
+
+    $$(".c27-mod-pill", slotEl).forEach(b => b.addEventListener("click", () => {
+      c27Ui.modIdx = Number(b.dataset.m);
+      renderCurriculumCompartment(slotEl, { start });
+    }));
+    $("#c27-start-mix", slotEl).addEventListener("click", () => start("c27Mix", { limit: 30 }));
+    $("#c27-start-vis", slotEl).addEventListener("click", () => start("c27Vis", { limit: 20 }));
+    $("#c27-quiz-20", slotEl).addEventListener("click", () => start("c27Mod", { modIdx: c27Ui.modIdx, limit: 20 }));
+    $("#c27-quiz-50", slotEl).addEventListener("click", () => start("c27Mod", { modIdx: c27Ui.modIdx, limit: 50 }));
+    $("#c27-quiz-all", slotEl).addEventListener("click", () => start("c27Mod", { modIdx: c27Ui.modIdx, limit: "all" }));
+    const visBtn = $("#c27-quiz-vis", slotEl);
+    if (visBtn) visBtn.addEventListener("click", () => start("c27ModVis", { modIdx: c27Ui.modIdx, limit: 20 }));
   }
 
   // Instantiate shared engines
@@ -338,8 +448,10 @@ async function bootstrap() {
     modules,
     qcmBank: allQcm,
     store,
+    resolveAnnexes: item => (item.annexeIds || []).map(aid => annexesById[aid]).filter(Boolean),
+    extraLauncherSection: renderCurriculumCompartment,
     heroExam: {
-      badge: "Examen blanc 2027 · 9 220 QCM",
+      badge: `Examen blanc 2027 · ${allQcm.length.toLocaleString("fr-FR")} QCM`,
       meta: "180 QCM · 4 h 30 · 90 s / Q",
       title: "Examen blanc officiel CFA® Level I",
       descHtml: "Répartition pondérée officielle sur les 10 topics (complet 180 Q, demi-épreuve S1/S2 ou Mini-Mock 30 Q).",
@@ -389,20 +501,44 @@ async function bootstrap() {
         }
       ];
     },
-    buildPool: (mode, { allIdx, qcmBank, prioritizeIndices }) => {
+    buildPool: (mode, { allIdx, qcmBank, prioritizeIndices, opts }) => {
+      const fullIdx = qcmBank.map((_, idx) => idx);
+      const c27All = fullIdx.filter(i => qcmBank[i].source === "c27");
+
+      if (mode === "c27Mix") {
+        const lim = Number(opts.limit) || 30;
+        return { indices: shuffle(prioritizeIndices(c27All)).slice(0, lim), label: `Banque CFA® 2027 (${lim} Q)`, timerMinutes: null };
+      }
+      if (mode === "c27Vis") {
+        const lim = Number(opts.limit) || 20;
+        const visPool = prioritizeIndices(c27All.filter(i => qcmBank[i].hasVisuals));
+        return { indices: visPool.slice(0, lim), label: `CFA® 2027 · Cas & Visuels (${Math.min(lim, visPool.length)} Q)`, timerMinutes: null };
+      }
+      if (mode === "c27Mod" || mode === "c27ModVis") {
+        const mIdx = typeof opts.modIdx === "number" ? opts.modIdx : 0;
+        const mod = modules[mIdx];
+        const raw = c27All.filter(i => qcmBank[i].m === mIdx && (mode === "c27Mod" || qcmBank[i].hasVisuals));
+        const pool = prioritizeIndices(raw);
+        const lim = opts.limit === "all" ? pool.length : Math.min(Number(opts.limit) || 20, pool.length);
+        return {
+          indices: pool.slice(0, lim),
+          label: `2027 · ${mod.shortCode} ${mode === "c27ModVis" ? "(Visuels) " : ""}(${lim} Q)`,
+          timerMinutes: null
+        };
+      }
+
       const drawWeighted = (topicList, totalTarget) => {
         const wSum = topicList.reduce((acc, m) => acc + m.weightMid, 0);
         const picked = [];
         topicList.forEach(mod => {
           const want = Math.max(1, Math.round((mod.weightMid / wSum) * totalTarget));
-          const pool = prioritizeIndices(allIdx.filter(i => qcmBank[i].m === mod.index));
+          const pool = prioritizeIndices(allIdx.filter(i => qcmBank[i].m === mod.index && qcmBank[i].answerStatus !== "non_fournie"));
           picked.push(...pool.slice(0, want));
         });
-        // Adjust to exact totalTarget
         if (picked.length > totalTarget) return shuffle(picked).slice(0, totalTarget);
         if (picked.length < totalTarget) {
           const used = new Set(picked);
-          const extra = prioritizeIndices(allIdx.filter(i => !used.has(i) && topicList.some(m => m.index === qcmBank[i].m)));
+          const extra = prioritizeIndices(allIdx.filter(i => !used.has(i) && qcmBank[i].answerStatus !== "non_fournie" && topicList.some(m => m.index === qcmBank[i].m)));
           picked.push(...extra.slice(0, totalTarget - picked.length));
         }
         return shuffle(picked);
@@ -461,7 +597,7 @@ async function bootstrap() {
     mockSaveSlots: [
       {
         label: "Enregistrer en Mock Exam n°1 (extrapolé /90)",
-        matchesMode: m => m === "mock30" || m === "mockFull",
+        matchesMode: m => m === "mock30" || m === "mock180",
         onSave: ({ answers, state }) => {
           const a1 = answers.filter(a => a.q.session === 1);
           const a2 = answers.filter(a => a.q.session === 2);
@@ -473,7 +609,7 @@ async function bootstrap() {
       },
       {
         label: "Enregistrer en Mock Exam n°2 (extrapolé /90)",
-        matchesMode: m => m === "mock30" || m === "mockFull",
+        matchesMode: m => m === "mock30" || m === "mock180",
         onSave: ({ answers, state }) => {
           const a1 = answers.filter(a => a.q.session === 1);
           const a2 = answers.filter(a => a.q.session === 2);
@@ -534,7 +670,7 @@ async function bootstrap() {
     views: ["overview", "topics", "flashcards", "quiz", "formulas", "stats"],
     shareConfig: {
       title: "CFA® Level I · finance-prep",
-      text: "Plateforme gratuite de révision CFA® Level I (programme 2027) : 10 topics, 108 synthèses FR, formules KaTeX imprimables, flashcards et 9 220 QCM.",
+      text: "Plateforme gratuite de révision CFA® Level I (programme 2027) : 10 topics, 108 synthèses FR, formules KaTeX imprimables, flashcards et 11 353 QCM.",
       url: CFA_CONFIG.canonicalUrl
     },
     searchSuggestions: CFA_CONFIG.searchSuggestions,

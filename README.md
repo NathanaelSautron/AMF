@@ -2,7 +2,7 @@
 
 Plateforme web gratuite, open-source et sans compte pour réviser les certifications financières :
 - **Certification AMF** — 12 modules, 38 cartes mentales interactives (SVG + Active Recall), **Banque Excel complète (1 830 QCM & réponses par module)** + 1 336 QCM vérifiés, examen blanc officiel 120 QCM (2 h), 8 fiches formules KaTeX et simulateur double seuil (`≥ 27/33` A & `≥ 70/87` C).
-- **CFA® Level I** *(programme officiel 2027)* — 10 topics en grille épurée avec onglets adaptés par matière (**108 fiches Synthèse FR**, cartes mentales, études de cas d'éthique, comparatif IFRS vs US GAAP, 21 exercices de calcul pas à pas), 72 flashcards, **9 220 QCM** (Easy / Medium / Hard) avec indices progressifs (`H`) + Examen blanc 180 QCM (4 h 30), 32 fiches formules KaTeX imprimables en PDF et simulateur pondéré `/180`.
+- **CFA® Level I** *(programme officiel 2027)* — 10 topics en grille épurée avec onglets adaptés par matière (**108 fiches Synthèse FR**, cartes mentales, études de cas d'éthique, comparatif IFRS vs US GAAP, 21 exercices de calcul pas à pas), 72 flashcards, **11 353 QCM** (9 220 Easy/Medium/Hard + **2 133 QCM 2027 avec 341 annexes et 380 visuels HD**, support choix multiples & auto-évaluation) + Examen blanc 180 QCM (4 h 30), 32 fiches formules KaTeX imprimables en PDF et simulateur pondéré `/180`.
 - **FRM® Part I & II** *(programme 2026 GARP)* — 9 domaines (4 Part I + 5 Part II), **48 fiches formules KaTeX 2026** imprimables en PDF, 18 synthèses FR, 45 flashcards, 45 QCM à 4 choix et simulateur pondéré Part I (`/100`) & Part II (`/80`).
 - **Expérience interactive unifiée** — Curseur pixel-art personnalisé, effet score façon casino (rouleaux mécaniques + étincelles) en fin de QCM, effets légers au clic (désactivables via `✦`), QCM universel (pilules `1–4`, rayure `X`, doute `⚐`, 1-clic/2-clics) et mode clair/sombre synchronisé.
 
@@ -47,7 +47,10 @@ finance-prep/
 │   ├── index.html, config.js, app.js
 │   └── data/
 │       ├── t01-ethics.json … t10-portfolio.json  # 10 topics CFA® (dont 108 Synthèses FR)
-│       └── qcm/t01-ethics.json … t10-portfolio.json  # 9 220 QCM CFA®
+│       ├── qcm/t01-ethics.json … t10-portfolio.json  # 9 220 QCM CFA®
+│       ├── curriculum-qcm.json       # 2 133 QCM CFA® 2027 (unique, multiple, auto-éval)
+│       ├── curriculum-annexes.json   # 341 annexes & contextes reliés
+│       └── media/v001.webp … v380.webp  # 380 visuels HD (tableaux, graphiques, schémas)
 └── frm/
     ├── index.html, config.js, app.js
     └── data/
